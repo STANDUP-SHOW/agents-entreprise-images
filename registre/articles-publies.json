@@ -17187,5 +17187,42 @@
       "auteur": "aileino",
       "url": "https://pixabay.com/photos/audience-public-lecture-lecture-1254036/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "transcrire-enregistrements-appels-reunions-ia-locale-ou-cloud-pme",
+    "title": "Appels et réunions : transcrire avec une IA locale ou dans le cloud dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : transcription des enregistrements d'appels et de réunions, IA locale ou cloud",
+    "question": "Faut-il transcrire les appels et réunions de l'entreprise avec une IA locale ou dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://syskb.com/transcrire-audio-local-whisper/",
+    "solutions_comparees": [
+      "Otter.ai",
+      "Whisper (OpenAI)",
+      "Mistral Voxtral",
+      "Gladia",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/lecoute-et-lenregistrement-des-appels-sur-le-lieu-de-travail",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://huggingface.co/openai/whisper-large-v3",
+      "https://mistral.ai/news/voxtral",
+      "https://www.gladia.io/pricing",
+      "https://otter.ai/pricing",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/voice"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6290278",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/call-center-operator-woman-support-6290278/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/transcrire-enregistrements-appels-reunions-ia-locale-ou-cloud-pme.webp"
   }
 ]
