@@ -16901,5 +16901,34 @@
       "auteur": "justraveling",
       "url": "https://pixabay.com/photos/skyline-cityscape-skyscrapers-park-2294676/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kapta-space-startup-americaine-radars-satellites",
+    "title": "Kapta Space : des radars orientables et bon marché pour les satellites",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kapta Space",
+    "startups": [
+      {
+        "nom": "Kapta Space",
+        "site": "kaptaspace.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://payloadspace.com/exclusive-kapta-space-raises-24m-series-a-to-build-moving-target-radar-payload/",
+      "https://geekwire.com/2026/satellite-radar-tech-startup-kapta-space-raises-24m-including-cash-from-bill-gates-backed-fund/",
+      "https://evertiq.com/news/2026-10-12-kapta-space-raises-24-million-series-a-secures-mti-contracts"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kapta-space-startup-americaine-radars-satellites.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4777615",
+      "auteur": "zatu222",
+      "url": "https://pixabay.com/photos/radar-radar-station-sky-radio-4777615/"
+    }
   }
 ]
