@@ -16990,5 +16990,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/clothes-clothing-fashion-store-1839935/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "radianx-startup-americaine-solaire-perovskite-objets-connectes",
+    "title": "RadianX : des modules solaires pérovskites pour objets connectés",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup RadianX",
+    "startups": [
+      {
+        "nom": "RadianX",
+        "site": "radianx.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pv-magazine-usa.com/2026/11/06/u-s-startup-secures-9-million-to-scale-production-of-22-33-efficient-perovskite-solar-modules/",
+      "https://dealroom.co/news/170058-radianx-raises-5m-seed-to-bring-perovskite-solar-to-devices/",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-16-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/radianx-startup-americaine-solaire-perovskite-objets-connectes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4045029",
+      "auteur": "Bru-nO",
+      "url": "https://pixabay.com/photos/solar-cell-solar-panel-photovoltaic-4045029/"
+    }
   }
 ]
