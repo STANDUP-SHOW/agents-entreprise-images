@@ -17048,5 +17048,34 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/houses-homes-neighborhood-1590009/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "sava-startup-americaine-administration-trusts-ia",
+    "title": "Sava : une société fiduciaire américaine qui automatise les trusts",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Sava",
+    "startups": [
+      {
+        "nom": "Sava",
+        "site": "savatrustcompany.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/sava-raises-10-million-and-launches-ai-native-nevada-chartered-trust-company",
+      "https://runtimewire.com/article/sava-raises-10m-ai-trust-administration",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-2-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sava-startup-americaine-administration-trusts-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "962364",
+      "auteur": "Edar",
+      "url": "https://pixabay.com/photos/business-signature-contract-962364/"
+    }
   }
 ]
