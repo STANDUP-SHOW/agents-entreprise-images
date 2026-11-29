@@ -16736,5 +16736,26 @@
       "auteur": "WikiImages",
       "url": "https://pixabay.com/photos/laser-laser-light-research-11646/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-contre-attaque-apple-justice-fournisseurs-secrets-industriels",
+    "title": "OpenAI contre-attaque Apple en justice et l'accuse de pressions",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "OpenAI – demande reconventionnelle contre Apple (San José)",
+    "sources": [
+      "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices",
+      "https://www.trendingtopics.eu/openai-countersues-apple-stolen-secrets-suppliers/",
+      "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-contre-attaque-apple-justice-fournisseurs-secrets-industriels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1587300",
+      "auteur": "Daniel_B_photos",
+      "url": "https://pixabay.com/photos/judge-hammer-judgement-court-1587300/"
+    }
   }
 ]
