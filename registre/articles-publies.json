@@ -16693,5 +16693,27 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/calculator-calculation-insurance-385506/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lute-leve-20-millions-dollars-ia-physique-robots-toucher-varsovie",
+    "title": "Lute lève 20 millions de dollars pour des robots dotés du toucher",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Lute – pré-amorçage et amorçage – 20 M$",
+    "sources": [
+      "https://thenextweb.com/news/lute-20m-seed-robots-touch-physical-ai",
+      "https://otb.vc/article/lute-taking-physical-ai-from-the-lab-to-real-work-sites/",
+      "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/",
+      "https://www.therecursive.com/polish-american-physical-ai-startup-lute-raises-eur17-2m-to-give-robots-a-sense-of-touch/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lute-leve-20-millions-dollars-ia-physique-robots-toucher-varsovie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7632287",
+      "auteur": "jatinderjeetu",
+      "url": "https://pixabay.com/photos/repair-background-man-technology-7632287/"
+    }
   }
 ]
