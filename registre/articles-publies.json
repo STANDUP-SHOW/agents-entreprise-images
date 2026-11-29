@@ -16930,5 +16930,35 @@
       "auteur": "zatu222",
       "url": "https://pixabay.com/photos/radar-radar-station-sky-radio-4777615/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "evos-startup-americaine-operateurs-ia-transport-industrie",
+    "title": "Evos : des opérateurs IA pour les PME du transport et de l'industrie",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Evos",
+    "startups": [
+      {
+        "nom": "Evos",
+        "site": "getevos.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://alleywatch.com/2026/10/evos-autonomous-operators-logistics-ai-agentic-operations-platform-urav-shah/",
+      "https://thenextweb.com/news/evos-9m-pre-seed-autonomous-operators-physical-economy",
+      "https://www.alleywatch.com/2026/10/nyctech-week-in-review-10-11-26-10-17-26/",
+      "https://getevos.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/evos-startup-americaine-operateurs-ia-transport-industrie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2696005",
+      "auteur": "justincobb1",
+      "url": "https://pixabay.com/photos/warehouse-bay-storehouse-industry-2696005/"
+    }
   }
 ]
