@@ -16649,5 +16649,27 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/comptabiliser-abonnement-ia-materiel-ia-locale-charge-immobilisation-pme.webp"
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lampsy-health-leve-1-1-million-euros-lampe-ia-crises-epilepsie",
+    "title": "Lampsy Health lève 1,1 M€ pour sa lampe IA qui détecte l'épilepsie",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Lampsy Health – amorçage – 1,1 M€",
+    "sources": [
+      "https://tech.eu/2026/11/27/lampsy-health-raises-eur11m-to-shine-a-light-on-undetected-night-time-seizures/",
+      "https://dailyaibrief.com/news/lampsy-health-raises-1-1m-ai-seizure-monitoring-lamp-bIm5jaOP",
+      "https://runtimewire.com/article/lampsy-health-raises-1-1m-to-take-its-seizure-detecting-bedside-lamp-into",
+      "https://startupcorners.com/digest/funding-digest-2026-11-28"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lampsy-health-leve-1-1-million-euros-lampe-ia-crises-epilepsie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6571362",
+      "auteur": "ianvanderlinde",
+      "url": "https://pixabay.com/photos/bedside-table-lamp-bedroom-bed-6571362/"
+    }
   }
 ]
