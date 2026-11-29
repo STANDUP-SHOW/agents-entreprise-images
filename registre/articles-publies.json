@@ -16842,5 +16842,35 @@
       "auteur": "fernandozhiminaicela",
       "url": "https://pixabay.com/photos/medical-equipment-medicine-4099429/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nominal-startup-americaine-donnees-essais-materiel",
+    "title": "Nominal : le logiciel qui fait parler les données d'essais du matériel",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nominal",
+    "startups": [
+      {
+        "nom": "Nominal",
+        "site": "nominal.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/11/09/ai-powered-hardware-testing-and-engineering-startup-nominal-r",
+      "https://runtimewire.com/article/nominal-raises-240m-3b-valuation-hardware-testing",
+      "https://www.builtinaustin.com/articles/nominal-secures-80m-funding-1b-valuation-20260309",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-16-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nominal-startup-americaine-donnees-essais-materiel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4927711",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-noise-and-vibration-engineer-4927711/"
+    }
   }
 ]
