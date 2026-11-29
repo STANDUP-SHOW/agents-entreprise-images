@@ -17019,5 +17019,34 @@
       "auteur": "Bru-nO",
       "url": "https://pixabay.com/photos/solar-cell-solar-panel-photovoltaic-4045029/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "stand-startup-americaine-assurance-habitation-incendies",
+    "title": "Stand : l'assurance habitation qui simule chaque maison face au feu",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Stand",
+    "startups": [
+      {
+        "nom": "Stand",
+        "site": "standinsurance.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/10/15/stand-insurance-wildfire-unicorn-raises-70-million-1-billion-valuation/",
+      "https://www.reinsurancene.ws/stand-secures-70m-series-c-funding-at-to-grow-resilient-home-insurance-business/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-19-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/stand-startup-americaine-assurance-habitation-incendies.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1590009",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/houses-homes-neighborhood-1590009/"
+    }
   }
 ]
