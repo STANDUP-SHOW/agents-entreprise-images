@@ -17224,5 +17224,43 @@
       "url": "https://pixabay.com/photos/call-center-operator-woman-support-6290278/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/transcrire-enregistrements-appels-reunions-ia-locale-ou-cloud-pme.webp"
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-rediger-fiches-produits-boutique-en-ligne-pme",
+    "title": "Un agent IA peut-il rédiger les fiches produits de la boutique en ligne d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : rédaction des fiches produits e-commerce par un agent IA",
+    "question": "Un agent IA peut-il rédiger et tenir à jour les fiches produits d'une boutique en ligne ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.journaldunet.com/solutions/dsi/1519277-peut-on-utiliser-chatgpt-pour-rediger-une-fiche-produit-e-commerce/",
+    "solutions_comparees": [
+      "Amazon (outils d'annonces IA)",
+      "Jasper",
+      "Akeneo",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/files/files/Publications/2026/guides/202603-guide-adoption-ia-commercants.pdf",
+      "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content",
+      "https://kpmg.com/av/fr/avocats/eclairages/2026/10/directive-empco-dite-ecgt.html",
+      "https://sell.amazon.com/blog/amazon-listing-ai",
+      "https://www.jasper.ai/pricing",
+      "https://help.akeneo.com/ai-enhanced-enrichment-in-the-pim",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/product-description-writer",
+      "https://zeydo.fr/agents/e-commerce-seo-specialist"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6466671",
+      "auteur": "techvaran",
+      "url": "https://pixabay.com/photos/photography-lighting-studio-6466671/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-rediger-fiches-produits-boutique-en-ligne-pme.webp"
   }
 ]
