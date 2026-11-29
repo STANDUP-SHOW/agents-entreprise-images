@@ -17262,5 +17262,42 @@
       "url": "https://pixabay.com/photos/photography-lighting-studio-6466671/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-rediger-fiches-produits-boutique-en-ligne-pme.webp"
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-mots-de-passe-acces-logiciels-pme-securite",
+    "title": "Mots de passe et accès : comment confier ses logiciels à un agent IA sans risque ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : identifiants, mots de passe et droits d'accès d'un agent IA aux logiciels",
+    "question": "Faut-il donner ses mots de passe à un agent IA, et comment lui ouvrir l'accès aux logiciels de l'entreprise sans risque ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.it-connect.fr/le-pam-face-au-defi-des-identites-non-humaines/",
+    "solutions_comparees": [
+      "Okta",
+      "Microsoft Entra Agent ID",
+      "Dust",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "https://www.cnil.fr/fr/mots-de-passe-une-nouvelle-recommandation-pour-maitriser-sa-securite",
+      "https://www.okta.com/solutions/secure-ai/",
+      "https://learn.microsoft.com/en-us/entra/agent-id/identity-professional/microsoft-entra-agent-identities-for-ai-agents",
+      "https://dust.tt/home/pricing",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/ai"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4521076",
+      "auteur": "Schluesseldienst",
+      "url": "https://pixabay.com/photos/internet-security-castle-cyber-4521076/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-mots-de-passe-acces-logiciels-pme-securite.webp"
   }
 ]
