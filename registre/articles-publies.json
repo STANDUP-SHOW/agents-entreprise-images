@@ -17137,5 +17137,55 @@
       "auteur": "tstokes",
       "url": "https://pixabay.com/photos/computers-information-technology-2652997/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-jeunes-startups-2025-2026-2026-11-29",
+    "title": "5 startups américaines nées en 2025 ou 2026 qui ont déjà levé gros",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine jeunes startups 2025-2026",
+    "startups": [
+      {
+        "nom": "Wabi",
+        "site": "wabi.ai"
+      },
+      {
+        "nom": "Sava",
+        "site": "savatrustcompany.com"
+      },
+      {
+        "nom": "Evos",
+        "site": "getevos.ai"
+      },
+      {
+        "nom": "Syncere",
+        "site": "syncere.com"
+      },
+      {
+        "nom": "Foundry Robotics",
+        "site": "foundryrobotics.com"
+      }
+    ],
+    "theme": "Jeunes startups nées en 2025-2026 déjà financées",
+    "sources": [
+      "https://pulse2.com/wabi-raises-55-million-at-1-25-billion-valuation-led-by-ivp/",
+      "https://pulse2.com/sava-raises-10-million-and-launches-ai-native-nevada-chartered-trust-company",
+      "https://alleywatch.com/2026/10/evos-autonomous-operators-logistics-ai-agentic-operations-platform-urav-shah/",
+      "https://thenextweb.com/news/evos-9m-pre-seed-autonomous-operators-physical-economy",
+      "https://pulse2.com/syncere-raises-11-million-pre-seed-round-led-by-a16z-speedrun-for-home-robotics",
+      "https://pulse2.com/foundry-robotics-raises-100-million-series-a-led-by-marlinspike-partners/",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-2-26/",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-jeunes-startups-2025-2026-2026-11-29.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1254036",
+      "auteur": "aileino",
+      "url": "https://pixabay.com/photos/audience-public-lecture-lecture-1254036/"
+    }
   }
 ]
