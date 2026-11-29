@@ -16799,5 +16799,26 @@
       "auteur": "MianShahzadRaza",
       "url": "https://pixabay.com/photos/code-programming-coding-web-2434271/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "bce-enquete-salaries-zone-euro-ia-travail-usage-hebdomadaire",
+    "title": "IA au travail : 44 % des salariés de la zone euro l'utilisent (BCE)",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Enquête BCE sur l'usage de l'IA au travail en zone euro",
+    "sources": [
+      "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
+      "https://www.clubic.com/actualite-641692-les-europeens-utilisent-l-ia-dans-leur-travail-autant-que-les-americains.html",
+      "https://www.compsmag.com/news/ecb-survey-finds-weekly-workplace-ai-use-in-europe-matches-the-united-states/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bce-enquete-salaries-zone-euro-ia-travail-usage-hebdomadaire.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "437023",
+      "auteur": "425147",
+      "url": "https://pixabay.com/photos/colleagues-seminar-presentation-437023/"
+    }
   }
 ]
