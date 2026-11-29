@@ -16671,5 +16671,27 @@
       "auteur": "ianvanderlinde",
       "url": "https://pixabay.com/photos/bedside-table-lamp-bedroom-bed-6571362/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inqase-leve-1-million-euros-cyberassurance-pme-belgique-france",
+    "title": "Inqase lève 1 M€ pour assurer les PME contre les cyberattaques",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Inqase – amorçage – 1 M€",
+    "sources": [
+      "https://tech.eu/2026/11/27/belgian-cyber-insurance-startup-inqase-raises-eur1m/",
+      "https://dealroom.co/news/176689-belgium-s-inqase-raises-1m-to-insure-smes-against-cyberattacks/",
+      "https://www.trysignalbase.com/news/funding/inqase-raises-1-1m-to-expand-cyber-insurance-for-smes",
+      "https://startupcorners.com/digest/funding-digest-2026-11-28"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inqase-leve-1-million-euros-cyberassurance-pme-belgique-france.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "385506",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/calculator-calculation-insurance-385506/"
+    }
   }
 ]
