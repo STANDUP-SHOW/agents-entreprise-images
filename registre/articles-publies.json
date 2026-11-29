@@ -16960,5 +16960,35 @@
       "auteur": "justincobb1",
       "url": "https://pixabay.com/photos/warehouse-bay-storehouse-industry-2696005/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "marklo-startup-americaine-marketing-ia-marques-shopify",
+    "title": "Marklo : l'IA qui décide quoi promouvoir pour les marques Shopify",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Marklo",
+    "startups": [
+      {
+        "nom": "Marklo",
+        "site": "marklo.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://retailtechinnovationhub.com/home/2026/9/28/forerunner-backed-startup-marklo-pulls-in-5-million-as-company-launches-agentic-marketing-platform",
+      "https://pulse2.com/marklo-raises-5-million-seed-led-by-forerunner-to-launch-agentic-marketing-platform-for-shopify-brands/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-19-26/",
+      "https://marklo.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/marklo-startup-americaine-marketing-ia-marques-shopify.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1839935",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/clothes-clothing-fashion-store-1839935/"
+    }
   }
 ]
