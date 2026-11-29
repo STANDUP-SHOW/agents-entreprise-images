@@ -17338,5 +17338,41 @@
       "url": "https://pixabay.com/photos/todo-lists-tasks-tasks-list-list-5238324/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/documenter-process-avant-confier-taches-agent-ia-pme.webp"
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "poste-vacant-difficultes-recrutement-agent-ia-relais-pme",
+    "title": "Poste vacant faute de candidats : un agent IA peut-il prendre le relais dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : poste vacant et difficultés de recrutement, un agent IA en relais",
+    "question": "Quand une PME ne trouve pas de candidat, un agent IA peut-il reprendre les tâches du poste vacant ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.francetravail.org/accueil/actualites/2026/enquete-bmo-2026-france-travail-deploie-sa-strategie-sectorielle-face-a-pres-de-2-3-millions-de-projets-de-recrutement.html?type=article",
+    "solutions_comparees": [
+      "Lindy",
+      "Claude Team",
+      "H Company",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.lindy.ai/pricing",
+      "https://claude.com/pricing",
+      "https://hcompany.ai/pricing",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/temp-agency",
+      "https://zeydo.fr/agents/assistant-recrutement",
+      "https://zeydo.fr/security"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2254656",
+      "auteur": "SimplyHuman",
+      "url": "https://pixabay.com/photos/table-office-meeting-work-business-2254656/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/poste-vacant-difficultes-recrutement-agent-ia-relais-pme.webp"
   }
 ]
