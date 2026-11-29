@@ -17299,5 +17299,44 @@
       "url": "https://pixabay.com/photos/internet-security-castle-cyber-4521076/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-mots-de-passe-acces-logiciels-pme-securite.webp"
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "documenter-process-avant-confier-taches-agent-ia-pme",
+    "title": "Faut-il documenter ses process avant de confier des tâches à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : documenter ses process (fiches de tâches) avant de déléguer à un agent IA",
+    "question": "Faut-il documenter ses process avant de confier des tâches à un agent IA, et quoi écrire ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://tensoria.fr/blog/processus-pret-a-etre-automatise-criteres",
+    "solutions_comparees": [
+      "Scribe",
+      "Microsoft Copilot Studio",
+      "Mistral AI (agents)",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://scribehow.com/pricing",
+      "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+      "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+      "https://docs.mistral.ai/agents/introduction",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/workforce",
+      "https://zeydo.fr/why-rent",
+      "https://zeydo.fr/security"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5238324",
+      "auteur": "viarami",
+      "url": "https://pixabay.com/photos/todo-lists-tasks-tasks-list-list-5238324/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/documenter-process-avant-confier-taches-agent-ia-pme.webp"
   }
 ]
