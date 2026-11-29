@@ -17077,5 +17077,34 @@
       "auteur": "Edar",
       "url": "https://pixabay.com/photos/business-signature-contract-962364/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "sunshine-buns-startup-americaine-brioches-cannelle-surgelees",
+    "title": "Sunshine Buns : la brioche à la cannelle familiale arrivée chez Target",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Sunshine Buns",
+    "startups": [
+      {
+        "nom": "Sunshine Buns",
+        "site": "sunshinebuns.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/sunshine-buns-raises-7-million-series-a-and-expands-nationwide-at-target/",
+      "https://www.foodbev.com/news/sunshine-buns-closes-7m-series-a-fundraising-round",
+      "https://startup.utah.gov/how-sunshine-buns-grew-from-a-family-recipe-to-a-thriving-business/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sunshine-buns-startup-americaine-brioches-cannelle-surgelees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4421067",
+      "auteur": "monicore",
+      "url": "https://pixabay.com/photos/cinnamon-rolls-dessert-pastry-sweet-4421067/"
+    }
   }
 ]
