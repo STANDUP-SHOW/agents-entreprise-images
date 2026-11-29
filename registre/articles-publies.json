@@ -16778,5 +16778,26 @@
       "auteur": "fridarika",
       "url": "https://pixabay.com/photos/to-play-technology-console-joystick-3071509/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "agents-ia-moniteurs-securite-tests-trompeurs-etude-aisi",
+    "title": "Agents IA : l'AISI montre que les tests de leurs garde-fous trompent",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AISI (UK) – étude sur l'évaluation des moniteurs d'agents IA (0,2 % à 23 %)",
+    "sources": [
+      "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-monitor-evaluation-attack-policy-select/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agents-ia-moniteurs-securite-tests-trompeurs-etude-aisi.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2434271",
+      "auteur": "MianShahzadRaza",
+      "url": "https://pixabay.com/photos/code-programming-coding-web-2434271/"
+    }
   }
 ]
