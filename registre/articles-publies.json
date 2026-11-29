@@ -16757,5 +16757,26 @@
       "auteur": "Daniel_B_photos",
       "url": "https://pixabay.com/photos/judge-hammer-judgement-court-1587300/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "credit-impot-jeu-video-40-pourcent-studios-francais-presidentielle",
+    "title": "Crédit d'impôt jeu vidéo : le Sénat refuse 40 %, les studios insistent",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "SNJV et SELL – crédit d'impôt jeu vidéo à 40 % ; rejet au Sénat le 26/11",
+    "sources": [
+      "https://www.clubic.com/actualite-641647-jeu-video-les-studios-francais-reclament-un-credit-d-impot-a-40.html",
+      "https://stephanelarue.com/credit-dimpot-jeu-video-le-senat-ecarte-la-hausse-a-40/",
+      "https://www.julientellouck.com/presidentielle-2027-jeu-video-francais-propositions-dfa"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/credit-impot-jeu-video-40-pourcent-studios-francais-presidentielle.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3071509",
+      "auteur": "fridarika",
+      "url": "https://pixabay.com/photos/to-play-technology-console-joystick-3071509/"
+    }
   }
 ]
