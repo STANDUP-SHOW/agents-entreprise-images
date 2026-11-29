@@ -17106,5 +17106,36 @@
       "auteur": "monicore",
       "url": "https://pixabay.com/photos/cinnamon-rolls-dessert-pastry-sweet-4421067/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-daytona-sandboxes-agents-ia-facturees-seconde",
+    "title": "Business model de Daytona : des machines pour agents IA à la seconde",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Daytona",
+    "startups": [
+      {
+        "nom": "Daytona",
+        "site": "daytona.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://tech.eu/2026/10/20/daytona-hits-1b-valuation-with-60m-series-b-for-ai-agent-cloud/",
+      "https://pulse2.com/daytona-raises-60-million-series-b-at-1-billion-valuation-to-build-agent-cloud-infrastructure/",
+      "https://tech.eu/2026/02/06/daytona-raises-24m-series-a-to-build-agent-native-compute-infrastructure/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-26-26/",
+      "https://www.daytona.io/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-daytona-sandboxes-agents-ia-facturees-seconde.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2652997",
+      "auteur": "tstokes",
+      "url": "https://pixabay.com/photos/computers-information-technology-2652997/"
+    }
   }
 ]
