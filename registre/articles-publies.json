@@ -16715,5 +16715,26 @@
       "auteur": "jatinderjeetu",
       "url": "https://pixabay.com/photos/repair-background-man-technology-7632287/"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "thales-rachat-lumibird-lasers-photonique-lannion-defense",
+    "title": "Thales veut racheter Lumibird pour créer un champion européen du laser",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Thales – négociations exclusives rachat 51,6 % de Lumibird",
+    "sources": [
+      "https://www.financialcontent.com/article/actus-2026-11-27-lumibird-thales-entre-en-ngociations-exclusives-en-vue-dacqurir-une-participation-majoritaire-dans-lumibird-et-poser-les-fondations-dune-plateforme-europenne-dans-la-photonique",
+      "https://www.clubic.com/actualite-641578-thales-veut-racheter-le-specialiste-breton-des-lasers-lumibird.html",
+      "https://fr.finance.yahoo.com/actualites/thales-veut-mettre-main-lumibird-084448413.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/thales-rachat-lumibird-lasers-photonique-lannion-defense.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "11646",
+      "auteur": "WikiImages",
+      "url": "https://pixabay.com/photos/laser-laser-light-research-11646/"
+    }
   }
 ]
