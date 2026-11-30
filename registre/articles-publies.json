@@ -17504,5 +17504,27 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564784/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "astrobase-leve-75-millions-dollars-fusee-reutilisable-inde",
+    "title": "Astrobase lève 75 millions de dollars pour une fusée réutilisable",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Astrobase – série A de 75 M$ menée par Peak XV – 30/11/2026",
+    "sources": [
+      "https://officechai.com/startups/bengaluru-based-astrobase-raises-75-million-series-a-to-build-reusable-rockets/",
+      "https://mlq.ai/news/indias-astrobase-raises-75-million-for-a-raptor-style-reusable-rocket/",
+      "https://www.thebrief.news/en/standard/article/48440/astrobase-raises-75m-to-build-reusable-rockets-its-engine-test-is-the-real-milestone",
+      "https://dailypioneer.com/technology/astrobase-800-crore-andhra-pradesh-testing-site-500-crore-karnataka-facility"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/astrobase-leve-75-millions-dollars-fusee-reutilisable-inde.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "693273",
+      "auteur": "SpaceX-Imagery",
+      "url": "https://pixabay.com/photos/rocket-launch-spacex-lift-off-693273/"
+    }
   }
 ]
