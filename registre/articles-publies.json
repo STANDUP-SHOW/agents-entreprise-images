@@ -17526,5 +17526,29 @@
       "auteur": "SpaceX-Imagery",
       "url": "https://pixabay.com/photos/rocket-launch-spacex-lift-off-693273/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "virtualbrain-leve-4-millions-euros-ia-cabinets-conseil",
+    "title": "VirtualBrain lève 4 millions d'euros pour l'IA des cabinets de conseil",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "VirtualBrain – série A de 4 M€ menée par Odyssée Venture – 24-27/11/2026",
+    "sources": [
+      "https://www.planet-fintech.com/VirtualBrain-leve-4M-pour-faire-des-cabinets-de-conseil-les-architectes-de-la-revolution-IA-des-entreprises_a7911.html",
+      "https://refrance.fr/virtualbrain-leve-4-millions-deuros-pour-outiller-les-cabinets-de-conseil-face-a-lia/",
+      "https://dailyaibrief.com/news/virtualbrain-raises-4-million-consulting-ai-platform-Zd3hzIKw",
+      "https://www.thesaasnews.com/news/virtualbrain-raises-4m-series-a/",
+      "https://www.startup.eu/investments/virtualbrain-4-m-11-2026",
+      "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/virtualbrain-leve-4-millions-euros-ia-cabinets-conseil.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3031678",
+      "auteur": "bertholdbrodersen",
+      "url": "https://pixabay.com/photos/consulting-edp-businessman-3031678/"
+    }
   }
 ]
