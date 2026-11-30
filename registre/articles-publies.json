@@ -17481,5 +17481,28 @@
       "auteur": "freephotocc",
       "url": "https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "match-act-asml-pays-bas-controles-exportation-puces-chine",
+    "title": "MATCH Act : les Pays-Bas veulent bloquer la loi américaine visant ASML",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "MATCH Act (H.R. 8170) – opposition des Pays-Bas, intégration envisagée au NDAA 2027 – 25-27/11/2026",
+    "sources": [
+      "https://cryptobriefing.com/congress-targets-asml-china-servicing/",
+      "https://www.theepochtimes.com/world/dutch-government-lobbies-against-us-chip-export-bill-6129583",
+      "https://www.frenchweb.fr/qu-est-ce-que-le-match-act-qui-menace-l-industrie-europeenne-des-semi-conducteurs/900000074",
+      "https://nextwavesinsight.com/match-act-semiconductor-export-controls-asml/",
+      "https://www.congress.gov/bill/119th-congress/house-bill/8170/text"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/match-act-asml-pays-bas-controles-exportation-puces-chine.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "564784",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564784/"
+    }
   }
 ]
