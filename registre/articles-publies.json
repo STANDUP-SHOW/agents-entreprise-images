@@ -17656,5 +17656,50 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-preparer-inventaire-fin-annee-stocks-pme.webp"
+  },
+  {
+    "slug": "agent-ia-traiter-demandes-rgpd-clients-droit-acces-pme",
+    "title": "Un agent IA peut-il traiter les demandes RGPD des clients, comme le droit d'accès ?",
+    "evenement": "Question PME : traiter les demandes RGPD des clients (droit d'accès, effacement) avec un agent IA dans le délai d'un mois",
+    "question": "Un agent IA peut-il traiter les demandes d'exercice des droits RGPD des clients (accès, effacement) d'une PME ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://cnil.fr/fr/droit-dacces-bilan-des-controles-de-la-cnil-dans-le-cadre-dune-action-coordonnee-europeenne (contrôles 2024 sur plaintes) ; https://www.cnil.fr/fr/professionnels-comment-repondre-une-demande-de-droit-dacces (consultés le 30/11/2026)",
+    "solutions_comparees": [
+      "OneTrust",
+      "Osano",
+      "Didomi",
+      "Witik",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/professionnels-comment-repondre-une-demande-de-droit-dacces",
+      "https://cnil.fr/fr/droit-dacces-bilan-des-controles-de-la-cnil-dans-le-cadre-dune-action-coordonnee-europeenne",
+      "https://cnil.fr/fr/droit-effacement-bilan-cnil-action-europeenne",
+      "https://www.onetrust.com/products/privacy-rights-automation/",
+      "https://www.onetrust.com/content/onetrust/us/en/about-us/all-locations",
+      "https://www.osano.com/pricing",
+      "https://www.cbinsights.com/compare/onetrust-vs-osano",
+      "https://www.didomi.io/fr/",
+      "https://www.didomi.io/fr/mentions-legales",
+      "https://www.witik.io/tarifs",
+      "https://www.witik.io/mentions-legales",
+      "https://zeydo.fr/agents/gdpr-assistant",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/faq",
+      "https://zeydo.fr/pricing"
+    ],
+    "mots": 2250,
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3930337",
+      "auteur": "Angelo_Giordano",
+      "url": "https://pixabay.com/photos/collector-documents-office-folder-3930337/"
+    },
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-traiter-demandes-rgpd-clients-droit-acces-pme.webp"
   }
 ]
