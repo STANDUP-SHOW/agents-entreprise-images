@@ -17744,5 +17744,47 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fermeture-fin-annee-agent-ia-permanence-clients-conges-pme.webp"
+  },
+  {
+    "slug": "creer-visuels-marketing-ia-pme-quel-outil-cout",
+    "title": "Créer ses visuels marketing avec l'IA : quel outil choisir pour une PME, et à quel prix ?",
+    "evenement": "Question PME : créer ses visuels marketing (photos produit, affiches, réseaux sociaux) avec l'IA, quel outil et quel coût",
+    "question": "Quel outil d'IA choisir pour créer les visuels marketing d'une PME, et à quel prix ?",
+    "theme": "choisir-une-solution",
+    "preuve_question": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence (34 % des TPE-PME génèrent texte, voix ou images avec l'IA, consulté le 30/11/2026)",
+    "solutions_comparees": [
+      "Google Gemini",
+      "ChatGPT",
+      "Mistral AI",
+      "Photoroom",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://gemini.google/fr/subscriptions/",
+      "https://chatgpt.com/fr-FR/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.photoroom.com/fr/tarifs",
+      "https://sifted.eu/articles/photoroom-43m-series-b",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/agents/graphiste-web",
+      "https://zeydo.fr/agents/community-manager-marketing",
+      "https://zeydo.fr/agents/infographiste",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/temp-agency"
+    ],
+    "mots": 2450,
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7769060",
+      "auteur": "LeeJeongSoo",
+      "url": "https://pixabay.com/photos/filming-cell-phone-prop-jewelry-7769060/"
+    },
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/creer-visuels-marketing-ia-pme-quel-outil-cout.webp"
   }
 ]
