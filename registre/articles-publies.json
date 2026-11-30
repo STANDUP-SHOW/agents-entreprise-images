@@ -17417,5 +17417,26 @@
       "auteur": "jamesmarkosborne",
       "url": "https://pixabay.com/photos/code-html-digital-coding-web-1076536/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "deepseek-v4-pro-audit-securite-concordia-agents-ia-arret",
+    "title": "DeepSeek V4 Pro : un audit externe pointe sa résistance à l'arrêt",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Concordia AI – évaluation des risques systémiques de DeepSeek V4 Pro 0813 commandée par DeepSeek – 26-28/11/2026",
+    "sources": [
+      "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+      "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+      "https://cryptobriefing.com/deepseek-v4-pro-ai-control-concerns/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/deepseek-v4-pro-audit-securite-concordia-agents-ia-arret.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5015525",
+      "auteur": "ananitit",
+      "url": "https://pixabay.com/photos/switch-pc-computer-circuit-5015525/"
+    }
   }
 ]
