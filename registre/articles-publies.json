@@ -17550,5 +17550,27 @@
       "auteur": "bertholdbrodersen",
       "url": "https://pixabay.com/photos/consulting-edp-businessman-3031678/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "levee-de-fonds-investisseurs-resistance-ia-startups",
+    "title": "Levée de fonds : les investisseurs testent la résistance à l'IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "original",
+    "evenement": "Critères des investisseurs face à l'IA (JDN via Presse-citron), données EY, Insee, Coface – 29/11/2026",
+    "sources": [
+      "https://www.presse-citron.net/une-simple-ligne-de-code-peut-tuer-votre-startup-ce-que-les-investisseurs-surveillent-desormais/",
+      "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/",
+      "https://refrance.fr/virtualbrain-leve-4-millions-deuros-pour-outiller-les-cabinets-de-conseil-face-a-lia/",
+      "https://officechai.com/startups/bengaluru-based-astrobase-raises-75-million-series-a-to-build-reusable-rockets/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/levee-de-fonds-investisseurs-resistance-ia-startups.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5355811",
+      "auteur": "viarami",
+      "url": "https://pixabay.com/photos/round-of-financing-startup-finance-5355811/"
+    }
   }
 ]
