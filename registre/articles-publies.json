@@ -17374,5 +17374,27 @@
       "url": "https://pixabay.com/photos/table-office-meeting-work-business-2254656/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/poste-vacant-difficultes-recrutement-agent-ia-relais-pme.webp"
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "stripe-black-friday-record-achats-agents-ia-commerce-agentique",
+    "title": "Black Friday : les agents IA battent leur record d'achats chez Stripe",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Stripe (Ernie Tedeschi) – données Link sur les achats par agents IA au Black Friday – 28/11/2026",
+    "sources": [
+      "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "https://chipdispatch.com/articles/ai-shopping-agents-hit-record-volume-on-black-friday-stripe-data-shows",
+      "https://mlq.ai/news/stripe-says-black-friday-was-the-busiest-day-yet-for-ai-shopping-agents/",
+      "https://huggingnews.com/ai/stripes-black-friday-ai-agent-spending-rose-95percent-lags-245percent-us-faff9eae"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/stripe-black-friday-record-achats-agents-ia-commerce-agentique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2125548",
+      "auteur": "JESHOOTS-com",
+      "url": "https://pixabay.com/photos/wallet-money-credit-card-online-2125548/"
+    }
   }
 ]
