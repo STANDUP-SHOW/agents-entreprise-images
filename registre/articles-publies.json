@@ -17438,5 +17438,27 @@
       "auteur": "ananitit",
       "url": "https://pixabay.com/photos/switch-pc-computer-circuit-5015525/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-data-center-farciennes-wallonie-arret-chantier-permis",
+    "title": "Google stoppe son data center de Farciennes sur ordre de la Wallonie",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Google – arrêt du chantier de data center de Farciennes sur ordre de la Région wallonne – 26-29/11/2026",
+    "sources": [
+      "https://thenextweb.com/news/google-data-centre-wallonia-halt-farciennes-permit",
+      "https://www.yahoo.com/news/world/articles/google-halts-construction-belgian-data-135150686.html",
+      "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+      "https://political.org/2026/11/29/google-halts-construction-of-belgian-data-center-after-walloon-officials-cite-missing-permit/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-data-center-farciennes-wallonie-arret-chantier-permis.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1804030",
+      "auteur": "AS_Photography",
+      "url": "https://pixabay.com/photos/building-crane-construction-site-1804030/"
+    }
   }
 ]
