@@ -17614,5 +17614,47 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fournisseur-ia-retire-modele-agents-cloud-stabilite-pme.webp"
+  },
+  {
+    "slug": "agent-ia-preparer-inventaire-fin-annee-stocks-pme",
+    "title": "Un agent IA peut-il aider à préparer l'inventaire de fin d'année d'une PME ?",
+    "evenement": "Question PME : préparer l'inventaire annuel de fin d'année avec un agent IA (comptage, écarts, dossier de clôture)",
+    "question": "Un agent IA peut-il aider une PME à préparer et contrôler son inventaire de fin d'année ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://l-expert-comptable.com/fiches-pratiques/comment-realiser-un-inventaire.html ; https://www.keobiz.fr/fiches-pratiques/inventaire-annuel-obligations/ (consultés le 30/11/2026)",
+    "solutions_comparees": [
+      "Microsoft Dynamics 365 Business Central",
+      "Sortly",
+      "Odoo",
+      "Axonaut",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://l-expert-comptable.com/fiches-pratiques/comment-realiser-un-inventaire.html",
+      "https://www.keobiz.fr/fiches-pratiques/inventaire-annuel-obligations/",
+      "https://www.microsoft.com/fr-fr/dynamics-365/products/business-central/pricing",
+      "https://www.sortly.com/pricing/",
+      "https://builtin.com/company/sortly",
+      "https://www.odoo.com/fr_FR/pricing",
+      "https://axonaut.com/content/prix",
+      "https://www.solutions-numeriques.com/communiques/axonaut-passe-la-barre-des-10-millions-deuros-de-chiffre-daffaires/",
+      "https://zeydo.fr/agents/stock-control-assistant",
+      "https://zeydo.fr/agents/agent-stocks-industriels",
+      "https://zeydo.fr/temp-agency",
+      "https://zeydo.fr/pricing"
+    ],
+    "mots": 2300,
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5983140",
+      "auteur": "KaweewatT",
+      "url": "https://pixabay.com/photos/hand-product-finished-goods-5983140/"
+    },
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-preparer-inventaire-fin-annee-stocks-pme.webp"
   }
 ]
