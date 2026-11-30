@@ -17460,5 +17460,26 @@
       "auteur": "AS_Photography",
       "url": "https://pixabay.com/photos/building-crane-construction-site-1804030/"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lenovo-chatgpt-preinstalle-pc-windows-openai-credits-entreprises",
+    "title": "Lenovo préinstalle ChatGPT sur ses PC pros, OpenAI offre 100 dollars",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Lenovo préinstalle ChatGPT sur des PC Windows 11 professionnels, crédits OpenAI de 100 $ par poste – 27-29/11/2026",
+    "sources": [
+      "https://www.windowslatest.com/2026/11/28/the-worlds-biggest-pc-maker-lenovo-now-preloads-chatgpt-on-windows-11-pcs-like-bloatware-and-openai-pays-businesses-100-a-seat-to-use-that-copy/",
+      "https://thewincentral.com/lenovo-preloads-chatgpt-windows-11-business-laptops-openai-credits/",
+      "https://tbreak.com/lenovo-chatgpt-windows-11-business-laptops/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lenovo-chatgpt-preinstalle-pc-windows-openai-credits-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1478822",
+      "auteur": "freephotocc",
+      "url": "https://pixabay.com/photos/laptop-coffee-notebook-pen-glasses-1478822/"
+    }
   }
 ]
