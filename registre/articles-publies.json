@@ -17701,5 +17701,48 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-traiter-demandes-rgpd-clients-droit-acces-pme.webp"
+  },
+  {
+    "slug": "fermeture-fin-annee-agent-ia-permanence-clients-conges-pme",
+    "title": "Pendant les congés de fin d'année, un agent IA peut-il assurer la permanence clients ?",
+    "evenement": "Question PME : assurer la permanence clients (téléphone, courriel, chat) par un agent IA pendant la fermeture de fin d'année",
+    "question": "Un agent IA peut-il assurer la permanence clients d'une PME pendant les congés de fin d'année ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://blog.hubspot.fr/service/annonce-fermeture-vacances (consulté le 30/11/2026)",
+    "solutions_comparees": [
+      "Intercom Fin",
+      "Zendesk",
+      "Ringover",
+      "Crisp",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://blog.hubspot.fr/service/annonce-fermeture-vacances",
+      "https://www.intercom.com/pricing",
+      "https://www.intercom.com/about",
+      "https://www.zendesk.fr/pricing/",
+      "https://www.zendesk.fr/company/",
+      "https://www.ringover.fr/tarifs",
+      "https://www.ringover.fr/mentions-legales",
+      "https://crisp.chat/fr/pricing/",
+      "https://zeydo.fr/standard-telephonique",
+      "https://zeydo.fr/voice",
+      "https://zeydo.fr/agents/receptionniste-virtuel",
+      "https://zeydo.fr/temp-agency",
+      "https://zeydo.fr/pricing"
+    ],
+    "mots": 2200,
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4584328",
+      "auteur": "elverc117",
+      "url": "https://pixabay.com/photos/christmas-winter-festival-winter-4584328/"
+    },
+    "date": "2026-11-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fermeture-fin-annee-agent-ia-permanence-clients-conges-pme.webp"
   }
 ]
