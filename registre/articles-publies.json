@@ -18272,5 +18272,59 @@
       "auteur": "rupixen",
       "url": "https://pixabay.com/photos/pen-notebook-notepad-diary-4337521/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-marques-grand-public-2026-12-01",
+    "title": "5 jeunes marques américaines qui conquièrent les rayons des magasins",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : marques grand public",
+    "startups": [
+      {
+        "nom": "Jesse & Ben's",
+        "site": "jesseandbens.com"
+      },
+      {
+        "nom": "Freestyle Snacks",
+        "site": "freestylesnacking.com"
+      },
+      {
+        "nom": "Sunshine Buns",
+        "site": "sunshinebuns.com"
+      },
+      {
+        "nom": "EZ Bombs",
+        "site": "ezbombs.com"
+      },
+      {
+        "nom": "POV Beauty",
+        "site": "povbeauty.com"
+      }
+    ],
+    "theme": "5 jeunes marques grand public américaines qui conquièrent les rayons",
+    "sources": [
+      "https://pulse2.com/jesse-bens-raises-10-million-series-a-as-clean-label-fry-brand-expands-nationally/",
+      "https://athletechnews.com/jesse-bens-scores-10-million-seed-oil-free-french-fries/",
+      "https://www.refrigeratedfrozenfood.com/articles/103673-jesse-and-bens-launches-nationally-at-whole-foods-market-hitting-1-500-retail-doors-in-first-year",
+      "https://www.foodbusinessnews.net/articles/31360-freestyle-snacks-raises-5-million-in-seed-round",
+      "https://www.preparedfoods.com/articles/126614-freestyle-snacks-premium-olive-snacks",
+      "https://pulse2.com/sunshine-buns-raises-7-million-series-a-and-expands-nationwide-at-target/",
+      "https://www.foodbev.com/news/sunshine-buns-closes-7m-series-a-fundraising-round",
+      "https://startup.utah.gov/how-sunshine-buns-grew-from-a-family-recipe-to-a-thriving-business/",
+      "https://pulse2.com/ez-bombs-raises-25-million-series-a-led-by-cavu-consumer-partners/",
+      "https://www.under30ceo.com/series-a-funding-ez-bombs-25m/",
+      "https://pulse2.com/pov-beauty-secures-series-a-led-by-silas-capital-to-accelerate-skin-prep-growth/",
+      "https://cosmeticsbusiness.com/mikayla-nogueira-s-pov-beauty-secures-15-million-investment"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-marques-grand-public-2026-12-01.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1165437",
+      "auteur": "Alexas_Fotos",
+      "url": "https://pixabay.com/photos/shopping-business-retail-trade-1165437/"
+    }
   }
 ]
