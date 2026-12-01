@@ -18097,5 +18097,34 @@
       "auteur": "WayneJackson",
       "url": "https://pixabay.com/photos/airport-radar-airport-radar-tower-6599449/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "everful-startup-americaine-sourcing-usines-detaillants",
+    "title": "Everful : la startup qui relie les petits commerçants aux usines",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Everful",
+    "startups": [
+      {
+        "nom": "Everful",
+        "site": "everfulwholesale.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/?p=3190407",
+      "https://www.unite.ai/?p=526880",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-23-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/everful-startup-americaine-sourcing-usines-detaillants.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9483157",
+      "auteur": "constructionestimate",
+      "url": "https://pixabay.com/photos/truckload-freight-services-9483157/"
+    }
   }
 ]
