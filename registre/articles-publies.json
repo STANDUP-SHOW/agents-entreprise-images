@@ -17959,5 +17959,26 @@
       "auteur": "Bangladeshipictures",
       "url": "https://pixabay.com/photos/woman-technology-workplace-office-6587249/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "kepler-communications-leve-430-millions-dollars-satellites-laser",
+    "title": "Kepler lève 430 millions de dollars pour son réseau satellite laser",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Kepler Communications – série D – 430 M$ (Georgian), total > 650 M$ – 30/11/2026",
+    "sources": [
+      "https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/",
+      "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+      "https://beinsure.com/news/kepler-communications-raises-430mn-series-d/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kepler-communications-leve-430-millions-dollars-satellites-laser.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "991",
+      "auteur": "NASA-Imagery",
+      "url": "https://pixabay.com/photos/space-walk-astronaut-nasa-aerospace-991/"
+    }
   }
 ]
