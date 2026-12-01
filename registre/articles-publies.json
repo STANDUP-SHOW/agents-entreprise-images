@@ -18500,5 +18500,52 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/glasses-magnifying-analyzing-5146199/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "nis-2-pme-concernee-agents-ia-cybersecurite",
+    "title": "NIS 2 : ma PME est-elle concernée, et que change la directive pour ses outils d'IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : NIS 2 après le vote de l'Assemblée du 17/11/2026 et outils d'IA",
+    "question": "Ma PME est-elle concernée par NIS 2, et que change la directive pour ses outils d'IA ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://monespacenis2.cyber.gouv.fr/ (test ANSSI « Savoir si votre entité est concernée ») ; https://www.m2iformation.fr/actualite/offre-nis-2/ (23/11/2026)",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Anthropic Claude Team",
+      "Mistral AI (Vibe)",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://monespacenis2.cyber.gouv.fr/",
+      "https://www.assemblee-nationale.fr/dyn/17/scrutins/9916",
+      "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+      "https://www.solutions-numeriques.com/nis2-la-loi-resilience-avance-a-lassemblee-mais-les-entreprises-devront-encore-patienter/",
+      "https://www.leto.legal/news/nis-2-loi-resilience-adoptee-assemblee-464-voix-17-novembre-2026",
+      "https://www.m2iformation.fr/actualite/offre-nis-2/",
+      "https://www.wardyn.fr/blog/nis2-transposition-francaise-application/",
+      "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "https://privacy.claude.com/en/articles/10015870-what-certifications-has-anthropic-obtained",
+      "https://claude.com/pricing",
+      "https://help.mistral.ai/en/articles/323772-do-you-have-soc2-or-iso27001-certification",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/security",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/agents/soc-analyst-junior",
+      "https://zeydo.fr/agents/cybersecurity-operations-analyst",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nis-2-pme-concernee-agents-ia-cybersecurite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1245122",
+      "auteur": "ElasticComputeFarm",
+      "url": "https://pixabay.com/photos/ethernet-data-internet-network-1245122/"
+    }
   }
 ]
