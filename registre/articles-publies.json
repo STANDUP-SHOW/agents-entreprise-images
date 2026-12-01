@@ -18068,5 +18068,34 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/guy-man-male-people-hand-hold-2616375/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "austin-sensing-company-startup-americaine-detection-drones",
+    "title": "Austin Sensing Company : la startup texane qui détecte les drones",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Austin Sensing Company",
+    "startups": [
+      {
+        "nom": "Austin Sensing Company",
+        "site": "austinsensing.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.tectonicdefense.com/?p=24547",
+      "https://www.vcbacked.co/company/austin-sensing-company",
+      "https://austinsensing.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/austin-sensing-company-startup-americaine-detection-drones.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6599449",
+      "auteur": "WayneJackson",
+      "url": "https://pixabay.com/photos/airport-radar-airport-radar-tower-6599449/"
+    }
   }
 ]
