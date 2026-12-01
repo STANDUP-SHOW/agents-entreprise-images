@@ -17831,5 +17831,27 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/business-working-laptop-macbook-925900/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ia-au-travail-salaries-francais-outils-ia-agents-etude-hp-2026",
+    "title": "IA au travail : 46 % des salariés français l’utilisent chaque semaine",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "HP Work Relationship Index 2026 – résultats France (Maddyness, 30/11/2026) et monde",
+    "sources": [
+      "https://www.maddyness.com/2026/11/30/ia-travail-accompagnement-salaries/",
+      "https://www.hp.com/us-en/newsroom/blogs/2026/making-ai-work-for-employees.html",
+      "https://www.ot.gr/2026/11/29/texnologia/hp-work-relationship-index-2026-to-47-ton-ergazomenon-xrisimopoiei-idi-ai-agents",
+      "https://rallies.ai/news/hp-work-relationship-index-2026-shows-healthy-work-relationships-rise-to-29-d007342e944d3156"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-au-travail-salaries-francais-outils-ia-agents-etude-hp-2026.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1828124",
+      "auteur": "acan2016",
+      "url": "https://pixabay.com/photos/office-meeting-meeting-room-1828124/"
+    }
   }
 ]
