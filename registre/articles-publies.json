@@ -17896,5 +17896,26 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/stock-market-charts-graphs-finance-2616931/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "photoroom-video-ad-maker-publicites-video-ia-commerce-agentique",
+    "title": "Photoroom mise sur la vidéo IA pour séduire le commerce agentique",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Photoroom – virage vers la vidéo (Video Ad Maker), entretien de Matthieu Rouif à Maddyness – 30/11/2026",
+    "sources": [
+      "https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/",
+      "https://www.photoroom.com/inside-photoroom/video-ad-maker-launch",
+      "https://www.photoroom.com/tools/video-generator/ad-maker"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/photoroom-video-ad-maker-publicites-video-ia-commerce-agentique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "791029",
+      "auteur": "kaboompics",
+      "url": "https://pixabay.com/photos/technology-laptop-keyboard-computer-791029/"
+    }
   }
 ]
