@@ -18418,5 +18418,46 @@
       "auteur": "marin-bel",
       "url": "https://pixabay.com/photos/wire-technique-connection-798475/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-rediger-contrats-cgv-pme",
+    "title": "Un agent IA peut-il rédiger les contrats et les CGV d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : rédaction des contrats et CGV par un agent IA",
+    "question": "Un agent IA peut-il rédiger les contrats et les conditions générales de vente d'une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.swim.legal/blog/ia-usages-tpe-pme (blog d'avocats pour TPE-PME, consulté le 2026-12-01) ; https://bpifrance-creation.fr/sites/default/files/Support_Recours%20IA.pdf",
+    "solutions_comparees": [
+      "Ironclad",
+      "Anthropic Claude Team",
+      "Tomorro",
+      "Mistral Vibe Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F33527?profil=tout",
+      "https://www.swim.legal/blog/ia-usages-tpe-pme",
+      "https://ironcladapp.com/pricing",
+      "https://ironcladapp.com/about",
+      "https://claude.com/pricing",
+      "https://www.tomorro.com/fr/tarifs",
+      "https://www.tomorro.com/fr/mentions-legales",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/juriste-junior",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-rediger-contrats-cgv-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6951993",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/contract-agreement-6951993/"
+    }
   }
 ]
