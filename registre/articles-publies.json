@@ -17809,5 +17809,27 @@
       "auteur": "BookBabe",
       "url": "https://pixabay.com/photos/control-center-laboratory-nasa-jpl-1054460/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "amazon-quick-docs-suite-bureautique-agents-ia-microsoft-google",
+    "title": "Amazon lance Quick, une suite bureautique pensée pour les agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AWS – lancement de Quick Docs, Quick Sheets et Quick Slides (re:Invent) – 30/11/2026",
+    "sources": [
+      "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+      "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick/",
+      "https://siecledigital.fr/2026/11/30/amazon-entre-dans-la-bataille-des-suites-bureautiques-et-defie-microsoft-et-google/",
+      "https://www.clubic.com/actualite-641974-amazon-lance-sa-suite-bureautique-pour-concurrencer-microsoft.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amazon-quick-docs-suite-bureautique-agents-ia-microsoft-google.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "925900",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/business-working-laptop-macbook-925900/"
+    }
   }
 ]
