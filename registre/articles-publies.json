@@ -17875,5 +17875,26 @@
       "auteur": "USA-Reiseblogger",
       "url": "https://pixabay.com/photos/code-coding-computer-data-3385504/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "canva-valorisation-27-milliards-msci-baisse-35-pourcent-cout-ia",
+    "title": "Canva perd 35 % de sa valorisation selon MSCI, à 27,5 milliards",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Canva – estimation MSCI à 27,5 Md$ (-35 % vs 42 Md$ en 2025) – Capital Brief 29/11/2026",
+    "sources": [
+      "https://www.capitalbrief.com/article/us-index-giant-msci-values-canva-below-its-aussie-vc-shareholders-be6eab21-f365-450f-bcb8-5aae4b17c1bb/",
+      "https://www.startupdaily.net/topic/business/a-broker-survey-drops-canvas-valuation-by-another-8-billion-21-below-local-vcs/",
+      "https://stockanalysis.com/private/canva/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/canva-valorisation-27-milliards-msci-baisse-35-pourcent-cout-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2616931",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/stock-market-charts-graphs-finance-2616931/"
+    }
   }
 ]
