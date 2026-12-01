@@ -18039,5 +18039,34 @@
       "auteur": "pixelcreatures",
       "url": "https://pixabay.com/photos/security-protection-antivirus-265130/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mia-labs-startup-americaine-ia-concessionnaires-auto",
+    "title": "Mia Labs : l'agent IA texan qui répond au téléphone des concessions",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mia Labs",
+    "startups": [
+      {
+        "nom": "Mia Labs",
+        "site": "mia.inc"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://aijourn.com/mia-labs-raises-20m-series-a-to-power-the-ai-super-employee-behind-350-dealerships/",
+      "https://www.builtinaustin.com/articles/mia-labs-raises-20m-series-a-20260122",
+      "https://www.voiceaispace.com/tool/mia-labs"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mia-labs-startup-americaine-ia-concessionnaires-auto.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2616375",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/guy-man-male-people-hand-hold-2616375/"
+    }
   }
 ]
