@@ -17917,5 +17917,26 @@
       "auteur": "kaboompics",
       "url": "https://pixabay.com/photos/technology-laptop-keyboard-computer-791029/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "riverlane-leve-140-millions-dollars-correction-erreurs-quantiques",
+    "title": "Riverlane lève 140 millions de dollars et devient licorne du quantique",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Riverlane – série D – 140 M$ (Planet First Partners, Nvidia, AMD), valorisation > 1,2 Md$ – 30/11/2026",
+    "sources": [
+      "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/",
+      "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation/",
+      "https://www.riverlane.com/news"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/riverlane-leve-140-millions-dollars-correction-erreurs-quantiques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4922430",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-broadcast-4922430/"
+    }
   }
 ]
