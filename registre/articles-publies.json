@@ -18156,5 +18156,34 @@
       "auteur": "Campaign_Creators",
       "url": "https://pixabay.com/photos/work-team-office-meeting-teamwork-3828297/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "applied-compute-startup-americaine-ia-sur-mesure",
+    "title": "Applied Compute : les ex-OpenAI qui forment des IA sur mesure",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Applied Compute",
+    "startups": [
+      {
+        "nom": "Applied Compute",
+        "site": "appliedcompute.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/",
+      "https://www.thesaasnews.com/news/applied-compute-raises-350m-growth-capital/",
+      "https://www.appliedcompute.com/company/fundraise"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/applied-compute-startup-americaine-ia-sur-mesure.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6090254",
+      "auteur": "webandi",
+      "url": "https://pixabay.com/photos/computer-laptop-notebook-calculator-6090254/"
+    }
   }
 ]
