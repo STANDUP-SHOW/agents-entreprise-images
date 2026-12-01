@@ -18126,5 +18126,35 @@
       "auteur": "constructionestimate",
       "url": "https://pixabay.com/photos/truckload-freight-services-9483157/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "town-startup-americaine-assistants-ia-equipes",
+    "title": "Town : la startup qui donne un assistant IA à chaque salarié",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Town",
+    "startups": [
+      {
+        "nom": "Town",
+        "site": "town.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/town-108m-series-b-1b-valuation-ai-assistants",
+      "https://fintech.global/2025/03/17/town-secures-18m-to-revolutionise-tax-support-for-small-businesses/",
+      "https://dealroom.co/companies/town-2/",
+      "https://techfundingnews.com/town-raises-108m-at-1b-valuation-as-ai-assistants-learn-to-work-across-teams/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/town-startup-americaine-assistants-ia-equipes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3828297",
+      "auteur": "Campaign_Creators",
+      "url": "https://pixabay.com/photos/work-team-office-meeting-teamwork-3828297/"
+    }
   }
 ]
