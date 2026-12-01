@@ -17938,5 +17938,26 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-broadcast-4922430/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ace-waves-leve-8-6-millions-euros-agents-ia-service-client",
+    "title": "Ace Waves lève 8,6 millions d’euros pour automatiser le service client",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Ace Waves – levée de 8,6 M€ / 10 M$ (3VC, DIG Ventures) – 30/11/2026",
+    "sources": [
+      "https://www.therecursive.com/lithuanian-ace-waves-raises-eur8-6m-to-take-its-customer-service-agents-to-the-uk-and-us/",
+      "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/ace-waves-raises-10-million-to-expand-across-the-us-and-uk/2479806",
+      "https://pulse2.com/ace-waves-raises-10-million-to-expand-ai-customer-service-across-u-s-and-u-k/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ace-waves-leve-8-6-millions-euros-agents-ia-service-client.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6587249",
+      "auteur": "Bangladeshipictures",
+      "url": "https://pixabay.com/photos/woman-technology-workplace-office-6587249/"
+    }
   }
 ]
