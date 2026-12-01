@@ -17980,5 +17980,35 @@
       "auteur": "NASA-Imagery",
       "url": "https://pixabay.com/photos/space-walk-astronaut-nasa-aerospace-991/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "casap-startup-americaine-litiges-bancaires-ia",
+    "title": "Casap : les agents IA new-yorkais qui tranchent les litiges bancaires",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Casap",
+    "startups": [
+      {
+        "nom": "Casap",
+        "site": "casap.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.alleywatch.com/2026/11/casap-ai-agents-financial-services-dispute-automation-first-party-fraud-chargeback-shanthi-shanmugam/",
+      "https://thepaypers.com/fintech/news/casap-raises-usd-56-mln-series-b-for-ai-agents-in-financial-services",
+      "https://pulse2.com/casap-raises-56-million-series-b-to-expand-agentic-ai-platform-for-financial-services/",
+      "https://yespress.io/shanthi-shanmugam.md"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/casap-startup-americaine-litiges-bancaires-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "926862",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/credit-card-payment-transaction-926862/"
+    }
   }
 ]
