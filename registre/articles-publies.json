@@ -17853,5 +17853,27 @@
       "auteur": "acan2016",
       "url": "https://pixabay.com/photos/office-meeting-meeting-room-1828124/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cursor-devient-grok-build-spacexsi-editeur-code-ia-developpeurs",
+    "title": "Cursor devient Grok Build : SpaceXSI efface une marque à 60 milliards",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "SpaceXSI – Cursor renommé Grok Build et application réécrite – 30/11/2026",
+    "sources": [
+      "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+      "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+      "https://teslanorth.com/2026/11/30/cursor-grok-build-rebrand-desktop-terminal/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cursor-devient-grok-build-spacexsi-editeur-code-ia-developpeurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3385504",
+      "auteur": "USA-Reiseblogger",
+      "url": "https://pixabay.com/photos/code-coding-computer-data-3385504/"
+    }
   }
 ]
