@@ -18185,5 +18185,34 @@
       "auteur": "webandi",
       "url": "https://pixabay.com/photos/computer-laptop-notebook-calculator-6090254/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ez-bombs-startup-americaine-assaisonnements-mexicains",
+    "title": "EZ Bombs : la startup familiale qui met la birria en boule",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup EZ Bombs",
+    "startups": [
+      {
+        "nom": "EZ Bombs",
+        "site": "ezbombs.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/ez-bombs-raises-25-million-series-a-led-by-cavu-consumer-partners/",
+      "https://www.under30ceo.com/series-a-funding-ez-bombs-25m/",
+      "https://www.ezbombs.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ez-bombs-startup-americaine-assaisonnements-mexicains.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5932654",
+      "auteur": "ebaalparra",
+      "url": "https://pixabay.com/photos/tacos-tortilla-salsa-mexican-food-5932654/"
+    }
   }
 ]
