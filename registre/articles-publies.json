@@ -18326,5 +18326,52 @@
       "auteur": "Alexas_Fotos",
       "url": "https://pixabay.com/photos/shopping-business-retail-trade-1165437/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "protocole-mcp-agents-ia-pme-connecter-logiciels",
+    "title": "Protocole MCP : faut-il s'en soucier pour connecter les agents IA d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : protocole MCP et connexion des agents IA aux logiciels",
+    "question": "Qu'est-ce que le protocole MCP et faut-il l'exiger pour connecter les agents IA d'une PME à ses logiciels ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://www.sage.com/fr-fr/blog/glossaire/mcp-model-context-protocol/ (glossaire Sage pour dirigeants, consulté le 2026-12-01) ; https://www.futura-sciences.com/tech/definitions/ia-generative-mcp-28423/",
+    "solutions_comparees": [
+      "Anthropic Claude Team",
+      "Microsoft Copilot Studio",
+      "Zapier MCP",
+      "Mistral Vibe Team",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp",
+      "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio",
+      "https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp",
+      "https://claude.com/pricing",
+      "https://zapier.com/mcp",
+      "https://zapier.com/pricing",
+      "https://docs.mistral.ai/le-chat/knowledge-integrations/connectors/mcp-connectors",
+      "https://mistral.ai/pricing",
+      "https://docs.dust.tt/docs/remote-mcp-server",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/",
+      "https://zeydo.fr/skills",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/workforce"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/protocole-mcp-agents-ia-pme-connecter-logiciels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1866784",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/man-chair-computer-desk-sit-1866784/"
+    }
   }
 ]
