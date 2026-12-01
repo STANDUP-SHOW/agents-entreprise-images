@@ -18459,5 +18459,46 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/contract-agreement-6951993/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-rapprochement-bancaire-pme",
+    "title": "Un agent IA peut-il faire le rapprochement bancaire d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : rapprochement bancaire confié à un agent IA",
+    "question": "Un agent IA peut-il faire le rapprochement bancaire d'une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://agicap.com/fr/article/comparatif-logiciel-rapprochement-bancaire/ (comparatif éditeur pour PME, consulté le 2026-12-01)",
+    "solutions_comparees": [
+      "Microsoft Dynamics 365 Business Central (Copilot)",
+      "BlackLine",
+      "Pennylane",
+      "Tiime",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot",
+      "https://www.microsoft.com/fr-fr/dynamics-365/products/business-central/pricing",
+      "https://www.blackline.com/products/financial-close/account-reconciliations/",
+      "https://www.blackline.com/contact/",
+      "https://www.pennylane.com/fr/tarifs",
+      "https://www.tiime.fr/tarifs",
+      "https://agicap.com/fr/article/comparatif-logiciel-rapprochement-bancaire/",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://zeydo.fr/agents/agent-de-rapprochement-bancaire",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-rapprochement-bancaire-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5146199",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/glasses-magnifying-analyzing-5146199/"
+    }
   }
 ]
