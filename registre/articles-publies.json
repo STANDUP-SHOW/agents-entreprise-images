@@ -18214,5 +18214,34 @@
       "auteur": "ebaalparra",
       "url": "https://pixabay.com/photos/tacos-tortilla-salsa-mexican-food-5932654/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "pov-beauty-startup-americaine-preparation-peau-maquillage",
+    "title": "POV Beauty : la marque de Mikayla Nogueira qui prépare la peau",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup POV Beauty",
+    "startups": [
+      {
+        "nom": "POV Beauty",
+        "site": "povbeauty.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/pov-beauty-secures-series-a-led-by-silas-capital-to-accelerate-skin-prep-growth/",
+      "https://cosmeticsbusiness.com/mikayla-nogueira-s-pov-beauty-secures-15-million-investment",
+      "https://povbeauty.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pov-beauty-startup-americaine-preparation-peau-maquillage.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4743984",
+      "auteur": "lubovlisitsa",
+      "url": "https://pixabay.com/photos/lipstick-cosmetics-woman-makeup-4743984/"
+    }
   }
 ]
