@@ -17786,5 +17786,28 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/creer-visuels-marketing-ia-pme-quel-outil-cout.webp"
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-reporte-prochain-modele-ia-securite-pause-six-semaines",
+    "title": "Anthropic repousse son prochain modèle d’IA pour renforcer la sécurité",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – report d’au moins six semaines du pré-entraînement du prochain modèle et 5 principes de loi (essai We Must Pace the Frontier, Part 2) – 30/11/2026",
+    "sources": [
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
+      "https://www.clubic.com/actualite-642013-anthropic-ralentit-dorenavant-volontairement-le-developpement-de-ses-modeles-ia.html",
+      "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/anthropics-next-ai-model-delayed-until-january-over-safety-worries/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-reporte-prochain-modele-ia-securite-pause-six-semaines.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1054460",
+      "auteur": "BookBabe",
+      "url": "https://pixabay.com/photos/control-center-laboratory-nasa-jpl-1054460/"
+    }
   }
 ]
