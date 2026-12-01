@@ -18010,5 +18010,34 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/credit-card-payment-transaction-926862/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nebulock-startup-americaine-chasse-aux-menaces",
+    "title": "Nebulock : la start-up de Boston qui traque les pirates avec l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nebulock",
+    "startups": [
+      {
+        "nom": "Nebulock",
+        "site": "nebulock.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/06/25/nebulock-raises-25m-expand-hunt-first-security-platform/",
+      "https://www.securityweek.com/nebulock-raises-25-million-for-ai-native-contextual-security/",
+      "https://www.axios.com/2025/07/29/nebulock-ai-threat-startup-bain-capital"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nebulock-startup-americaine-chasse-aux-menaces.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "265130",
+      "auteur": "pixelcreatures",
+      "url": "https://pixabay.com/photos/security-protection-antivirus-265130/"
+    }
   }
 ]
