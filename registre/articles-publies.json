@@ -18373,5 +18373,50 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/man-chair-computer-desk-sit-1866784/"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-locale-serveur-nas-existant-pme-reutiliser-materiel",
+    "title": "Peut-on faire tourner une IA locale sur le serveur ou le NAS déjà présent dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : réutiliser un NAS ou un serveur existant pour l'IA locale",
+    "question": "Une PME peut-elle faire tourner une IA locale sur son NAS ou son serveur existant ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.qnap.com/fr-fr/how-to/tutorial/con_show.php?cid=653 (tutoriel constructeur, 2026-05-08) ; https://www.qnap.com/fr-ca/reference/stop-ai-data-leaks:-run-private-llms-locally-on-a-nas (consultés le 2026-12-01)",
+    "solutions_comparees": [
+      "Ollama",
+      "LM Studio",
+      "Microsoft Foundry Local",
+      "Mistral AI (auto-déploiement)",
+      "OVHcloud AI Endpoints",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.qnap.com/fr-fr/how-to/tutorial/con_show.php?cid=653",
+      "https://docs.ollama.com/gpu",
+      "https://docs.ollama.com/faq",
+      "https://ollama.com/pricing",
+      "https://lmstudio.ai/docs/app/system-requirements",
+      "https://lmstudio.ai/blog/free-for-work",
+      "https://lmstudio.ai/work",
+      "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-local/what-is-foundry-local",
+      "https://docs.mistral.ai/inference/deployment/local-deployment",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog/",
+      "https://www.it-connect.fr/securite-ia-plus-de-1-100-serveurs-ollama-exposes-sur-le-web-sans-authentification/",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/box"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-locale-serveur-nas-existant-pme-reutiliser-materiel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "798475",
+      "auteur": "marin-bel",
+      "url": "https://pixabay.com/photos/wire-technique-connection-798475/"
+    }
   }
 ]
