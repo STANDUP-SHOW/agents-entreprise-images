@@ -19157,5 +19157,43 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/calculator-calculation-insurance-1044172/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-service-maintenance-pme-industrielle-gmao",
+    "title": "Un agent IA peut-il aider le service maintenance d'une PME industrielle ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA et maintenance industrielle (GMAO, préventif, prédictif)",
+    "question": "Un agent IA peut-il aider le service maintenance d'une PME industrielle, avec ou sans maintenance prédictive ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.techniques-ingenieur.fr/actualite/articles/lia-industrielle-dans-les-operations-quels-usages-et-quels-freins-158884/",
+    "solutions_comparees": [
+      "MaintainX",
+      "UpKeep",
+      "CARL Source",
+      "Siemens Senseye",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.techniques-ingenieur.fr/actualite/articles/lia-industrielle-dans-les-operations-quels-usages-et-quels-freins-158884/",
+      "https://www.getmaintainx.com/pricing",
+      "https://upkeep.com/pricing/",
+      "https://www.carl-software.fr/",
+      "https://www.siemens.com/global/en/products/services/digital-enterprise-services/analytics-artificial-intelligence-services/predictive-services/senseye-predictive-maintenance.html",
+      "https://zeydo.fr/agents/assistant-maintenance",
+      "https://zeydo.fr/agents/agent-planification-maintenance",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-service-maintenance-pme-industrielle-gmao.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1904748",
+      "auteur": "tunaolger",
+      "url": "https://pixabay.com/photos/expert-employee-repairman-sweat-1904748/"
+    }
   }
 ]
