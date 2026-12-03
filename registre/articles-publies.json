@@ -19023,5 +19023,56 @@
       "auteur": "RobertGourley",
       "url": "https://pixabay.com/photos/work-programming-laptop-working-5801876/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-hypercroissance-2026-2026-12-03",
+    "title": "5 startups américaines en hypercroissance : ce que disent les chiffres",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : hypercroissance 2026",
+    "startups": [
+      {
+        "nom": "Augment",
+        "site": "goaugment.com"
+      },
+      {
+        "nom": "Kernel",
+        "site": "kernel.sh"
+      },
+      {
+        "nom": "Eon",
+        "site": "eon.io"
+      },
+      {
+        "nom": "TerraFirma",
+        "site": "terrafirma.inc"
+      },
+      {
+        "nom": "Hone Health",
+        "site": "honehealth.com"
+      }
+    ],
+    "theme": "5 startups américaines en hypercroissance en 2026 : ce que disent leurs chiffres",
+    "sources": [
+      "https://www.goaugment.com/blog/augment-100m-series-b",
+      "https://www.goaugment.com/pricing",
+      "https://www.kernel.sh/blog/series-b-announcement",
+      "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-1-2026/",
+      "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/",
+      "https://honehealth.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-hypercroissance-2026-2026-12-03.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1280975",
+      "auteur": "jerrykimbrell10",
+      "url": "https://pixabay.com/photos/smiling-teacher-female-college-1280975/"
+    }
   }
 ]
