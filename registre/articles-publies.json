@@ -18678,5 +18678,27 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/whiteboard-man-presentation-write-849812/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-dots-arrive-france-carrefour-fnac-agents-ia-commerce",
+    "title": "OpenAI lance ses agents dots en France avec Carrefour, Fnac et Darty",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – disponibilité des dots en France / UE / Royaume-Uni (partenaires BlaBlaCar, Carrefour, Darty, Fnac, Leboncoin, Sephora) – 02/12/2026",
+    "sources": [
+      "https://www.frenchweb.fr/breaking-news/openai-annonce-l-arrivee-de-dots-en-france-avec-carrefour-fnac-et-quatre-autres-partenaires/d048c6e8-ae4b-4aef-92f5-65116f587d4a",
+      "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/",
+      "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-dots-arrive-france-carrefour-fnac-agents-ia-commerce.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4516043",
+      "auteur": "Preis_King",
+      "url": "https://pixabay.com/photos/online-shopping-credit-card-online-4516043/"
+    }
   }
 ]
