@@ -18547,5 +18547,27 @@
       "auteur": "ElasticComputeFarm",
       "url": "https://pixabay.com/photos/ethernet-data-internet-network-1245122/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "enchanted-tools-qubit-liquidation-deeptech-francaise-financement",
+    "title": "Enchanted Tools et Qubit en liquidation : la deeptech à court d'argent",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Enchanted Tools (liquidation, 02/12), Qubit Pharmaceuticals (liquidation 10/11, annoncée 02/12), Invers (redressement 16/11, annoncé 02/12) – décembre 2026",
+    "sources": [
+      "https://www.frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c",
+      "https://www.frenchweb.fr/breaking-news/qubit-pharmaceuticals-mis-en-liquidation-judiciaire-faute-d-avoir-boucle-une-nouvelle-levee/3bb0d38e-4672-4532-8e63-9df864277da9",
+      "https://www.maddyness.com/2026/12/02/apres-la-chute-dynsect-au-tour-de-la-startup-invers-detre-au-bord-du-gouffre/",
+      "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/enchanted-tools-qubit-liquidation-deeptech-francaise-financement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "594118",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/seminar-class-room-school-tables-594118/"
+    }
   }
 ]
