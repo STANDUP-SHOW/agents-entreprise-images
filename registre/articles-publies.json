@@ -18614,5 +18614,26 @@
       "auteur": "Dusan_Cvetanovic",
       "url": "https://pixabay.com/photos/european-union-european-parliament-6405066/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "quandela-leve-130-millions-euros-ordinateur-quantique-photonique",
+    "title": "Quandela lève 130 millions d'euros pour industrialiser le quantique",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Quandela – levée de 130 M€ (Equans, 574 Invest, Habert Dassault Finance, ALC Capital, Bpifrance, EIC Fund) – 01/12/2026",
+    "sources": [
+      "https://www.lemondeinformatique.fr/infrastructure-cloud/quandela-leve-130-m-pour-industrialiser-le-quantique",
+      "https://www.journaldunet.com/web-tech/1559483-quandela-annonce-une-levee-de-fonds-de-130-millions-d-euros/",
+      "https://www.frenchweb.fr/quandela-leve-130-millions-d-euros-jusqu-ou-ce-tour-peut-il-l-emmener/900000081"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/quandela-leve-130-millions-euros-ordinateur-quantique-photonique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2784904",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/fittings-water-polo-construction-2784904/"
+    }
   }
 ]
