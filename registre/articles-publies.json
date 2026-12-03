@@ -19119,5 +19119,43 @@
       "auteur": "VinzentWeinbeer",
       "url": "https://pixabay.com/photos/office-home-office-computer-work-5190484/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "hausse-prix-outils-ia-proteger-budget-pme",
+    "title": "Hausse des prix des outils d'IA : comment une PME peut-elle protéger son budget ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : hausses de prix des abonnements IA (Microsoft 365 juillet 2026, quotas, crédits)",
+    "question": "Comment une PME peut-elle protéger son budget face à la hausse des prix des outils d'IA ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-hausse-des-prix-de-microsoft-365-pour-les-entreprises-en-2026-98712.html",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Claude Team",
+      "Mistral AI Team",
+      "Dust Pro",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.lemondeinformatique.fr/actualites/lire-hausse-des-prix-de-microsoft-365-pour-les-entreprises-en-2026-98712.html",
+      "https://www.solutions-numeriques.com/microsoft-365-rencherit-ses-abonnements-lia-a-desormais-un-prix/",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/box"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hausse-prix-outils-ia-proteger-budget-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1044172",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/calculator-calculation-insurance-1044172/"
+    }
   }
 ]
