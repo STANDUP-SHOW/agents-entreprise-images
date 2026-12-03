@@ -18867,5 +18867,37 @@
       "auteur": "Maximilianovich",
       "url": "https://pixabay.com/photos/doctor-patient-consultation-5710155/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "augment-startup-americaine-ia-supply-chain",
+    "title": "Augment : l'agent IA qui supprime la taxe de coordination logistique",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Augment",
+    "startups": [
+      {
+        "nom": "Augment",
+        "site": "goaugment.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.goaugment.com/blog/augment-100m-series-b",
+      "https://www.goaugment.com/",
+      "https://siliconangle.com/2025/09/04/augment-raises-85m-expand-ai-teammate-logistics/",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "https://www.goaugment.com/pricing",
+      "https://www.shippeo.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/augment-startup-americaine-ia-supply-chain.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "947425",
+      "auteur": "Ben_Kerckx",
+      "url": "https://pixabay.com/photos/factory-warehouse-stockroom-boxes-947425/"
+    }
   }
 ]
