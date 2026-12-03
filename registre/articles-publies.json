@@ -18590,5 +18590,29 @@
       "auteur": "Feraguz",
       "url": "https://pixabay.com/photos/filming-cellular-camera-video-4371566/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tech-creators-elysee-mistral-airbus-siemens-pacte-ia-europe-startups",
+    "title": "Tech Creators : le pacte IA de l'Élysée, une chance pour les startups",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Sommet Tech Creators à l'Élysée (Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP, Siemens) – 02/12/2026",
+    "sources": [
+      "https://www.franceinfo.fr/internet/intelligence-artificielle/huit-geants-industriels-europeens-s-engagent-sur-des-projets-pour-gagner-la-course-a-l-ia-annonce-emmanuel-macron_8311716.html",
+      "https://www.maddyness.com/2026/12/03/huit-geants-industriels-europeens-dont-mistral-sengagent-sur-des-projets-pour-gagner-la-course-a-lia/",
+      "https://www.frenchweb.fr/breaking-news/ia-a-paris-du-1er-au-4-decembre-les-cinq-temps-forts-a-suivre/f36fe316-7cee-43f9-94e3-4c30210ab610",
+      "https://www.maddyness.com/2026/12/01/emmanuel-macron-appelle-a-reduire-la-dependance-de-leurope-envers-nvidia/",
+      "https://www.journaldunet.com/cloud/1559601-emmanuel-macron-veut-diversifier-les-fournisseurs-de-semi-conducteurs/",
+      "https://siecledigital.fr/2026/12/02/pour-emmanuel-macron-les-geants-de-lia-doivent-repondre-des-derives-de-leurs-modeles/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tech-creators-elysee-mistral-airbus-siemens-pacte-ia-europe-startups.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6405066",
+      "auteur": "Dusan_Cvetanovic",
+      "url": "https://pixabay.com/photos/european-union-european-parliament-6405066/"
+    }
   }
 ]
