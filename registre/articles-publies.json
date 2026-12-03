@@ -18744,5 +18744,35 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/man-computer-screen-desktop-imac-1839500/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "terrafirma-startup-americaine-terrassement-robotise",
+    "title": "TerraFirma : la start-up texane qui robotise le terrassement",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup TerraFirma",
+    "startups": [
+      {
+        "nom": "TerraFirma",
+        "site": "terrafirma.inc"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "https://terrafirma.inc/",
+      "https://siliconangle.com/2026/07/14/construction-automation-startup-terrafirma-raises-115m/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/terrafirma-startup-americaine-terrassement-robotise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7047054",
+      "auteur": "kieutruongphoto",
+      "url": "https://pixabay.com/photos/excavator-work-transportation-truck-7047054/"
+    }
   }
 ]
