@@ -18835,5 +18835,37 @@
       "auteur": "bertholdbrodersen",
       "url": "https://pixabay.com/photos/contract-signature-3031680/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "hone-health-startup-americaine-longevite-telemedecine",
+    "title": "Hone Health : la clinique en ligne new-yorkaise de la longévité",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Hone Health",
+    "startups": [
+      {
+        "nom": "Hone Health",
+        "site": "honehealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/11/18/hone-health-jay-z-gwyneth-paltrow-saad-alam-marcy-pen-ventures-raise/",
+      "https://pulse2.com/hone-health-secures-228-million-to-expand-physician-led-longevity-care/",
+      "https://honehealth.com/",
+      "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings",
+      "https://www.alleywatch.com/2026/12/new-york-venture-capital-november-2026/",
+      "https://www.qare.fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hone-health-startup-americaine-longevite-telemedecine.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5710155",
+      "auteur": "Maximilianovich",
+      "url": "https://pixabay.com/photos/doctor-patient-consultation-5710155/"
+    }
   }
 ]
