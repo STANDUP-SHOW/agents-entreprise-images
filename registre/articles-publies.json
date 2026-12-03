@@ -18774,5 +18774,35 @@
       "auteur": "kieutruongphoto",
       "url": "https://pixabay.com/photos/excavator-work-transportation-truck-7047054/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "eon-startup-americaine-sauvegarde-donnees-cloud",
+    "title": "Eon : la start-up new-yorkaise qui sauvegarde les données pour l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Eon",
+    "startups": [
+      {
+        "nom": "Eon",
+        "site": "eon.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-1-2026/",
+      "https://www.eon.io/",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/eon-startup-americaine-sauvegarde-donnees-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3637299",
+      "auteur": "markusspiske",
+      "url": "https://pixabay.com/photos/code-html-technology-programming-3637299/"
+    }
   }
 ]
