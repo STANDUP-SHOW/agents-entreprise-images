@@ -18635,5 +18635,27 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/fittings-water-polo-construction-2784904/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mwm-leve-150-millions-dollars-lbo-agila-capital-applications-mobiles",
+    "title": "MWM lève 150 millions de dollars en LBO pour racheter des applications",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "MWM – LBO de 150 M$ (Agila Capital, syndicat bancaire) – 01/12/2026",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/mwm-leve-150-m-avec-agila-capital-et-reprend-son-independance-capitalistique",
+      "https://www.journaldunet.com/start-up/1559475-avec-ce-financement-de-150-millions-de-dollars-mwm-vise-au-moins-20-acquisitions/",
+      "https://www.maddyness.com/2026/12/01/mwm-decroche-un-financement-de-150-millions-de-dollars-pour-tripler-son-nombre-dacquisitions/",
+      "https://tech.eu/2026/12/01/mwm-secures-150m-to-accelerate-mobile-app-acquisitions-and-expand-its-ai-platform/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mwm-leve-150-millions-dollars-lbo-agila-capital-applications-mobiles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "788002",
+      "auteur": "Firmbee",
+      "url": "https://pixabay.com/photos/ux-prototyping-design-webdesign-788002/"
+    }
   }
 ]
