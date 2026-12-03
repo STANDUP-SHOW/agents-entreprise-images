@@ -18657,5 +18657,26 @@
       "auteur": "Firmbee",
       "url": "https://pixabay.com/photos/ux-prototyping-design-webdesign-788002/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "discovery-loop-jeff-dean-leve-1-2-milliard-dollars-amorcage-recherche-ia",
+    "title": "Discovery Loop, la startup de Jeff Dean, lève 1,2 milliard en amorçage",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Discovery Loop (Jeff Dean) – amorçage 1,2 Md$ (Radical Ventures, Khosla Ventures) – 02/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+      "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+      "https://www.tokenpost.com/news/business/67370"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/discovery-loop-jeff-dean-leve-1-2-milliard-dollars-amorcage-recherche-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849812",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/whiteboard-man-presentation-write-849812/"
+    }
   }
 ]
