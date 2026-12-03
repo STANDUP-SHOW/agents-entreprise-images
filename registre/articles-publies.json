@@ -19235,5 +19235,48 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/apartments-architecture-balconies-1845884/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "client-interdit-ia-contrat-pme-sous-traitante-ia-locale",
+    "title": "Un client interdit l'IA dans son contrat : une PME sous-traitante peut-elle passer par une IA locale ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : clauses IA et NDA des donneurs d'ordre, IA locale pour les prestataires",
+    "question": "Un client ou donneur d'ordre interdit l'IA ou la transmission de ses données à un tiers : la PME prestataire ou sous-traitante peut-elle passer par une IA locale ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://kohenavocats.fr/2026/05/01/chatgpt-entreprise-donnees-confidentielles-rgpd-secret-affaires-2026/",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Ollama",
+      "Mistral AI",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://kohenavocats.fr/2026/05/01/chatgpt-entreprise-donnees-confidentielles-rgpd-secret-affaires-2026/",
+      "https://lefreelance.fr/articles/ai-act-freelance/",
+      "https://www.cnil.fr/fr/sous-traitance-exemple-de-clauses",
+      "https://learn.microsoft.com/fr-fr/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://ollama.com/",
+      "https://ollama.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://dust.tt/home/security",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/client-interdit-ia-contrat-pme-sous-traitante-ia-locale.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5846648",
+      "auteur": "vmamic",
+      "url": "https://pixabay.com/photos/agreement-contract-signing-table-5846648/"
+    }
   }
 ]
