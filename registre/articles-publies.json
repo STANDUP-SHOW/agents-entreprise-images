@@ -18930,5 +18930,36 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/computer-keyboard-electronics-2583383/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "new-lantern-startup-americaine-radiologie-ia",
+    "title": "New Lantern : la start-up qui réinvente le poste du radiologue",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup New Lantern",
+    "startups": [
+      {
+        "nom": "New Lantern",
+        "site": "newlantern.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.bvp.com/news/partnering-with-new-lantern-to-solve-radiology-s-capacity-problem",
+      "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/",
+      "https://newlantern.ai/",
+      "https://techcrunch.com/2024/11/20/benchmark-invests-19m-in-new-lantern-a-smarter-way-for-radiologists-to-use-ai/",
+      "https://www.gleamer.ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/new-lantern-startup-americaine-radiologie-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1476620",
+      "auteur": "oracast",
+      "url": "https://pixabay.com/photos/diagnosis-xray-chest-lungs-ribs-1476620/"
+    }
   }
 ]
