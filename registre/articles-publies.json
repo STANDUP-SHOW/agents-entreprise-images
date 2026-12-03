@@ -18993,5 +18993,35 @@
       "auteur": "ccipeggy",
       "url": "https://pixabay.com/photos/grocery-store-supermarket-retail-2619380/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-kernel-navigateurs-agents-ia",
+    "title": "Business model de Kernel : vendre des navigateurs aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Série B de 60 M$ de Kernel (01/12/2026)",
+    "startups": [
+      {
+        "nom": "Kernel",
+        "site": "kernel.sh"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.kernel.sh/blog/series-b-announcement",
+      "https://www.ycombinator.com/companies/kernel",
+      "https://www.kernel.sh/pricing",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-kernel-navigateurs-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5801876",
+      "auteur": "RobertGourley",
+      "url": "https://pixabay.com/photos/work-programming-laptop-working-5801876/"
+    }
   }
 ]
