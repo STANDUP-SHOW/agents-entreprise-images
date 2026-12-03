@@ -18722,5 +18722,27 @@
       "auteur": "LoboStudioHamburg",
       "url": "https://pixabay.com/photos/network-connection-pc-web-address-197300/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "microsoft-agent-framework-pypi-pirate-securite-agents-ia-entreprises",
+    "title": "Microsoft Agent Framework piégé sur PyPI : alerte pour les agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Microsoft Agent Framework – versions 1.26.1 et 1.26.2 piégées sur PyPI (voleur d'identifiants) – 17/11/2026, couverture LMI 01/12/2026",
+    "sources": [
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+      "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
+      "https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html",
+      "https://www.journaldunet.com/cybersecurite/1559433-combien-d-agents-ia-tournent-vraiment-dans-votre-entreprise/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-agent-framework-pypi-pirate-securite-agents-ia-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1839500",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/man-computer-screen-desktop-imac-1839500/"
+    }
   }
 ]
