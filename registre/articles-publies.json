@@ -19074,5 +19074,50 @@
       "auteur": "jerrykimbrell10",
       "url": "https://pixabay.com/photos/smiling-teacher-female-college-1280975/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "navigateurs-ia-agents-navigation-autoriser-salaries-pme",
+    "title": "Navigateurs IA et agents qui naviguent seuls : faut-il les autoriser dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : autoriser ou bloquer les navigateurs IA (Comet, Atlas retiré, Copilot Cowork)",
+    "question": "Faut-il autoriser les navigateurs IA et les agents qui naviguent à la place des salariés dans une PME ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-gartner-alerte-sur-l-usage-des-navigateurs-ia-en-entreprise-98791.html",
+    "solutions_comparees": [
+      "Perplexity Comet",
+      "Microsoft Copilot Cowork",
+      "Opera Neon",
+      "H Company HoloTab",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.lemondeinformatique.fr/actualites/lire-gartner-alerte-sur-l-usage-des-navigateurs-ia-en-entreprise-98791.html",
+      "https://www.csoonline.com/article/4102571/keep-ai-browsers-out-of-your-enterprise-warns-gartner-2.html",
+      "https://dataconomy.com/2026/07/14/openai-retires-atlas-browser-chatgpt-superapp/",
+      "https://help.openai.com/en/articles/12603091-chatgpt-atlas-for-enterprise",
+      "https://www.perplexity.ai/comet",
+      "https://www.perplexity.ai/enterprise/comet",
+      "https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser",
+      "https://www.operaneon.com/subscription",
+      "https://www.opera.com/about",
+      "https://www.hcompany.ai/holotab",
+      "https://www.hcompany.ai/",
+      "https://cyber.gouv.fr/publications/recommandations-de-securite-pour-un-systeme-dia-generative",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/navigateurs-ia-agents-navigation-autoriser-salaries-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5190484",
+      "auteur": "VinzentWeinbeer",
+      "url": "https://pixabay.com/photos/office-home-office-computer-work-5190484/"
+    }
   }
 ]
