@@ -18961,5 +18961,37 @@
       "auteur": "oracast",
       "url": "https://pixabay.com/photos/diagnosis-xray-chest-lungs-ribs-1476620/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "leisure-hydration-startup-americaine-boisson-electrolytes",
+    "title": "Leisure Hydration : les électrolytes qui snobent la salle de sport",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Leisure Hydration",
+    "startups": [
+      {
+        "nom": "Leisure Hydration",
+        "site": "leisureproject.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://inc-1-smart-business-story.beehiiv.com/p/why-electrolyte-brand-leisure-hydration-skipped-the-gym-for-the-office",
+      "https://www.cbinsights.com/company/leisure-project",
+      "https://traded.co/vc/deal/leisure-hydration-secures-series-a-funding-led-by-midnight-venture-partners-with-strategic-investors/",
+      "https://leisureproject.co/",
+      "https://leisureproject.co/pages/about-us",
+      "https://startupcpg.transistor.fm/episodes/founder-funder-alex-michaelsen-of-leisure-hydration-and-ryan-springer-of-midnight-on-fundraising-retail-growth-and-building-a-modern-hydration-brand"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/leisure-hydration-startup-americaine-boisson-electrolytes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2619380",
+      "auteur": "ccipeggy",
+      "url": "https://pixabay.com/photos/grocery-store-supermarket-retail-2619380/"
+    }
   }
 ]
