@@ -18804,5 +18804,36 @@
       "auteur": "markusspiske",
       "url": "https://pixabay.com/photos/code-html-technology-programming-3637299/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "narrative-startup-americaine-conformite-bancaire-ia",
+    "title": "Narrative : l'IA new-yorkaise qui apprend le jugement des banques",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Narrative",
+    "startups": [
+      {
+        "nom": "Narrative",
+        "site": "narrative.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/narrative-30m-ai-compliance-judgment-layer-banks",
+      "https://narrative.co/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/",
+      "https://techstartups.com/2026/12/02/ai-startup-narrative-emerges-from-stealth-with-30-million-to-modernize-risk-and-compliance-for-banks-and-fintechs/",
+      "https://www.spektr.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/narrative-startup-americaine-conformite-bancaire-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3031680",
+      "auteur": "bertholdbrodersen",
+      "url": "https://pixabay.com/photos/contract-signature-3031680/"
+    }
   }
 ]
