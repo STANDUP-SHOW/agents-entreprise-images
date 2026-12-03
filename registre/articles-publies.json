@@ -18569,5 +18569,26 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/seminar-class-room-school-tables-594118/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "awin-rachete-upfluence-marketing-influence-affiliation-agent-ia-jaice",
+    "title": "Awin rachète Upfluence : l'agent IA Jaice au cœur de l'influence",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Awin (Axel Springer) – participation majoritaire dans Upfluence (agent IA Jaice) – 30/11/2026",
+    "sources": [
+      "https://www.upfluence.com/press-release/awin-acquires-majority-stake-in-upfluence/",
+      "https://siecledigital.fr/2026/12/02/awin-prend-le-controle-dupfluence-pour-rapprocher-marketing-dinfluence-et-affiliation/",
+      "https://influencermarketinghub.com/awin-acquires-majority-stake-in-upfluence/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/awin-rachete-upfluence-marketing-influence-affiliation-agent-ia-jaice.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4371566",
+      "auteur": "Feraguz",
+      "url": "https://pixabay.com/photos/filming-cellular-camera-video-4371566/"
+    }
   }
 ]
