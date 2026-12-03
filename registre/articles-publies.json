@@ -18899,5 +18899,36 @@
       "auteur": "Ben_Kerckx",
       "url": "https://pixabay.com/photos/factory-warehouse-stockroom-boxes-947425/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kernel-startup-americaine-navigateurs-agents-ia",
+    "title": "Kernel : la start-up qui donne un navigateur web à chaque agent IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kernel",
+    "startups": [
+      {
+        "nom": "Kernel",
+        "site": "kernel.sh"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.kernel.sh/blog/series-b-announcement",
+      "https://www.kernel.sh/",
+      "https://www.ycombinator.com/companies/kernel",
+      "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
+      "https://www.kernel.sh/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kernel-startup-americaine-navigateurs-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2583383",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/computer-keyboard-electronics-2583383/"
+    }
   }
 ]
