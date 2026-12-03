@@ -18700,5 +18700,27 @@
       "auteur": "Preis_King",
       "url": "https://pixabay.com/photos/online-shopping-credit-card-online-4516043/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-1",
+    "slug": "claude-sur-site-aws-ai-factories-agents-ia-entreprises-reglementees",
+    "title": "Claude dans vos murs : AWS et Anthropic lancent l'IA sur site",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AWS + Anthropic – Claude sur site via AWS AI Factories et Claude Managed Agents sur Bedrock (re:Invent) – 02/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
+      "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+      "https://tbreak.com/aws-ai-factories-claude-on-premises-anthropic/",
+      "https://www.datastudios.org/post/claude-on-premises-aws-ai-factories-managed-agents-bedrock"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/claude-sur-site-aws-ai-factories-agents-ia-entreprises-reglementees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "197300",
+      "auteur": "LoboStudioHamburg",
+      "url": "https://pixabay.com/photos/network-connection-pc-web-address-197300/"
+    }
   }
 ]
