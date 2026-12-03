@@ -19195,5 +19195,45 @@
       "auteur": "tunaolger",
       "url": "https://pixabay.com/photos/expert-employee-repairman-sweat-1904748/"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-gestion-locative-agence-immobiliere-administrateur-biens",
+    "title": "Gestion locative : que peut confier une agence immobilière à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA et gestion locative (agences immobilières, administrateurs de biens)",
+    "question": "Que peut confier une agence immobilière ou un administrateur de biens à un agent IA en gestion locative ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.opcoep.fr/ressources/centre-ressources/branches/immobilier/synthese-impacts-des-transitions-numeriques-et-de-l-ia-immobilier-2026-opcoep.pdf",
+    "solutions_comparees": [
+      "AppFolio Realm-X",
+      "EliseAI",
+      "Septeo Modelo",
+      "Rentila",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.opcoep.fr/ressources/centre-ressources/branches/immobilier/synthese-impacts-des-transitions-numeriques-et-de-l-ia-immobilier-2026-opcoep.pdf",
+      "https://www.service-public.fr/particuliers/vosdroits/F13723",
+      "https://www.service-public.fr/particuliers/vosdroits/F31269",
+      "https://www.mysweetimmo.com/2026/11/09/proptech-septeo-ia-souveraine-modelo/",
+      "https://www.appfolio.com/",
+      "https://www.appfolio.com/pricing",
+      "https://www.eliseai.com/",
+      "https://www.rentila.com/tarifs",
+      "https://zeydo.fr/agents/assistant-gestion-locative",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-gestion-locative-agence-immobiliere-administrateur-biens.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1845884",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/apartments-architecture-balconies-1845884/"
+    }
   }
 ]
