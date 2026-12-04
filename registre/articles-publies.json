@@ -19347,5 +19347,27 @@
       "profil": "https://pixabay.com/users/This_is_Engineering-11384528/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lionvolt-leve-31-millions-euros-batteries-lithium-metal-drones-europe.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mistral-ai-crashtral-ia-physique-simulation-crash-test-automobile",
+    "title": "Mistral AI lance Crashtral, une IA qui simule les crash-tests",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Mistral AI – lancement du modèle physique Crashtral (simulation de crash)",
+    "sources": [
+      "https://mistral.ai/news/mistral-crash-dynamics/",
+      "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1620608",
+      "auteur": "Pixel-mixer",
+      "url": "https://pixabay.com/photos/crash-test-collision-1620608/",
+      "profil": "https://pixabay.com/users/Pixel-mixer-1197643/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mistral-ai-crashtral-ia-physique-simulation-crash-test-automobile.webp"
   }
 ]
