@@ -19513,5 +19513,35 @@
       "auteur": "kumarsu6745_",
       "url": "https://pixabay.com/photos/doctor-examining-patient-10217214/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "method-security-startup-americaine-cybersecurite",
+    "title": "Method Security : la start-up new-yorkaise qui arme les défenseurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Method Security",
+    "startups": [
+      {
+        "nom": "Method Security",
+        "site": "method.security"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/method-security-raises-140-million-141500141.html",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/",
+      "https://www.unite.ai/method-security-raises-140m-series-b-at-1-4b-valuation-to-grow-ai-defense/",
+      "https://pulse2.com/method-security-26-million/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/method-security-startup-americaine-cybersecurite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "583537",
+      "auteur": "kuszapro",
+      "url": "https://pixabay.com/photos/source-code-code-programming-c-583537/"
+    }
   }
 ]
