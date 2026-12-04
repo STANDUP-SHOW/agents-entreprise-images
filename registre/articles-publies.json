@@ -19573,5 +19573,36 @@
       "auteur": "ernestoeslava",
       "url": "https://pixabay.com/photos/woman-women-office-work-business-2773007/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "outset-startup-americaine-etudes-clients-ia",
+    "title": "Outset : la start-up qui confie les entretiens clients à l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Outset",
+    "startups": [
+      {
+        "nom": "Outset",
+        "site": "outset.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://outset.ai/resources/blog/outset-raises-series-c",
+      "https://www.ycombinator.com/companies/outset",
+      "https://www.cmswire.com/customer-experience/outset-raises-30m-series-b-for-ai-native-cx-platform/",
+      "https://builtin.com/articles/outset-raises-17m-series-a-20250616",
+      "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/outset-startup-americaine-etudes-clients-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849821",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/student-woman-startup-business-849821/"
+    }
   }
 ]
