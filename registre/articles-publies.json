@@ -19634,5 +19634,35 @@
       "auteur": "PIX1861",
       "url": "https://pixabay.com/photos/libra-pocket-gold-gold-nugget-gold-626086/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "rangeview-startup-americaine-fonderie",
+    "title": "Rangeview : la fonderie automatisée qui séduit Sequoia et la défense",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Rangeview",
+    "startups": [
+      {
+        "nom": "Rangeview",
+        "site": "rangeview.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-us-manufacturing-capacity/2482121",
+      "https://pulse2.com/rangeview-raises-43-million-to-expand-u-s-metal-casting-capacity/",
+      "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/",
+      "https://www.builtinla.com/company/rangeview"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rangeview-startup-americaine-fonderie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4507122",
+      "auteur": "Enlightening_Images",
+      "url": "https://pixabay.com/photos/iron-pour-iron-hot-molten-casting-4507122/"
+    }
   }
 ]
