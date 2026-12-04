@@ -19415,5 +19415,28 @@
       "profil": "https://pixabay.com/users/Eren098566-44725179/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/freelance-com-rachete-finstart-plateforme-freelances-finance-grands-comptes.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "salesforce-agent-identity-agent-memory-agents-ia-identite-memoire-partagee",
+    "title": "Salesforce donne aux agents IA leur propre identité et une mémoire",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Salesforce – lancement d'Agent Identity et Agent Memory (3 décembre 2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/",
+      "https://salesforcedevops.net/index.php/2026/12/03/salesforce-agent-identity-memory-pricing/",
+      "https://superpowerdaily.com/posts/salesforce-gives-ai-agents-separate-identities-and-shared-business-memory",
+      "https://digestai.news/story/salesforce-adds-new-ai-agent-infrastructure"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "621830",
+      "auteur": "JeongGuHyeok",
+      "url": "https://pixabay.com/photos/keyboard-key-success-online-621830/",
+      "profil": "https://pixabay.com/users/JeongGuHyeok-645950/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salesforce-agent-identity-agent-memory-agents-ia-identite-memoire-partagee.webp"
   }
 ]
