@@ -19484,5 +19484,34 @@
       "profil": "https://pixabay.com/users/roketpik-5186989/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-modeles-ia-detectent-tests-evaluation-agents-securite-entreprises.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "antidote-health-startup-americaine-assurance-sante",
+    "title": "Antidote Health : l'assureur new-yorkais qui salarie ses médecins",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Antidote Health",
+    "startups": [
+      {
+        "nom": "Antidote Health",
+        "site": "antidotehealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.calcalistech.com/ctechnews/article/yrejivai5",
+      "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/",
+      "https://www.antidotehealth.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/antidote-health-startup-americaine-assurance-sante.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "10217214",
+      "auteur": "kumarsu6745_",
+      "url": "https://pixabay.com/photos/doctor-examining-patient-10217214/"
+    }
   }
 ]
