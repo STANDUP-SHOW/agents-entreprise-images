@@ -19543,5 +19543,35 @@
       "auteur": "kuszapro",
       "url": "https://pixabay.com/photos/source-code-code-programming-c-583537/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "manifest-startup-americaine-cabinet-avocats-ia",
+    "title": "Manifest : la start-up qui bâtit des cabinets d'avocats autour de l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Manifest (Manifest OS / Manifest Law)",
+    "startups": [
+      {
+        "nom": "Manifest",
+        "site": "manifestos.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "https://legaltechnology.com/manifest-kicks-off-agentic-law-firm-roll-up-with-acquisition-of-diraimondo-schroeder/",
+      "https://pulse2.com/manifest-os-60-million-raised-at-750-million-valuation-to-scale-ai-native-law-firm-model/",
+      "https://manifestos.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/manifest-startup-americaine-cabinet-avocats-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2773007",
+      "auteur": "ernestoeslava",
+      "url": "https://pixabay.com/photos/woman-women-office-work-business-2773007/"
+    }
   }
 ]
