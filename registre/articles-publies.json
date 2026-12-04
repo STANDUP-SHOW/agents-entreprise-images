@@ -19883,5 +19883,45 @@
       "url": "https://pixabay.com/photos/meeting-armchairs-workplace-6657319/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/startup-ia-fait-faillite-que-deviennent-agents-donnees-pme.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "conserver-historique-conversations-ia-entreprise-duree-pme",
+    "title": "Conversations avec l'IA : faut-il les conserver dans l'entreprise, et combien de temps ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : conservation de l'historique des conversations et journaux d'IA",
+    "question": "Faut-il conserver l'historique des conversations avec l'IA dans l'entreprise, et pendant combien de temps ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.blogdumoderateur.com/chatgpt-comment-desactiver-historique/",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot + Purview",
+      "Anthropic Claude Enterprise",
+      "OpenAI ChatGPT",
+      "Mistral AI",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.cnil.fr/fr/la-cnil-publie-une-recommandation-relative-aux-mesures-de-journalisation",
+      "https://artificialintelligenceact.eu/fr/article/26/",
+      "https://learn.microsoft.com/fr-fr/purview/retention-policies-copilot",
+      "https://privacy.claude.com/en/articles/10440198-custom-data-retention-controls-for-claude-enterprise",
+      "https://help.openai.com/en/articles/8983778-chatgpt-enterprise-and-edu-data-retention",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/ai"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3859388",
+      "auteur": "roma1880",
+      "url": "https://pixabay.com/photos/archive-files-register-office-3859388/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/conserver-historique-conversations-ia-entreprise-duree-pme.webp"
   }
 ]
