@@ -19369,5 +19369,28 @@
       "profil": "https://pixabay.com/users/Pixel-mixer-1197643/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mistral-ai-crashtral-ia-physique-simulation-crash-test-automobile.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "revolut-bank-banque-francaise-migration-9-millions-clients-fgdr",
+    "title": "Revolut devient une banque française : 9 millions de comptes migrés",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Revolut – migration des clients français vers Revolut Bank S.A. (2 décembre 2026)",
+    "sources": [
+      "https://www.presse-citron.net/revolut-devient-une-banque-francaise-voici-ce-que-cela-change-pour-les-clients/",
+      "https://www.mediaterranee.com/0342026-vos-depots-chez-revolut-sont-desormais-garantis-par-le-systeme-francais.html",
+      "https://www.clubic.com/actualite-632086-revolut-installe-ses-comptes-en-france-mais-refuser-le-transfert-impose-de-cloturer-son-compte.html",
+      "https://kiosknews.app/article/ce543679aaa64077"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3180923",
+      "auteur": "iankelsall1",
+      "url": "https://pixabay.com/photos/paris-city-panoramic-architecture-3180923/",
+      "profil": "https://pixabay.com/users/iankelsall1-7126962/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/revolut-bank-banque-francaise-migration-9-millions-clients-fgdr.webp"
   }
 ]
