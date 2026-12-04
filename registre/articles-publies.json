@@ -19694,5 +19694,35 @@
       "auteur": "Donnie0102",
       "url": "https://pixabay.com/photos/technology-laboratory-research-7506133/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "legion-health-startup-americaine-psychiatrie",
+    "title": "Legion Health : la clinique psychiatrique virtuelle qui teste l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Legion Health",
+    "startups": [
+      {
+        "nom": "Legion Health",
+        "site": "legionhealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/legion-health-17m-utah-ai-psychiatric-prescription-renewals",
+      "https://finance.yahoo.com/healthcare/articles/legion-health-raises-17-million-140000960.html",
+      "https://pulse2.com/legion-health-raises-17-million-to-expand-ai-care-platform-and-utah-prescription-renewal-pilot/",
+      "https://www.ycombinator.com/companies/legion-health"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/legion-health-startup-americaine-psychiatrie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6008048",
+      "auteur": "olegsturm",
+      "url": "https://pixabay.com/photos/psychologist-psychoanalyst-girl-6008048/"
+    }
   }
 ]
