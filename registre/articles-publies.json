@@ -19923,5 +19923,46 @@
       "url": "https://pixabay.com/photos/archive-files-register-office-3859388/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/conserver-historique-conversations-ia-entreprise-duree-pme.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "analyser-chiffres-ventes-ia-sans-data-analyst-local-ou-cloud-pme",
+    "title": "Analyser ses chiffres de vente avec l'IA sans data analyst : en local ou dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : analyser ses ventes avec l'IA sans analyste, en local ou dans le cloud",
+    "question": "Une PME sans data analyst peut-elle analyser ses chiffres de vente avec l'IA, et faut-il le faire en local ou dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-5",
+    "solutions_comparees": [
+      "Microsoft Power BI Copilot",
+      "Anthropic Claude",
+      "Mistral AI",
+      "Dust",
+      "Ollama",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-5",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://learn.microsoft.com/fr-fr/power-bi/create-reports/copilot-introduction",
+      "https://claude.com/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://ollama.com/pricing",
+      "https://zeydo.fr/agents/agent-de-reporting",
+      "https://zeydo.fr/agents/sales-data-analyst",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3229739",
+      "auteur": "Mohamed_hassan",
+      "url": "https://pixabay.com/photos/audit-chart-graph-hand-writing-3229739/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/analyser-chiffres-ventes-ia-sans-data-analyst-local-ou-cloud-pme.webp"
   }
 ]
