@@ -19301,5 +19301,28 @@
       "profil": "https://pixabay.com/users/27707-27707/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aikido-security-leve-370-millions-dollars-valorisation-4-milliards-cybersecurite.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "baseten-leve-3-milliards-dollars-valorisation-30-milliards-inference-ia",
+    "title": "Baseten lève 3 milliards de dollars : l'inférence IA vaut 30 milliards",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Baseten – série G – 3 Md$ à 30 Md$",
+    "sources": [
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+      "https://chipdispatch.com/articles/baseten-lands-3b-series-g-at-30b-valuation",
+      "https://www.thebrief.news/en/standard/article/50184/baseten-raises-3b-series-g-at-30b-valuation-as-inference-demand-grows"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2653005",
+      "auteur": "tstokes",
+      "url": "https://pixabay.com/photos/computers-information-technology-2653005/",
+      "profil": "https://pixabay.com/users/tstokes-6199331/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/baseten-leve-3-milliards-dollars-valorisation-30-milliards-inference-ia.webp"
   }
 ]
