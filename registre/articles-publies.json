@@ -19438,5 +19438,28 @@
       "profil": "https://pixabay.com/users/JeongGuHyeok-645950/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salesforce-agent-identity-agent-memory-agents-ia-identite-memoire-partagee.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "snowflake-microsoft-azure-milliards-cortex-ai-copilot-agents-ia-donnees",
+    "title": "Snowflake mise des milliards sur Azure pour les agents IA d'entreprise",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Snowflake – engagement de plusieurs milliards de dollars sur Azure et intégration Cortex AI / Foundry / Copilot (2 décembre 2026)",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique",
+      "https://startupfortune.com/snowflake-commits-billions-to-microsoft-azure-and-plugs-cortex-ai-into-copilot/",
+      "https://datacenter.news/story/snowflake-deepens-microsoft-azure-pact-with-usd-billion",
+      "https://itdigest.com/artificial-intelligence/snowflake-and-microsoft-expand-multi-year-collaboration-with-multi-billion-dollar-azure-commitment/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6283768",
+      "auteur": "sergeitokmakov",
+      "url": "https://pixabay.com/photos/woman-computer-stock-market-chart-6283768/",
+      "profil": "https://pixabay.com/users/sergeitokmakov-3426571/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/snowflake-microsoft-azure-milliards-cortex-ai-copilot-agents-ia-donnees.webp"
   }
 ]
