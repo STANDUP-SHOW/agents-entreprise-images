@@ -19805,5 +19805,43 @@
       "auteur": "tokatlian",
       "url": "https://pixabay.com/photos/workshop-factory-ceramics-blanks-3655399/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-tenir-crm-a-jour-equipe-commerciale-pme",
+    "title": "Un agent IA peut-il tenir à jour le CRM de l'équipe commerciale d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier la tenue du CRM à un agent IA",
+    "question": "Un agent IA peut-il tenir à jour le CRM de l'équipe commerciale (saisie, doublons, affaires dormantes) ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://zeydo.fr/blog/automatiser-suivi-commercial-agent-ia",
+    "solutions_comparees": [
+      "Salesforce Sales Cloud / Agentforce",
+      "HubSpot Agent Hub",
+      "Sellsy IA",
+      "Axonaut",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.salesforce.com/fr/sales/pricing/",
+      "https://www.hubspot.fr/products/artificial-intelligence",
+      "https://go.sellsy.com/produits/sellsy-ia",
+      "https://go.sellsy.com/tarifs",
+      "https://axonaut.com/content/prix",
+      "https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees",
+      "https://zeydo.fr/agents/agent-crm",
+      "https://zeydo.fr/agents/sales-data-analyst"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4634538",
+      "auteur": "ContentCreation",
+      "url": "https://pixabay.com/photos/business-man-phone-call-office-4634538/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-tenir-crm-a-jour-equipe-commerciale-pme.webp"
   }
 ]
