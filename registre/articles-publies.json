@@ -19964,5 +19964,44 @@
       "url": "https://pixabay.com/photos/audit-chart-graph-hand-writing-3229739/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/analyser-chiffres-ventes-ia-sans-data-analyst-local-ou-cloud-pme.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-assistant-de-direction-dirigeant-pme",
+    "title": "Un agent IA peut-il remplacer un assistant de direction dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : un agent IA comme assistant de direction du dirigeant",
+    "question": "Un agent IA peut-il remplacer un assistant de direction dans une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.plateya.fr/blog/detail/lia-peut-elle-remplacer-un-assistant-de-direction",
+    "solutions_comparees": [
+      "Anthropic Claude",
+      "Lindy",
+      "Mistral AI",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.plateya.fr/blog/detail/lia-peut-elle-remplacer-un-assistant-de-direction",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://claude.com/pricing",
+      "https://www.lindy.ai/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/assistant-de-direction",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "880800",
+      "auteur": "mickey970",
+      "url": "https://pixabay.com/photos/busy-office-ol-answer-the-phone-880800/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-assistant-de-direction-dirigeant-pme.webp"
   }
 ]
