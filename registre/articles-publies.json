@@ -19724,5 +19724,39 @@
       "auteur": "olegsturm",
       "url": "https://pixabay.com/photos/psychologist-psychoanalyst-girl-6008048/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-pangram-detection-ia",
+    "title": "Pangram : le business model du détecteur de textes écrits par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Série A de 50 M$ menée par Andreessen Horowitz (3 décembre 2026)",
+    "startups": [
+      {
+        "nom": "Pangram",
+        "ville": "New York",
+        "etat": "NY",
+        "creation": 2023,
+        "site": "https://www.pangram.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.pangram.com/pricing",
+      "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection",
+      "https://venturebeat.com/business/pangram-raises-50-million-series-a-led-by-andreessen-horowitz",
+      "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+      "https://techcrunch.com/2026/07/29/as-ai-content-floods-the-internet-pangram-raises-9m-to-detect-it/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-pangram-detection-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1850177",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/new-year-background-adult-diary-1850177/"
+    }
   }
 ]
