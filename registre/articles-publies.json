@@ -19664,5 +19664,35 @@
       "auteur": "Enlightening_Images",
       "url": "https://pixabay.com/photos/iron-pour-iron-hot-molten-casting-4507122/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "talus-bio-startup-americaine-medicaments-ia",
+    "title": "Talus Bio : l'IA qui vise les protéines « non médicamentables »",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Talus Bio",
+    "startups": [
+      {
+        "nom": "Talus Bio",
+        "site": "talus.bio"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/talus-bio-adds-14-million-140000882.html",
+      "https://pulse2.com/talus-bio-raises-14-million-to-expand-ai-discovery-beyond-protein-structures/",
+      "https://ycombinator.com/companies/talus-bio",
+      "https://www.geekwire.com/2024/seattle-biotech-startup-secures-11-2m-to-make-drugs-for-undruggable-disease-targets/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/talus-bio-startup-americaine-medicaments-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7506133",
+      "auteur": "Donnie0102",
+      "url": "https://pixabay.com/photos/technology-laboratory-research-7506133/"
+    }
   }
 ]
