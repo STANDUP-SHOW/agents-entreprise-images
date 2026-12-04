@@ -19604,5 +19604,35 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/student-woman-startup-business-849821/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "pure-startup-americaine-metaux-precieux",
+    "title": "Pure : la bourse en ligne de l'or qui a dépassé le milliard de dollars",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Pure (collectpure.com)",
+    "startups": [
+      {
+        "nom": "Pure",
+        "site": "collectpure.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "https://pulse2.com/pure-raises-12-5-million-to-speed-up-precious-metals-trades-after-1-billion-in-transactions/",
+      "https://www.ycombinator.com/companies/pure",
+      "https://www.collectpure.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pure-startup-americaine-metaux-precieux.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "626086",
+      "auteur": "PIX1861",
+      "url": "https://pixabay.com/photos/libra-pocket-gold-gold-nugget-gold-626086/"
+    }
   }
 ]
