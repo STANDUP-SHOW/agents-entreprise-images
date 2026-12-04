@@ -19758,5 +19758,52 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/new-year-background-adult-diary-1850177/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-startups-full-stack-2026-12-04",
+    "title": "5 startups américaines qui vendent le service plutôt que le logiciel",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine du 4 décembre 2026",
+    "startups": [
+      {
+        "nom": "Antidote Health",
+        "site": "antidotehealth.com"
+      },
+      {
+        "nom": "Manifest",
+        "site": "manifestos.com"
+      },
+      {
+        "nom": "Rangeview",
+        "site": "rangeview.com"
+      },
+      {
+        "nom": "Legion Health",
+        "site": "legionhealth.com"
+      },
+      {
+        "nom": "Pure",
+        "site": "collectpure.com"
+      }
+    ],
+    "theme": "startups full-stack qui vendent le service plutôt que le logiciel",
+    "sources": [
+      "https://www.calcalistech.com/ctechnews/article/yrejivai5",
+      "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "https://pulse2.com/rangeview-raises-43-million-to-expand-u-s-metal-casting-capacity/",
+      "https://thenextweb.com/news/legion-health-17m-utah-ai-psychiatric-prescription-renewals",
+      "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-startups-full-stack-2026-12-04.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3655399",
+      "auteur": "tokatlian",
+      "url": "https://pixabay.com/photos/workshop-factory-ceramics-blanks-3655399/"
+    }
   }
 ]
