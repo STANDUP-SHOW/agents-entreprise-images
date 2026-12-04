@@ -19278,5 +19278,28 @@
       "auteur": "vmamic",
       "url": "https://pixabay.com/photos/agreement-contract-signing-table-5846648/"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "aikido-security-leve-370-millions-dollars-valorisation-4-milliards-cybersecurite",
+    "title": "Aikido Security lève 370 millions de dollars et vaut 4 milliards",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Aikido Security – série C – 370 M$ à 4 Md$",
+    "sources": [
+      "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/",
+      "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+      "https://thenextweb.com/news/aikido-security-370m-series-c-4-billion",
+      "https://www.21news.be/une-start-up-gantoise-devient-lentreprise-non-cotee-de-cybersecurite-la-mieux-valorisee-deurope/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1146825",
+      "auteur": "27707",
+      "url": "https://pixabay.com/photos/laptop-computer-man-typing-1146825/",
+      "profil": "https://pixabay.com/users/27707-27707/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aikido-security-leve-370-millions-dollars-valorisation-4-milliards-cybersecurite.webp"
   }
 ]
