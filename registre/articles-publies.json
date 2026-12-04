@@ -19843,5 +19843,45 @@
       "url": "https://pixabay.com/photos/business-man-phone-call-office-4634538/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-tenir-crm-a-jour-equipe-commerciale-pme.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "startup-ia-fait-faillite-que-deviennent-agents-donnees-pme",
+    "title": "Que deviennent vos agents IA et vos données si la startup qui les fournit fait faillite ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : risque de faillite ou de fermeture du fournisseur d'IA",
+    "question": "Que deviennent les agents IA, le paramétrage et les données d'une PME si la startup qui les fournit fait faillite ?",
+    "theme": "choisir-solution",
+    "preuve_question": "https://www.cio.com/article/4242847/cuando-tu-proveedor-de-ia-quiebra.html",
+    "solutions_comparees": [
+      "Anthropic Claude Team",
+      "OpenAI ChatGPT Business",
+      "Mistral AI (Team / Entreprise)",
+      "Dust",
+      "Ollama",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://tech.eu/2025/05/20/ai-unicorn-builderai-confirms-insolvency-proceedings/",
+      "https://the-decoder.com/humane-ends-its-ai-pin-in-ten-days-sells-technology-to-hp-for-116-million/",
+      "https://www.cio.com/article/4242847/cuando-tu-proveedor-de-ia-quiebra.html",
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F22359",
+      "https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data",
+      "https://help.openai.com/en/articles/7260999-how-do-i-export-my-chatgpt-history-and-data",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/faq",
+      "https://zeydo.fr/mentions-legales"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6657319",
+      "auteur": "Mariakray",
+      "url": "https://pixabay.com/photos/meeting-armchairs-workplace-6657319/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/startup-ia-fait-faillite-que-deviennent-agents-donnees-pme.webp"
   }
 ]
