@@ -19392,5 +19392,28 @@
       "profil": "https://pixabay.com/users/iankelsall1-7126962/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/revolut-bank-banque-francaise-migration-9-millions-clients-fgdr.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "freelance-com-rachete-finstart-plateforme-freelances-finance-grands-comptes",
+    "title": "Freelance.com rachète FinStart, la plateforme des freelances finance",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Freelance.com – rachat de FinStart (officialisé le 3 décembre 2026)",
+    "sources": [
+      "https://www.frenchweb.fr/breaking-news/freelance-com-rachete-finstart-et-se-renforce-dans-les-metiers-de-la-finance/b58a103a-224a-4324-818b-6972d1c379c3",
+      "https://www.jaimelesstartups.fr/news/freelance-com-acquiert-finstart-talents-financiers-independants/",
+      "https://presseagence.fr/paris-freelance-com-acquiert-finstart-pour-accelerer-dans-la-finance/",
+      "https://www.tradingsat.com/freelancecom-FR0004187367/actualites/freelancecom-freelancecom-poursuit-sa-croissance-et-annonce-le-rachat-de-finstart-1174285.html"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9498211",
+      "auteur": "Eren098566",
+      "url": "https://pixabay.com/photos/meeting-business-office-team-9498211/",
+      "profil": "https://pixabay.com/users/Eren098566-44725179/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/freelance-com-rachete-finstart-plateforme-freelances-finance-grands-comptes.webp"
   }
 ]
