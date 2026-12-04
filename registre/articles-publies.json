@@ -19324,5 +19324,28 @@
       "profil": "https://pixabay.com/users/tstokes-6199331/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/baseten-leve-3-milliards-dollars-valorisation-30-milliards-inference-ia.webp"
+  },
+  {
+    "date": "2026-12-04",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lionvolt-leve-31-millions-euros-batteries-lithium-metal-drones-europe",
+    "title": "LionVolt lève 31 millions d'euros pour ses batteries sans graphite",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "LionVolt – série A – 31 M€",
+    "sources": [
+      "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/",
+      "https://www.bestmag.co.uk/lionvolt-raises-e31m-for-battery-scale-up/",
+      "https://www.scommerce.com/lionvolt-funding/",
+      "https://startuprise.co.uk/lionvolt-secures-e31mn"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4941347",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-4941347/",
+      "profil": "https://pixabay.com/users/This_is_Engineering-11384528/"
+    },
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lionvolt-leve-31-millions-euros-batteries-lithium-metal-drones-europe.webp"
   }
 ]
