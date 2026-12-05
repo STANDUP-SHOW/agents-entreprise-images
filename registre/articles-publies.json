@@ -20069,5 +20069,27 @@
       "auteur": "uh_yeah_20101995",
       "url": "https://pixabay.com/photos/space-interior-design-architecture-4660847/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "levees-de-fonds-french-tech-europe-novembre-2026-barometres",
+    "title": "Levées de fonds French Tech : près de 700 millions d'euros en novembre",
+    "category_slug": "levees-de-fonds",
+    "mode": "original",
+    "evenement": "Baromètres des levées de fonds de novembre 2026 : French Tech (JDN, Maddyness) et Europe (Tech.eu)",
+    "sources": [
+      "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/",
+      "https://www.maddyness.com/2026/12/04/avec-genesis-ai-la-french-tech-leve-pres-de-700-millions-deuros-en-novembre/",
+      "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/",
+      "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/levees-de-fonds-french-tech-europe-novembre-2026-barometres.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "10413659",
+      "auteur": "erwinbosman",
+      "url": "https://pixabay.com/photos/business-meeting-discussion-office-10413659/"
+    }
   }
 ]
