@@ -20493,5 +20493,52 @@
       "auteur": "Fio_05",
       "url": "https://pixabay.com/photos/coffee-tablet-workplace-2352104/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-paperasse-metiers-reglementes-2026-12-05",
+    "title": "5 startups américaines qui s'attaquent à la paperasse réglementée",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : paperasse des métiers réglementés",
+    "startups": [
+      {
+        "nom": "Roger Healthcare",
+        "slug": "roger-healthcare-startup-americaine-soins-a-domicile"
+      },
+      {
+        "nom": "Petual",
+        "slug": "petual-startup-americaine-audit-interne-ia"
+      },
+      {
+        "nom": "Luminary",
+        "slug": "luminary-startup-americaine-transmission-patrimoine-ia"
+      },
+      {
+        "nom": "Narrative",
+        "slug": "narrative-startup-americaine-conformite-bancaire-ia"
+      },
+      {
+        "nom": "Finch Legal",
+        "slug": "finch-legal-startup-americaine-ia-avocats-pre-contentieux"
+      }
+    ],
+    "theme": "paperasse des métiers réglementés",
+    "sources": [
+      "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+      "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/",
+      "https://withluminary.com/resources/luminary-raises-series-a",
+      "https://thenextweb.com/news/narrative-30m-ai-compliance-judgment-layer-banks",
+      "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-18-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-paperasse-metiers-reglementes-2026-12-05.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3816835",
+      "auteur": "fulopszokemariann",
+      "url": "https://pixabay.com/photos/documents-files-irat-file-dossier-3816835/"
+    }
   }
 ]
