@@ -20091,5 +20091,26 @@
       "auteur": "erwinbosman",
       "url": "https://pixabay.com/photos/business-meeting-discussion-office-10413659/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "hiverge-leve-40-millions-dollars-agents-ia-decouverte-algorithmes",
+    "title": "Hiverge lève 40 millions de dollars pour ses agents IA chercheurs",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Hiverge – série A – 40 M$ (Plural, Nvidia) – 3 décembre 2026",
+    "sources": [
+      "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+      "https://www.unite.ai/hiverge-raises-40m-to-scale-ai-algorithm-discovery-for-enterprises/",
+      "https://emergent.sh/news/hiverge-raises-40m-put-ai-agents-algorithm"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hiverge-leve-40-millions-dollars-agents-ia-decouverte-algorithmes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4604126",
+      "auteur": "imperioame",
+      "url": "https://pixabay.com/photos/employee-meeting-job-working-4604126/"
+    }
   }
 ]
