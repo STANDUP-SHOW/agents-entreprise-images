@@ -20319,5 +20319,33 @@
       "auteur": "paulbr75",
       "url": "https://pixabay.com/photos/fishing-pier-below-ocean-sea-3757553/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "sirenopt-startup-americaine-controle-materiaux-plasma",
+    "title": "SirenOpt : le plasma qui contrôle les matériaux sur la chaîne",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup SirenOpt",
+    "startups": [
+      {
+        "nom": "SirenOpt",
+        "site": "sirenopt.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/sirenopt-raises-25m-series-scale-165500796.html",
+      "https://postround.substack.com/p/series-a-activity-week-of-november-a00"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sirenopt-startup-americaine-controle-materiaux-plasma.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "186980",
+      "auteur": "marcin049",
+      "url": "https://pixabay.com/photos/company-factory-production-186980/"
+    }
   }
 ]
