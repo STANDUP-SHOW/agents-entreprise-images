@@ -20583,5 +20583,48 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/electrician-electric-electricity-2755682/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-hotel-independant-reservations-messages-clients",
+    "title": "Hôtel indépendant : un agent IA peut-il gérer réservations et messages clients ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour les réservations et messages d'un hôtel indépendant",
+    "question": "Un agent IA peut-il gérer les réservations et les messages clients d'un hôtel indépendant ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://hello.pricelabs.co/fr/blog/opportunites-ia-hotels-independants/",
+    "solutions_comparees": [
+      "Canary Technologies",
+      "Cloudbeds",
+      "Mews",
+      "Amenitiz",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.travolution.com/news/booking.com-launches-agentic-ai-tools/",
+      "https://www.mews.com/en/press/mews-launches-guest-messaging-automations",
+      "https://www.mews.com/en/pricing",
+      "https://www.canarytechnologies.com/products/ai-guest-messaging",
+      "https://www.canarytechnologies.com/pricing",
+      "https://www.canarytechnologies.com/about",
+      "https://www.cloudbeds.com/pricing/",
+      "https://www.cloudbeds.com/contact-us/",
+      "https://www.amenitiz.com/fr/",
+      "https://zeydo.fr/activites/hotellerie",
+      "https://zeydo.fr/agents/agent-reservation-hotel",
+      "https://zeydo.fr/telephonie",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-hotel-independant-reservations-messages-clients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4665212",
+      "auteur": "LPArt",
+      "url": "https://pixabay.com/photos/hotel-bar-concierge-vacations-4665212/"
+    }
   }
 ]
