@@ -20178,5 +20178,28 @@
       "auteur": "B_A",
       "url": "https://pixabay.com/photos/hacker-silhouette-hack-anonymous-3342696/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "aws-greenlight-ergo-agents-ia-securite-cout-entreprises",
+    "title": "AWS mise sur Greenlight et Ergo pour lever les freins aux agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AWS re:Invent – Greenlight (aperçu) et modèle ouvert Ergo, pari sécurité/coût pour les agents – 1-4 décembre 2026",
+    "sources": [
+      "https://www.boursedirect.fr/fr/actualites/categorie/economie/face-aux-entreprises-mefiantes-le-cloud-d-amazon-promet-des-agents-d-ia-surs-et-bon-marche-afp-d13d175ab189c7a4e7f5d417b024fb51c05895a0",
+      "https://www.journaldunet.com/intelligence-artificielle/1559851-comment-aws-veut-devenir-la-pile-des-agents-ia/",
+      "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
+      "https://mlq.ai/news/aws-launches-greenlight-to-check-ai-agents-against-business-rules-with-math/",
+      "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aws-greenlight-ergo-agents-ia-securite-cout-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "485328",
+      "auteur": "tommumf",
+      "url": "https://pixabay.com/photos/stadium-arena-convention-auditorium-485328/"
+    }
   }
 ]
