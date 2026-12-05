@@ -20347,5 +20347,34 @@
       "auteur": "marcin049",
       "url": "https://pixabay.com/photos/company-factory-production-186980/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mazama-energy-startup-americaine-geothermie-roche-surchauffee",
+    "title": "Mazama Energy : la géothermie en roche surchauffée lève 135 M$",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mazama Energy",
+    "startups": [
+      {
+        "nom": "Mazama Energy",
+        "site": "mazamaenergy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://markets.businessinsider.com/news/stocks/mazama-energy-raises-135-million-to-scale-the-world-s-hottest-engineered-geothermal-system-1036553410",
+      "https://www.opb.org/article/2026/09/22/texas-geothermal-company-gets-135-million-funding-boost/",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mazama-energy-startup-americaine-geothermie-roche-surchauffee.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "863196",
+      "auteur": "anita_starzycka",
+      "url": "https://pixabay.com/photos/gas-oil-rig-drilling-rig-863196/"
+    }
   }
 ]
