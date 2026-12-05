@@ -20230,5 +20230,34 @@
       "auteur": "Alexas_Fotos",
       "url": "https://pixabay.com/photos/care-for-the-elderly-6960542/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "petual-startup-americaine-audit-interne-ia",
+    "title": "Petual : la start-up qui confie à l'IA les tests d'audit interne",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Petual",
+    "startups": [
+      {
+        "nom": "Petual",
+        "site": "petual.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/",
+      "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/",
+      "https://fintech.global/2026/04/24/petual-raises-20m-for-ai-powered-sox-compliance/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/petual-startup-americaine-audit-interne-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "861323",
+      "auteur": "Edar",
+      "url": "https://pixabay.com/photos/business-calculator-calculation-861323/"
+    }
   }
 ]
