@@ -20376,5 +20376,34 @@
       "auteur": "anita_starzycka",
       "url": "https://pixabay.com/photos/gas-oil-rig-drilling-rig-863196/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "luminary-startup-americaine-transmission-patrimoine-ia",
+    "title": "Luminary : l'IA des conseillers en transmission de patrimoine",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Luminary",
+    "startups": [
+      {
+        "nom": "Luminary",
+        "site": "withluminary.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://withluminary.com/resources/luminary-raises-series-a",
+      "https://www.investmentnews.com/advisor-tech/estate-planning-provider-luminary-raises-22m/268937",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-14-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/luminary-startup-americaine-transmission-patrimoine-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "428338",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/document-agreement-documents-sign-428338/"
+    }
   }
 ]
