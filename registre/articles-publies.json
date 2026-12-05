@@ -20025,5 +20025,28 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/woman-engineer-tech-electronics-8499928/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-chiffre-affaires-priorite-introduction-bourse-memo-brockman",
+    "title": "OpenAI fait du chiffre d'affaires sa priorité avant d'entrer en Bourse",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "OpenAI – mémo de Greg Brockman : le revenu actualisé remplace les utilisateurs hebdomadaires comme indicateur clé + revenus ~20 % sous l'objectif (WSJ) – 3 décembre 2026",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html",
+      "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+      "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "https://mlq.ai/news/openai-tells-staff-revenue-not-weekly-users-is-its-top-metric/",
+      "https://www.clubic.com/actualite-642721-accueil-mitige-de-gpt-6-2-openai-rate-ses-objectifs-de-20-et-seme-le-doute-chez-nvidia-et-amd.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-chiffre-affaires-priorite-introduction-bourse-memo-brockman.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8415251",
+      "auteur": "HallieLewis",
+      "url": "https://pixabay.com/photos/business-financial-finance-meeting-8415251/"
+    }
   }
 ]
