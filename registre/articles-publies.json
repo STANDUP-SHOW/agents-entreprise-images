@@ -20134,5 +20134,27 @@
       "auteur": "philreeseabb",
       "url": "https://pixabay.com/photos/business-deal-team-broker-arizona-7533126/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "f5-rachete-zenity-700-millions-securite-agents-ia-entreprises",
+    "title": "F5 rachète Zenity 700 millions de dollars pour sécuriser les agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "F5 – rachat de Zenity (sécurité des agents IA) pour environ 700 M$ – 3 décembre 2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+      "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+      "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent",
+      "https://www.calcalistech.com/ctechnews/article/hyu3iwf8i"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/f5-rachete-zenity-700-millions-securite-agents-ia-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1839191",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/business-businessman-chair-computer-1839191/"
+    }
   }
 ]
