@@ -20626,5 +20626,47 @@
       "auteur": "LPArt",
       "url": "https://pixabay.com/photos/hotel-bar-concierge-vacations-4665212/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "laisser-agent-ia-negocier-prix-remises-clients-fournisseurs-pme",
+    "title": "Peut-on laisser un agent IA négocier prix et remises avec clients et fournisseurs ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : laisser un agent IA négocier prix et remises",
+    "question": "Peut-on laisser un agent IA négocier les prix et les remises avec ses clients et ses fournisseurs ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.journaldunet.com/intelligence-artificielle/1556997-quand-l-ia-du-client-negociera-avec-celle-de-l-entreprise/",
+    "solutions_comparees": [
+      "Pactum",
+      "Fairmarkit",
+      "Keelvar",
+      "Mercanis",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.journaldunet.com/intelligence-artificielle/1556997-quand-l-ia-du-client-negociera-avec-celle-de-l-entreprise/",
+      "https://pactum.com",
+      "https://pactum.com/pricing",
+      "https://pactum.com/privacy-policy",
+      "https://www.fairmarkit.com",
+      "https://www.fairmarkit.com/terms-of-service",
+      "https://www.keelvar.com/about-us",
+      "https://mercanis.com",
+      "https://mercanis.com/imprint",
+      "https://zeydo.fr/sales-intelligence",
+      "https://zeydo.fr/agents/assistant-negociation",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/laisser-agent-ia-negocier-prix-remises-clients-fournisseurs-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7111764",
+      "auteur": "tungnguyen0905",
+      "url": "https://pixabay.com/photos/business-handshake-business-deal-7111764/"
+    }
   }
 ]
