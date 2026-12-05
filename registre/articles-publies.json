@@ -20463,5 +20463,35 @@
       "auteur": "emkanicepic",
       "url": "https://pixabay.com/photos/warehouse-shelves-high-level-rack-3816197/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-every-media-ia-abonnement",
+    "title": "Every : le business model d'un média IA qui vend aussi des logiciels",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Every",
+    "startups": [
+      {
+        "nom": "Every",
+        "site": "every.to"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/",
+      "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media",
+      "https://pulse2.com/every-raises-17-5-million-at-110-million-valuation-to-expand-ai-media-and-software/",
+      "https://every.to/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-every-media-ia-abonnement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2352104",
+      "auteur": "Fio_05",
+      "url": "https://pixabay.com/photos/coffee-tablet-workplace-2352104/"
+    }
   }
 ]
