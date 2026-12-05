@@ -20668,5 +20668,44 @@
       "auteur": "tungnguyen0905",
       "url": "https://pixabay.com/photos/business-handshake-business-deal-7111764/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "salarie-paie-abonnement-ia-rembourser-ou-fournir-outil-pme",
+    "title": "Un salarié paie lui-même son abonnement IA : faut-il le rembourser ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : rembourser l'abonnement IA personnel d'un salarié ou fournir un outil d'entreprise",
+    "question": "Un salarié paie lui-même son abonnement IA : faut-il le rembourser ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.free-work.com/fr/tech-it/forum/t/abonnement-chatgtp",
+    "solutions_comparees": [
+      "Claude Team",
+      "ChatGPT Business",
+      "Mistral AI Team",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.free-work.com/fr/tech-it/forum/t/abonnement-chatgtp",
+      "https://www.editions-tissot.fr/actualite/droit-du-travail/questions-reponses-sur-les-frais-professionnels",
+      "https://claude.com/pricing",
+      "https://chatgpt.com/fr-FR/business/",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://dust.tt/home/security",
+      "https://www.blogdumoderateur.com/histoire-dust-pepite-francaise-ia-racontee-par-fondateur/",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salarie-paie-abonnement-ia-rembourser-ou-fournir-outil-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "256310",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/money-bills-calculator-to-save-256310/"
+    }
   }
 ]
