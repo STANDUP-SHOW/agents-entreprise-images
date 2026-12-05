@@ -20156,5 +20156,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/business-businessman-chair-computer-1839191/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "perplexity-agent-ia-autonome-cyberattaque-identifiants-cloud-cairn",
+    "title": "Perplexity visée par un agent IA autonome en quête de clés cloud",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Perplexity – rapport sur une attaque menée par un agent IA autonome (Cairn) visant des identifiants Amazon Bedrock – publié le 2 décembre 2026",
+    "sources": [
+      "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+      "https://mlq.ai/news/perplexity-says-ai-agent-attacker-fired-48000-requests-in-13-minutes/",
+      "https://www.cyberkendra.com/2026/12/perplexity-autonomous-ai-agent-attack-cairn-bedrock.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/perplexity-agent-ia-autonome-cyberattaque-identifiants-cloud-cairn.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3342696",
+      "auteur": "B_A",
+      "url": "https://pixabay.com/photos/hacker-silhouette-hack-anonymous-3342696/"
+    }
   }
 ]
