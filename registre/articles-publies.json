@@ -20201,5 +20201,34 @@
       "auteur": "tommumf",
       "url": "https://pixabay.com/photos/stadium-arena-convention-auditorium-485328/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "roger-healthcare-startup-americaine-soins-a-domicile",
+    "title": "Roger Healthcare : l'IA qui allège la paperasse des soins à domicile",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Roger Healthcare",
+    "startups": [
+      {
+        "nom": "Roger Healthcare",
+        "site": "rogerhealthcare.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+      "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/",
+      "https://thenextweb.com/news/roger-healthcare-30m-m13-home-health-ai-scribe"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/roger-healthcare-startup-americaine-soins-a-domicile.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6960542",
+      "auteur": "Alexas_Fotos",
+      "url": "https://pixabay.com/photos/care-for-the-elderly-6960542/"
+    }
   }
 ]
