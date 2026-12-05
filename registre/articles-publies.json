@@ -20003,5 +20003,27 @@
       "url": "https://pixabay.com/photos/busy-office-ol-answer-the-phone-880800/"
     },
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-assistant-de-direction-dirigeant-pme.webp"
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "stmicroelectronics-rachete-picadvanced-photonique-silicium-ia",
+    "title": "STMicroelectronics va racheter PICadvanced pour sa photonique IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "STMicroelectronics – accord de rachat de PICadvanced (Aveiro, Portugal) – 3 décembre 2026",
+    "sources": [
+      "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html",
+      "https://www.frenchweb.fr/breaking-news/stmicroelectronics-veut-racheter-picadvanced-pour-renforcer-son-offre-de-connexions-optiques-pour-l-ia/6da39423-066e-49ca-ba80-fe1e1883c317",
+      "https://english.news.cn/20261204/efaea55ed255432282802cc810111477/c.html",
+      "https://runtimewire.com/article/stmicroelectronics-buys-picadvanced-to-add-photonics-design-to-its-ai-factory"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/stmicroelectronics-rachete-picadvanced-photonique-silicium-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8499928",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/woman-engineer-tech-electronics-8499928/"
+    }
   }
 ]
