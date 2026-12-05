@@ -9,7 +9,7 @@
 | Roger Healthcare : l'IA qui allège la paperasse des soins à domicile | fiche | startups | [lien](https://agents-entreprise.fr/article/roger-healthcare-startup-americaine-soins-a-domicile) | ~850 | Pixabay 6960542, Alexas_Fotos |
 | Petual : la start-up qui confie à l'IA les tests d'audit interne | fiche | startups | [lien](https://agents-entreprise.fr/article/petual-startup-americaine-audit-interne-ia) | ~780 | Pixabay 861323, Edar |
 | Every : le média qui forme les équipes à travailler avec l'IA | fiche | startups | [lien](https://agents-entreprise.fr/article/every-startup-americaine-media-ia) | ~700 | Pixabay 1972166, Goumbik |
-| Captura (capture de carbone océanique) | fiche | startups | [lien](https://agents-entreprise.fr/article/captura-startup-americaine-capture-carbone-ocean) | ~740 | Pixabay 3757553, paulbr75 |
+| Captura : la start-up de Caltech qui extrait le CO2 de l'eau de mer | fiche | startups | [lien](https://agents-entreprise.fr/article/captura-startup-americaine-capture-carbone-ocean) | ~740 | Pixabay 3757553, paulbr75 |
 | SirenOpt : le plasma qui contrôle les matériaux sur la chaîne | fiche | startups | [lien](https://agents-entreprise.fr/article/sirenopt-startup-americaine-controle-materiaux-plasma) | ~730 | Pixabay 186980, marcin049 |
 | Mazama Energy : la géothermie en roche surchauffée lève 135 M$ | fiche | startups | [lien](https://agents-entreprise.fr/article/mazama-energy-startup-americaine-geothermie-roche-surchauffee) | 971 | Pixabay 863196, anita_starzycka |
 | Luminary : l'IA des conseillers en transmission de patrimoine | fiche | startups | [lien](https://agents-entreprise.fr/article/luminary-startup-americaine-transmission-patrimoine-ia) | 914 | Pixabay 428338, jarmoluk |
