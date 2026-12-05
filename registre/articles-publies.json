@@ -20435,5 +20435,33 @@
       "auteur": "webandi",
       "url": "https://pixabay.com/photos/circuit-board-printed-circuit-board-1429589/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "takt-startup-americaine-pilotage-entrepot",
+    "title": "Takt : le logiciel qui pilote les entrepôts pendant la journée",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Takt",
+    "startups": [
+      {
+        "nom": "Takt",
+        "site": "takt.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://tbbwmag.com/?p=92639",
+      "https://runtimewire.com/article/takt-raises-9-25m-warehouse-labor-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/takt-startup-americaine-pilotage-entrepot.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3816197",
+      "auteur": "emkanicepic",
+      "url": "https://pixabay.com/photos/warehouse-shelves-high-level-rack-3816197/"
+    }
   }
 ]
