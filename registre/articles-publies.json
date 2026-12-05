@@ -20290,5 +20290,34 @@
       "auteur": "Goumbik",
       "url": "https://pixabay.com/photos/busy-home-desk-paper-laptop-view-1972166/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "captura-startup-americaine-capture-carbone-ocean",
+    "title": "Captura : la start-up de Caltech qui extrait le CO2 de l'eau de mer",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Captura",
+    "startups": [
+      {
+        "nom": "Captura",
+        "site": "capturacorp.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/captura-secures-over-us-20-130000099.html",
+      "https://pulse2.com/captura-raises-over-20-million-in-series-b-to-expand-electrochemical-manufacturing/",
+      "https://www.bloomberg.com/news/articles/2026-12-01/equinor-backs-startup-that-captures-carbon-dioxide-from-seawater"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/captura-startup-americaine-capture-carbone-ocean.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3757553",
+      "auteur": "paulbr75",
+      "url": "https://pixabay.com/photos/fishing-pier-below-ocean-sea-3757553/"
+    }
   }
 ]
