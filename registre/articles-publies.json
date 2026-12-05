@@ -20259,5 +20259,36 @@
       "auteur": "Edar",
       "url": "https://pixabay.com/photos/business-calculator-calculation-861323/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "every-startup-americaine-media-ia",
+    "title": "Every : le média qui forme les équipes à travailler avec l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Every",
+    "startups": [
+      {
+        "nom": "Every",
+        "site": "every.to"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/11/25/every-raises-17-5-million-110-million-valuation-betting-venture-backed-media-can-work/",
+      "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media",
+      "https://pulse2.com/every-raises-17-5-million-at-110-million-valuation-to-expand-ai-media-and-software/",
+      "https://every.to/about",
+      "https://every.to/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/every-startup-americaine-media-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1972166",
+      "auteur": "Goumbik",
+      "url": "https://pixabay.com/photos/busy-home-desk-paper-laptop-view-1972166/"
+    }
   }
 ]
