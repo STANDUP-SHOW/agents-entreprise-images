@@ -20048,5 +20048,26 @@
       "auteur": "HallieLewis",
       "url": "https://pixabay.com/photos/business-financial-finance-meeting-8415251/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tech-zity-vilnius-plus-grand-campus-tech-europe-station-f",
+    "title": "Tech Zity : Vilnius ouvre un campus tech qui veut dépasser Station F",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Tech Zity – ouverture des deux premiers bâtiments du campus de Vilnius – 4 décembre 2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "https://tech.eu/2026/12/04/vilnius-takes-on-paris-with-the-opening-of-tech-zity-europes-largest-technology-campus/",
+      "https://www.thebrief.news/en/standard/article/50260/tech-zity-opens-first-two-buildings-of-vilnius-campus-in-former-textile-factory"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tech-zity-vilnius-plus-grand-campus-tech-europe-station-f.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4660847",
+      "auteur": "uh_yeah_20101995",
+      "url": "https://pixabay.com/photos/space-interior-design-architecture-4660847/"
+    }
   }
 ]
