@@ -20707,5 +20707,47 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/money-bills-calculator-to-save-256310/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "entreprise-recommandee-chatgpt-assistants-ia-visibilite-pme",
+    "title": "Comment faire recommander son entreprise par ChatGPT et les assistants IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : être recommandé par ChatGPT et les assistants IA (GEO)",
+    "question": "Comment faire recommander son entreprise par ChatGPT et les assistants IA ?",
+    "theme": "choisir-solution",
+    "preuve_question": "https://www.frenchweb.fr/geo-le-nouveau-seo-peec-ai-leve-7-millions-deuros-pour-imposer-loptimisation-dans-les-moteurs-ia/456014",
+    "solutions_comparees": [
+      "Profound",
+      "Semrush",
+      "Qwairy",
+      "Otterly.AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://fortune.com/2025/08/12/ai-search-startup-profound-raises-35-million-series-b-sequoia/",
+      "https://www.frenchweb.fr/geo-le-nouveau-seo-peec-ai-leve-7-millions-deuros-pour-imposer-loptimisation-dans-les-moteurs-ia/456014",
+      "https://www.tryprofound.com/pricing",
+      "https://www.semrush.com/prices/",
+      "https://www.semrush.com/company/legal/terms-of-service/",
+      "https://www.qwairy.co/fr",
+      "https://qwairy.co/legal",
+      "https://otterly.ai/pricing",
+      "https://otterly.ai/imprint",
+      "https://zeydo.fr/agents/seo-consultant-assistant",
+      "https://zeydo.fr/agents/e-commerce-seo-specialist",
+      "https://zeydo.fr/agents/seo-assistant",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/entreprise-recommandee-chatgpt-assistants-ia-visibilite-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1867459",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/breads-pastries-croissants-1867459/"
+    }
   }
 ]
