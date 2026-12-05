@@ -20112,5 +20112,27 @@
       "auteur": "imperioame",
       "url": "https://pixabay.com/photos/employee-meeting-job-working-4604126/"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "routine": "redacteur-quotidien-1",
+    "slug": "fundora-leve-10-millions-euros-private-equity-particuliers-etats-unis",
+    "title": "Fundora lève 10 millions d'euros pour démocratiser le private equity",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Fundora – levée de 10 M€ (5 M€ capital, family office Pariente ; 5 M€ non dilutifs) – 3 décembre 2026",
+    "sources": [
+      "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/",
+      "https://www.jaimelesstartups.fr/news/fundora-levee-de-fonds-10-millions-euros/",
+      "https://www.planet-fintech.com/Fundora-securise-10-M-et-fait-entrer-le-Family-Office-a-son-capital_a7939.html",
+      "https://refrance.fr/fundora-leve-10-millions-deuros-et-souvre-aux-family-offices/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fundora-leve-10-millions-euros-private-equity-particuliers-etats-unis.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7533126",
+      "auteur": "philreeseabb",
+      "url": "https://pixabay.com/photos/business-deal-team-broker-arizona-7533126/"
+    }
   }
 ]
