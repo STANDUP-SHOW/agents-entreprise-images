@@ -21415,5 +21415,44 @@
       "auteur": "andibreit",
       "url": "https://pixabay.com/photos/contract-signature-lease-disposal-1464917/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-cabinet-courtage-assurance-taches-devoir-de-conseil",
+    "title": "Cabinet de courtage en assurance : que confier à un agent IA, et que garder ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans un cabinet de courtage en assurance",
+    "question": "Dans un cabinet de courtage en assurance, quelles tâches confier à un agent IA sans compromettre le devoir de conseil ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.taylorwessing.com/fr/insights-and-events/insights/2026/01/lettre-du-cgp-36",
+    "solutions_comparees": [
+      "Vertafore",
+      "Assurevo",
+      "Mistral Vibe",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.taylorwessing.com/fr/insights-and-events/insights/2026/01/lettre-du-cgp-36",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://french-business-law.com/rench-legislation-art/article-l521-4-of-the-french-insurance-code",
+      "https://www.vertafore.com/ai",
+      "https://www.vertafore.com/privacy-policy",
+      "https://www.assurevo.fr/",
+      "https://www.assurevo.fr/cgv",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/assistant-courtier"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-cabinet-courtage-assurance-taches-devoir-de-conseil.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4516175",
+      "auteur": "Schluesseldienst",
+      "url": "https://pixabay.com/photos/house-key-property-security-4516175/"
+    }
   }
 ]
