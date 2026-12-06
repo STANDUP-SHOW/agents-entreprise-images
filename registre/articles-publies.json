@@ -20749,5 +20749,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/breads-pastries-croissants-1867459/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "nvidia-retarde-rapport-trimestriel-faiblesses-controle-interne",
+    "title": "Nvidia retarde son rapport trimestriel et admet des failles internes",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Nvidia – avis de retard NT 10-Q et faiblesses significatives de contrôle interne – 4 décembre 2026",
+    "sources": [
+      "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nvidia-retarde-rapport-trimestriel-faiblesses-controle-interne.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6657324",
+      "auteur": "Mariakray",
+      "url": "https://pixabay.com/photos/conference-meeting-armchairs-6657324/"
+    }
   }
 ]
