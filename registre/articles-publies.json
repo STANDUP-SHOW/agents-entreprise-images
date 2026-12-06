@@ -21084,5 +21084,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/adaptive-startup-americaine-comptabilite-btp-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "polyphron-startup-americaine-tissus-humains-ia",
+    "title": "Polyphron : du tissu humain cultivé pour tester les médicaments",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Polyphron",
+    "startups": [
+      {
+        "nom": "Polyphron",
+        "site": "polyphron.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.financialcontent.com/article/bizwire-2026-9-17-polyphron-raises-20m-to-build-physical-verification-layer-for-ai-driven-biology",
+      "https://alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-17-2026/",
+      "https://alleywatch.com/2026/10/polyphron-artificial-human-biology-ai-drug-discovery-tissue-simulation-matthew-osman/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2815640",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/chemist-laboratory-analysis-2815640/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/polyphron-startup-americaine-tissus-humains-ia.webp"
   }
 ]
