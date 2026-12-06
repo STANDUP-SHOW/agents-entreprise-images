@@ -20998,5 +20998,33 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/emerald-ai-startup-americaine-flexibilite-data-centers.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "forus-startup-americaine-acces-medicaments-ia",
+    "title": "Forus : des agents IA pour débloquer l'accès aux médicaments",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Forus",
+    "startups": [
+      {
+        "nom": "Forus",
+        "site": "forus.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://kfgo.com/2026/09/08/ai-healthcare-platform-forus-valued-at-3-billion-in-latest-funding-round/",
+      "https://hlth.com/insights/news/forus-raises-150m-series-c-reaching-3b-valuation"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "257336",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/medications-tablets-medicine-cure-257336/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/forus-startup-americaine-acces-medicaments-ia.webp"
   }
 ]
