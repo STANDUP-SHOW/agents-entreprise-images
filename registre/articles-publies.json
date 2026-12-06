@@ -21113,5 +21113,33 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/polyphron-startup-americaine-tissus-humains-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "vuon-startup-americaine-verification-agents-ia-donnees",
+    "title": "Vuon : la startup qui vérifie les chiffres des agents IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Vuon",
+    "startups": [
+      {
+        "nom": "Vuon",
+        "site": "vuon.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html",
+      "https://www.thesaasnews.com/news/vuon-raises-10m-seed"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2616585",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/office-work-business-table-desk-2616585/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vuon-startup-americaine-verification-agents-ia-donnees.webp"
   }
 ]
