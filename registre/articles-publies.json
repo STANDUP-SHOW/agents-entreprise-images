@@ -21245,5 +21245,52 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-defense-production-serie-2026-12-06.webp"
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-documents-internes-entreprise-local-ou-cloud-pme",
+    "title": "IA sur les documents de l'entreprise : faut-il l'installer en local ou dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : IA qui répond à partir des documents internes (RAG), local ou cloud",
+    "question": "Comment faire répondre une IA à partir des documents internes de l'entreprise, et faut-il l'installer en local ou dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.entreprises.gouv.fr/files/files/Publications/2024/Guides/20241127-bro-guide-ragv4-interactif.pdf",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Claude Team",
+      "Gemini Notebook",
+      "AnythingLLM",
+      "Mistral Vibe Team/Enterprise",
+      "Dust",
+      "Nextcloud Assistant",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/files/files/Publications/2024/Guides/20241127-bro-guide-ragv4-interactif.pdf",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "https://claude.com/pricing",
+      "https://support.google.com/notebooklm/answer/16213268",
+      "https://anythingllm.com/",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://nextcloud.com/assistant/",
+      "https://docs.nextcloud.com/server/latest/admin_manual/ai/app_context_chat.html",
+      "https://zeydo.fr/agents/knowledge-operations-manager",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-documents-internes-entreprise-local-ou-cloud-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1633406",
+      "auteur": "creativesignature",
+      "url": "https://pixabay.com/photos/files-gdr-archive-1633406/"
+    }
   }
 ]
