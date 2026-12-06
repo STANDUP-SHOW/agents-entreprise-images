@@ -20970,5 +20970,33 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/covenant-startup-americaine-missiles-longue-portee.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "emerald-ai-startup-americaine-flexibilite-data-centers",
+    "title": "Emerald AI : la startup qui rend les data centers d'IA flexibles",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Emerald AI",
+    "startups": [
+      {
+        "nom": "Emerald AI",
+        "site": "emeraldai.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/08/25/data-center-power-startup-emerald-ai-raises-150m-at-1-05b-valuation/",
+      "https://esgtoday.com/data-center-power-solutions-startup-emerald-ai-raises-150-million-at-unicorn-valuation"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5581755",
+      "auteur": "NickyPe",
+      "url": "https://pixabay.com/photos/power-pole-high-voltage-pylon-5581755/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/emerald-ai-startup-americaine-flexibilite-data-centers.webp"
   }
 ]
