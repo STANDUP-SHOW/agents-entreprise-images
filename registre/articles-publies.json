@@ -21026,5 +21026,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/forus-startup-americaine-acces-medicaments-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "baba-startup-americaine-accompagnement-patients-medicare",
+    "title": "Baba : la startup qui guide les seniors américains dans leurs soins",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Baba",
+    "startups": [
+      {
+        "nom": "Baba",
+        "site": "baba.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://aiweekly.co/alerts/baba-raises-40m-from-firstmark-cvs-for-medicare-ai-care",
+      "https://hitconsultant.net/2026/02/25/baba-health-raises-6-5m-general-catalyst-medicare-advocacy/",
+      "https://fiercehealthcare.com/finance/baba-nabs-40m-series-backed-firstmark-capital-and-cvs-health-ventures-medicare-ai-care"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "441408",
+      "auteur": "geralt",
+      "url": "https://pixabay.com/photos/dependent-dementia-woman-old-441408/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/baba-startup-americaine-accompagnement-patients-medicare.webp"
   }
 ]
