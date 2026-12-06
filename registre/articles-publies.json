@@ -20900,5 +20900,26 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/it-server-server-cabinet-network-838379/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-medgemma-2-modele-ouvert-agents-ia-sante",
+    "title": "Google MedGemma 2 : un modèle ouvert pour bâtir des agents IA en santé",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google – lancement de MedGemma 2 (26B MoE et E4B), modèle ouvert pour agents IA en santé – 3 décembre 2026",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-medgemma-2-modele-ouvert-agents-ia-sante.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5591782",
+      "auteur": "Xperia6",
+      "url": "https://pixabay.com/photos/doctor-nurse-prescription-health-5591782/"
+    }
   }
 ]
