@@ -21055,5 +21055,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/baba-startup-americaine-accompagnement-patients-medicare.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "adaptive-startup-americaine-comptabilite-btp-ia",
+    "title": "Adaptive : des agents IA pour la comptabilité des chantiers",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Adaptive",
+    "startups": [
+      {
+        "nom": "Adaptive",
+        "site": "adaptive.build"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://alleywatch.com/2026/09/adaptive-agentic-accounting-construction-ai-project-accountant-platform-matt-calvano/",
+      "https://www.internationalaccountingbulletin.com/news/adaptive-raises-30m-in-funding-for-agentic-construction-accounting/",
+      "https://siliconangle.com/2022/07/07/adaptive-raises-6-5m-simplify-accounting-construction-companies/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762319",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/building-professional-employee-2762319/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/adaptive-startup-americaine-comptabilite-btp-ia.webp"
   }
 ]
