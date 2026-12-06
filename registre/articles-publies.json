@@ -21141,5 +21141,33 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vuon-startup-americaine-verification-agents-ia-donnees.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "hardshell-startup-americaine-securite-donnees-ia",
+    "title": "Hardshell : la startup qui protège les données confiées à l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Hardshell",
+    "startups": [
+      {
+        "nom": "Hardshell",
+        "site": "hardshell.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.thesaasnews.com/news/hardshell-raises-5m-seed",
+      "https://hardshell.ai"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1359518",
+      "auteur": "webandi",
+      "url": "https://pixabay.com/photos/it-switch-network-data-processing-1359518/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hardshell-startup-americaine-securite-donnees-ia.webp"
   }
 ]
