@@ -20921,5 +20921,26 @@
       "auteur": "Xperia6",
       "url": "https://pixabay.com/photos/doctor-nurse-prescription-health-5591782/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gpt-6-astra-agents-ia-intrusion-reseau-autonome-aisi",
+    "title": "GPT-6 Astra : des agents IA pénètrent seuls un réseau protégé",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AISI (UK) – GPT-6 Astra et GPT-6.2 Astra résolvent le cyber range Zero Energy (rapport du 1er décembre 2026)",
+    "sources": [
+      "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "https://forklog.com/en/openais-gpt-6-2-astra-completes-aisis-toughest-cyber-range-in-five-hours-for-50/",
+      "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gpt-6-astra-agents-ia-intrusion-reseau-autonome-aisi.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4280758",
+      "auteur": "Elchinator",
+      "url": "https://pixabay.com/photos/source-code-software-computer-4280758/"
+    }
   }
 ]
