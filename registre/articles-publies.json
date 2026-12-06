@@ -20942,5 +20942,33 @@
       "auteur": "Elchinator",
       "url": "https://pixabay.com/photos/source-code-software-computer-4280758/"
     }
+  },
+  {
+    "type": "fiche",
+    "slug": "covenant-startup-americaine-missiles-longue-portee",
+    "title": "Covenant : la startup de Washington qui fabrique des missiles en série",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Covenant",
+    "startups": [
+      {
+        "nom": "Covenant",
+        "site": "covenant.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/covenant-raises-500m-series-c-143000539.html",
+      "https://cryptobriefing.com/covenant-defense-startup-missile-factory/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "81779",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/hangar-jet-aircraft-fighter-81779/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/covenant-startup-americaine-missiles-longue-portee.webp"
   }
 ]
