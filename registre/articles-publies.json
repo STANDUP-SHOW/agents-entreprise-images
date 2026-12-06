@@ -21169,5 +21169,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hardshell-startup-americaine-securite-donnees-ia.webp"
+  },
+  {
+    "type": "analyse",
+    "slug": "business-model-profound-visibilite-marques-ia",
+    "title": "Business model de Profound : vendre aux marques leur image dans l'IA",
+    "category_slug": "startups",
+    "evenement": "Analyse business model Profound",
+    "startups": [
+      {
+        "nom": "Profound",
+        "site": "tryprofound.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.tryprofound.com/pricing",
+      "https://fortune.com/2025/08/12/ai-search-startup-profound-raises-35-million-series-b-sequoia/",
+      "https://fortune.com/2026/02/24/exclusive-as-ai-threatens-search-profound-raises-96-million-to-help-brands-stay-visible/",
+      "https://aiweekly.co/alerts/ai-search-marketing-startup-profound-raises-180m-series-d-at-18b-led-by-sequoia"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "500291",
+      "auteur": "JESHOOTS-com",
+      "url": "https://pixabay.com/photos/iphone-hand-girl-smartphone-500291/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-profound-visibilite-marques-ia.webp"
   }
 ]
