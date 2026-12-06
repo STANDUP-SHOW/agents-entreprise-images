@@ -20834,5 +20834,27 @@
       "auteur": "hitesh0141",
       "url": "https://pixabay.com/photos/programming-code-imac-computer-2115930/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cenotian-leve-48-millions-dollars-financement-robots-industriels",
+    "title": "Cenotian lève 48 millions de dollars pour financer les robots d'usine",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Cenotian – pré-amorçage de 48 M$ (≈ 43-44 M€) en fonds propres et dette, mené par Plural – annonce 1er décembre 2026, lancement Italie 4 décembre",
+    "sources": [
+      "https://thenextweb.com/news/cenotian-48m-pre-seed-robot-financing",
+      "https://thecurrency.news/articles/249685/dublin-start-up-raises-e44m-to-unlock-finance-for-factory-robots/",
+      "https://capitalist.it/cenotian-round-43-milioni-robotica-plural-italia/",
+      "https://www.ilnordest.it/economia/imprese/robot-cenotian-raccoglie-43-milioni-tra-gli-investitori-anche-benetton-oztwe9hw"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cenotian-leve-48-millions-dollars-financement-robots-industriels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9694118",
+      "auteur": "Sergey2025",
+      "url": "https://pixabay.com/photos/worker-employee-company-people-9694118/"
+    }
   }
 ]
