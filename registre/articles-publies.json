@@ -20878,5 +20878,27 @@
       "auteur": "JerzyGórecki",
       "url": "https://pixabay.com/photos/cyclotron-electrons-apparatus-1314823/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-anthropic-modeles-ia-failles-chiffrement-post-quantique",
+    "title": "Chiffrement : des IA d'OpenAI et Anthropic révèlent des failles",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI / Anthropic – déclaration commune sur des faiblesses cryptographiques découvertes par des modèles non publiés (5/12/2026) + alerte NSA (2/12) + avis ANSSI (4/12)",
+    "sources": [
+      "https://www.anthropic.com/news/joint-statement-cryptography",
+      "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+      "https://www.presse-citron.net/anthropic-openai-percee-nsa/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-anthropic-modeles-ia-failles-chiffrement-post-quantique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "838379",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/it-server-server-cabinet-network-838379/"
+    }
   }
 ]
