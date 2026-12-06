@@ -21333,5 +21333,47 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/container-van-truck-vehicle-export-2572786/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "dpo-obligatoire-utiliser-ia-pme-delegue-protection-donnees",
+    "title": "Faut-il un DPO (délégué à la protection des données) pour utiliser l'IA dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : DPO obligatoire pour utiliser l'IA ?",
+    "question": "Une PME doit-elle désigner un DPO pour utiliser l'IA ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://formation.lefebvre-dalloz.fr/actualite/intelligence-artificielle-en-entreprise-aucun-projet-ne-peut-se-faire-sans-le-dpo",
+    "solutions_comparees": [
+      "OneTrust",
+      "Vanta",
+      "Dipeeo",
+      "Dastra",
+      "Data Legal Drive",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4",
+      "https://www.cnil.fr/fr/designation-dpo",
+      "https://cnil.fr/fr/dpo-a-lheure-de-lia-lancement-enquete-2025",
+      "https://formation.lefebvre-dalloz.fr/actualite/intelligence-artificielle-en-entreprise-aucun-projet-ne-peut-se-faire-sans-le-dpo",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.onetrust.com/solutions/privacy-automation/",
+      "https://www.vanta.com/pricing",
+      "https://dipeeo.com/tarifs/",
+      "https://www.dastra.eu/fr/pricing",
+      "https://www.datalegaldrive.com/",
+      "https://zeydo.fr/agents/gdpr-assistant",
+      "https://zeydo.fr/agents/privacy-security-assistant"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/dpo-obligatoire-utiliser-ia-pme-delegue-protection-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9354138",
+      "auteur": "sunsetwestlgca",
+      "url": "https://pixabay.com/photos/attorney-lawyer-meeting-discussion-9354138/"
+    }
   }
 ]
