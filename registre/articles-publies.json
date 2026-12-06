@@ -21292,5 +21292,46 @@
       "auteur": "creativesignature",
       "url": "https://pixabay.com/photos/files-gdr-archive-1633406/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-pme-transport-routier-commandes-cotations-facturation",
+    "title": "Transport routier : quelles tâches confier à un agent IA dans une PME de transport ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans une PME de transport routier (commandes, cotations, préfacturation)",
+    "question": "Quelles tâches confier à un agent IA dans une PME de transport routier de marchandises ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.samsara.com/fr/webinars/tms-telematique-ia-comment-automatiser-vos-operations-transport",
+    "solutions_comparees": [
+      "Augment (Augie)",
+      "HappyRobot",
+      "Samsara Intelligence",
+      "Dashdoc",
+      "Upply",
+      "Qargo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.samsara.com/fr/webinars/tms-telematique-ia-comment-automatiser-vos-operations-transport",
+      "https://www.goaugment.com/",
+      "https://www.happyrobot.ai/",
+      "https://www.dashdoc.com/fr/fonctionnalites/intelligence-artificielle",
+      "https://www.dashdoc.com/fr/produits/tms/dashdoc-agents",
+      "https://www.upply.com/fr",
+      "https://www.qargo.com/",
+      "https://zeydo.fr/agents/assistant-transport-routier",
+      "https://zeydo.fr/agents/transport-quotation-assistant"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-pme-transport-routier-commandes-cotations-facturation.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2572786",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/container-van-truck-vehicle-export-2572786/"
+    }
   }
 ]
