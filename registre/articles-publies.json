@@ -20856,5 +20856,27 @@
       "auteur": "Sergey2025",
       "url": "https://pixabay.com/photos/worker-employee-company-people-9694118/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "silent-waves-leve-8-millions-euros-salle-blanche-quantique-grenoble",
+    "title": "Silent Waves lève 8 millions d'euros pour sa salle blanche quantique",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Silent Waves – levée de 8 M€ (Pléiade Venture, French Tech Seed) pour la salle blanche L'Arsenal – 3 décembre 2026",
+    "sources": [
+      "https://www.unite.ai/fr/silent-waves-funding-quantum-readout-cleanroom/",
+      "https://dealroom.co/news/178336-silent-waves-raises-8m-to-build-grenoble-quantum-readout-cleanroom/",
+      "https://www.brefeco.com/actualite/logiciels-services-numeriques/silent-waves-leve-8-millions-deuros-pour-accelerer-son",
+      "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/silent-waves-leve-8-millions-euros-salle-blanche-quantique-grenoble.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1314823",
+      "auteur": "JerzyGórecki",
+      "url": "https://pixabay.com/photos/cyclotron-electrons-apparatus-1314823/"
+    }
   }
 ]
