@@ -20771,5 +20771,26 @@
       "auteur": "Mariakray",
       "url": "https://pixabay.com/photos/conference-meeting-armchairs-6657324/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tesla-spacex-fusion-negociations-accord-avant-noel",
+    "title": "Fusion Tesla-SpaceX : négociations tendues pour un accord avant Noël",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Tesla / SpaceX – négociations de fusion, objectif d'annonce avant Noël (CNBC) et mise au point de Robyn Denholm à l'AG – 3 décembre 2026",
+    "sources": [
+      "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "https://finance.yahoo.com/markets/stocks/articles/tsla-spcx-merger-talks-no-220408048.html",
+      "https://www.presse-citron.net/une-fusion-tesla-spacex-bouclee-avant-noel-tout-ce-quon-sait-sur-le-deal-du-siecle/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tesla-spacex-fusion-negociations-accord-avant-noel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "693200",
+      "auteur": "SpaceX-Imagery",
+      "url": "https://pixabay.com/photos/rocket-launch-night-trajectory-693200/"
+    }
   }
 ]
