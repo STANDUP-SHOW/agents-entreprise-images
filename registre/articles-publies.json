@@ -21375,5 +21375,45 @@
       "auteur": "sunsetwestlgca",
       "url": "https://pixabay.com/photos/attorney-lawyer-meeting-discussion-9354138/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "abonnement-ia-mensuel-ou-engagement-annuel-pme-choisir",
+    "title": "Abonnement IA mensuel ou engagement annuel : que doit choisir une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : abonnement IA mensuel ou engagement annuel",
+    "question": "Pour un outil d'IA, une PME doit-elle choisir l'abonnement mensuel ou l'engagement annuel ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-enterprise/cancel-your-gemini-enterprise-business-edition-subscription?hl=fr",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot Business",
+      "Claude Team",
+      "Gemini Enterprise",
+      "Dust",
+      "Mistral Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://knowledge.workspace.google.com/admin/generative-ai/gemini-enterprise/cancel-your-gemini-enterprise-business-edition-subscription?hl=fr",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://claude.com/pricing",
+      "https://dust.tt/home/pricing",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/temp-agency",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/telephonie",
+      "https://zeydo.fr/ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/abonnement-ia-mensuel-ou-engagement-annuel-pme-choisir.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1464917",
+      "auteur": "andibreit",
+      "url": "https://pixabay.com/photos/contract-signature-lease-disposal-1464917/"
+    }
   }
 ]
