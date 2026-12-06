@@ -21199,5 +21199,51 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-profound-visibilite-marques-ia.webp"
+  },
+  {
+    "type": "inspiration",
+    "slug": "inspiration-americaine-defense-production-serie-2026-12-06",
+    "title": "Inspiration américaine : 5 startups de défense qui produisent en série",
+    "category_slug": "inspiration-americaine",
+    "evenement": "Inspiration américaine : startups de défense qui produisent en série",
+    "startups": [
+      {
+        "nom": "Covenant"
+      },
+      {
+        "nom": "Neros",
+        "site": "neros.tech"
+      },
+      {
+        "nom": "True Anomaly",
+        "site": "trueanomaly.space"
+      },
+      {
+        "nom": "Askari Defense",
+        "site": "askaridefense.com"
+      },
+      {
+        "nom": "Odin Dynamics"
+      }
+    ],
+    "theme": "défense, production en série",
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/covenant-raises-500m-series-c-143000539.html",
+      "https://www.therobotreport.com/neros-technologies-raises-250m-to-deploy-its-defense-drones-by-the-end-of-2026/",
+      "https://www.armyrecognition.com/news/army-news/2026/u-s-backs-450m-financing-plan-to-expand-neros-combat-drone-production-and-cut-reliance-on-foreign-components",
+      "https://www.satellitetoday.com/finance/2026/04/28/true-anomaly-raises-650-million-in-new-round-to-continue-scaling/",
+      "https://www.tectonicdefense.com/hand-launched-interceptor-startup-askari-raises-9m-seed/",
+      "https://www.tectonicdefense.com/?p=24798"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "673559",
+      "auteur": "JonKline",
+      "url": "https://pixabay.com/photos/welder-welding-industry-industrial-673559/"
+    },
+    "date": "2026-12-06",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-defense-production-serie-2026-12-06.webp"
   }
 ]
