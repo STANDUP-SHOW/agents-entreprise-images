@@ -21581,5 +21581,26 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/document-agreement-documents-sign-428334/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "fbi-alerte-cyberattaques-agents-ia-automatisees-recommandations-entreprises",
+    "title": "Agents IA et cyberattaques : le FBI alerte et détaille les parades",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "FBI – avis public I-120526-PSA sur les cyberattaques automatisées par IA (ARTEX et autres) – 5 décembre 2026",
+    "sources": [
+      "https://www.ic3.gov/PSA/2026/PSA261205",
+      "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+      "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fbi-alerte-cyberattaques-agents-ia-automatisees-recommandations-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4165613",
+      "auteur": "FotoArt-Treu",
+      "url": "https://pixabay.com/photos/anonymous-collective-secret-hacker-4165613/"
+    }
   }
 ]
