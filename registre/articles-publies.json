@@ -21819,5 +21819,34 @@
       "auteur": "jje10tw",
       "url": "https://pixabay.com/photos/houses-door-light-blue-2165180/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "marlowe-startup-americaine-centres-de-donnees-inference",
+    "title": "Marlowe : des centres de données IA sur puces concurrentes de Nvidia",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Marlowe",
+    "startups": [
+      {
+        "nom": "Marlowe",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.425business.com/news/bellevue-marlowe-277m-data-centers/article_5e5c6853-c6d3-4b5a-a97a-64f1c64ccf44.html",
+      "https://siliconangle.com/2026/11/24/marlowe-raises-277m-to-build-inference-clusters-with-chips-from-nvidia-rivals/",
+      "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/marlowe-startup-americaine-centres-de-donnees-inference.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2946152",
+      "auteur": "wige",
+      "url": "https://pixabay.com/photos/cloud-data-technology-server-2946152/"
+    }
   }
 ]
