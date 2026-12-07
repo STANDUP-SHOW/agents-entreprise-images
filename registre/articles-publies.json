@@ -21674,5 +21674,33 @@
       "auteur": "TeeFarm",
       "url": "https://pixabay.com/photos/web-designer-coder-html-css-html5-2443766/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "trunk-tools-startup-americaine-ia-chantiers-construction",
+    "title": "Trunk Tools : la start-up new-yorkaise qui met l'IA dans les chantiers",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Trunk Tools",
+    "startups": [
+      {
+        "nom": "Trunk Tools",
+        "site": "trunktools.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.insightpartners.com/ideas/trunk-tools-closes-40m-series-b-to-lead-constructions-ai-transformation/",
+      "https://www.enr.com/articles/61084-trunk-tools-nets-40m-in-funding-round-led-by-insight-partners"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/trunk-tools-startup-americaine-ia-chantiers-construction.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762318",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/building-professional-employee-2762318/"
+    }
   }
 ]
