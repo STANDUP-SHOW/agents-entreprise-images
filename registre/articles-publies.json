@@ -21539,5 +21539,26 @@
       "auteur": "AhmadArdity",
       "url": "https://pixabay.com/photos/stock-trade-finance-business-5051155/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "panthalassa-leve-250-millions-dollars-data-centers-flottants-vagues",
+    "title": "Panthalassa lève 250 millions de dollars pour des data centers en mer",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Panthalassa – tour de 250 M$, valorisation ~1,95 Md$ – décembre 2026",
+    "sources": [
+      "https://gadgetreview.com/a-wave-powered-floating-data-center-heads-into-the-pacific",
+      "https://www.itpro.com/security/panthalassa-has-opened-the-ocean-frontier-thiel-backed-startup-secures-usd140-million-to-deploy-floating-ai-data-centers",
+      "https://fortune.com/2026/05/14/peter-thiel-leading-investment-ocean-data-center-panthalassa/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/panthalassa-leve-250-millions-dollars-data-centers-flottants-vagues.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2191711",
+      "auteur": "catmoz",
+      "url": "https://pixabay.com/photos/oil-rig-sea-oil-gas-drill-2191711/"
+    }
   }
 ]
