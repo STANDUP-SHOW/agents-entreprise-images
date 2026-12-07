@@ -22039,5 +22039,41 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/keyboards-glasses-pen-work-space-5598155/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "budget-ia-par-salarie-2027-pme-combien-prevoir",
+    "title": "Quel budget IA par salarié prévoir dans le budget 2027 d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : budget IA par salarié pour 2027 (licences, consommation, par tâche)",
+    "question": "Quel budget IA par salarié prévoir dans le budget 2027 d'une PME ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://madeinmarseille.net/actualite/207285-a-marseille-lia-est-au-coeur-du-congres-des-experts-comptables-paca/",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot Business",
+      "Claude Team",
+      "Mistral Vibe Team",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.blogdumoderateur.com/ia-cyber-budgets-10-chiffres-numerique-tpe-pme-2026/",
+      "https://madeinmarseille.net/actualite/207285-a-marseille-lia-est-au-coeur-du-congres-des-experts-comptables-paca/",
+      "https://www.lemondeinformatique.fr/actualites/lire-microsoft-baisse-le-prix-de-m365%C2%A0copilot%C2%A0pour-les-pme-98552.html",
+      "https://claude.com/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/budget-ia-par-salarie-2027-pme-combien-prevoir.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "948603",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/coins-currency-investment-insurance-948603/"
+    }
   }
 ]
