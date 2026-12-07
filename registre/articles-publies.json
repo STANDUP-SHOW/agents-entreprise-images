@@ -21454,5 +21454,26 @@
       "auteur": "Schluesseldienst",
       "url": "https://pixabay.com/photos/house-key-property-security-4516175/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "float-vol-code-source-salarie-agent-ia-claude-code",
+    "title": "Float : un salarié copie le code de la start-up avec Claude Code",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Float – vol de code source par un salarié avec Claude Code – décembre 2026",
+    "sources": [
+      "https://float.energy/news/a-statement-from-float",
+      "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/float-vol-code-source-salarie-agent-ia-claude-code.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "933061",
+      "auteur": "tookapic",
+      "url": "https://pixabay.com/photos/work-desk-computer-night-hacker-933061/"
+    }
   }
 ]
