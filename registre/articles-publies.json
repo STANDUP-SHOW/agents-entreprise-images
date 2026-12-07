@@ -21644,5 +21644,35 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-men-discuss-paper-pen-2561336/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "supabase-startup-americaine-base-de-donnees-developpeurs",
+    "title": "Supabase : la base de données open source des développeurs et de l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Supabase",
+    "startups": [
+      {
+        "nom": "Supabase",
+        "site": "supabase.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/supabase-announces-150m-funding-turso-130000054.html",
+      "https://techcrunch.com/2026/06/05/supabase-doubles-valuation-to-10b-in-8-months/",
+      "https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b/",
+      "https://supabase.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/supabase-startup-americaine-base-de-donnees-developpeurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2443766",
+      "auteur": "TeeFarm",
+      "url": "https://pixabay.com/photos/web-designer-coder-html-css-html5-2443766/"
+    }
   }
 ]
