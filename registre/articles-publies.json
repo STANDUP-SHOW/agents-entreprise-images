@@ -21602,5 +21602,26 @@
       "auteur": "FotoArt-Treu",
       "url": "https://pixabay.com/photos/anonymous-collective-secret-hacker-4165613/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "satya-nadella-frontiere-cout-resultat-choisir-modele-ia-agents-entreprise",
+    "title": "Satya Nadella : choisir son modèle IA selon la valeur de chaque tâche",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Satya Nadella – essai « The Two Frontiers of Intelligence » (frontière coût-résultat) – 6 décembre 2026",
+    "sources": [
+      "https://thenextweb.com/news/satya-nadella-two-frontiers-intelligence-ai-cost",
+      "https://mlq.ai/news/nadella-says-firms-should-ask-how-much-intelligence-a-task-is-worth/",
+      "https://www.businesstoday.in/technology/artificial-intelligence/story/why-satya-nadella-says-matching-ai-intelligence-to-task-value-beats-chasing-giant-models-571507-2026-12-07"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/satya-nadella-frontiere-cout-resultat-choisir-modele-ia-agents-entreprise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "852833",
+      "auteur": "kherrmann",
+      "url": "https://pixabay.com/photos/event-dialog-lecture-people-852833/"
+    }
   }
 ]
