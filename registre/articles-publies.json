@@ -21497,5 +21497,26 @@
       "auteur": "covertnine",
       "url": "https://pixabay.com/photos/studio-recording-audio-musician-3409677/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "deepseek-pourrait-fermer-modeles-ia-poids-ouverts-securite",
+    "title": "DeepSeek pourrait fermer ses modèles IA les plus puissants",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "DeepSeek – politique de risque systémique limitant les poids ouverts – 3 décembre 2026",
+    "sources": [
+      "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
+      "https://www.unite.ai/deepseek-requires-safety-margin-for-frontier-open-weight-releases/",
+      "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/deepseek-pourrait-fermer-modeles-ia-poids-ouverts-securite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2852024",
+      "auteur": "rebcenter-moscow",
+      "url": "https://pixabay.com/photos/farm-mining-the-ethereum-market-2852024/"
+    }
   }
 ]
