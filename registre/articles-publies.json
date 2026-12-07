@@ -22000,5 +22000,44 @@
       "auteur": "5317367",
       "url": "https://pixabay.com/photos/cheques-administration-hand-2672195/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-excel-sans-envoyer-fichiers-cloud-local-pme",
+    "title": "Peut-on utiliser l'IA dans Excel sans envoyer ses fichiers dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : IA dans Excel sans envoyer les fichiers dans le cloud (local, hybride, cloud)",
+    "question": "Peut-on utiliser l'IA dans Excel sans envoyer ses fichiers dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://techcommunity.microsoft.com/discussions/microsoft365copilot/i-need-copilot-for-microsoft-365-to-work-with-local-excel-files/4080086/replies/4102650",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Claude for Excel",
+      "ONLYOFFICE",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://techcommunity.microsoft.com/blog/Microsoft365InsiderBlog/query-your-local-excel-files-with-copilot-chat/4496458",
+      "https://learn.microsoft.com/fr-fr/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "https://www.lemondeinformatique.fr/actualites/lire-microsoft-baisse-le-prix-de-m365%C2%A0copilot%C2%A0pour-les-pme-98552.html",
+      "https://claude.com/claude-for-excel",
+      "https://claude.com/pricing",
+      "https://www.onlyoffice.com/fr/ai-assistants.aspx",
+      "https://mistral.ai/fr/pricing",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-excel-sans-envoyer-fichiers-cloud-local-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5598155",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/keyboards-glasses-pen-work-space-5598155/"
+    }
   }
 ]
