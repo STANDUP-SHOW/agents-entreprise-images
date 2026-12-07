@@ -21731,5 +21731,35 @@
       "auteur": "DCG_MAK",
       "url": "https://pixabay.com/photos/checklist-list-ticked-off-hook-2945401/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "range-startup-americaine-gestion-patrimoine-ia",
+    "title": "Range : la gestion de patrimoine au forfait, dopée à l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Range",
+    "startups": [
+      {
+        "nom": "Range",
+        "site": "range.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.range.com/blog/range-raises-60m",
+      "https://cathayinnovation.com/?p=7023",
+      "https://technical.ly/startups/range-series-a-fahad-hassan-financial-planning",
+      "https://www.range.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/range-startup-americaine-gestion-patrimoine-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2557451",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-man-woman-girl-guy-talking-2557451/"
+    }
   }
 ]
