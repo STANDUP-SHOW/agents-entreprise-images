@@ -21761,5 +21761,34 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-man-woman-girl-guy-talking-2557451/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "valar-atomics-startup-americaine-reacteurs-nucleaires",
+    "title": "Valar Atomics : la start-up qui veut produire des réacteurs en série",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Valar Atomics",
+    "startups": [
+      {
+        "nom": "Valar Atomics",
+        "site": "valaratomics.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/08/03/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics/",
+      "https://finance.yahoo.com/energy/articles/microreactor-startup-valar-atomics-raises-220000795.html",
+      "https://techcrunch.com/2026/07/17/nuclear-startup-valar-atomics-in-talks-to-raise-new-funding-at-6b-valuation/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/valar-atomics-startup-americaine-reacteurs-nucleaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3545244",
+      "auteur": "ulleo",
+      "url": "https://pixabay.com/photos/nuclear-power-plant-3545244/"
+    }
   }
 ]
