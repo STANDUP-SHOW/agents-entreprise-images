@@ -21623,5 +21623,26 @@
       "auteur": "kherrmann",
       "url": "https://pixabay.com/photos/event-dialog-lecture-people-852833/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "laboratoires-ia-auditeurs-externes-31-decembre-maison-blanche-securite-modeles",
+    "title": "Laboratoires d'IA : un auditeur externe exigé avant le 31 décembre",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Maison Blanche / Super Intelligence Force – échéances de l'accord IA (auditeur externe au 31/12) – 3 décembre 2026",
+    "sources": [
+      "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+      "https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/laboratoires-ia-auditeurs-externes-31-decembre-maison-blanche-securite-modeles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2561336",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-men-discuss-paper-pen-2561336/"
+    }
   }
 ]
