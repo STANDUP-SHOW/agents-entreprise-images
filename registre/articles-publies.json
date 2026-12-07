@@ -21848,5 +21848,35 @@
       "auteur": "wige",
       "url": "https://pixabay.com/photos/cloud-data-technology-server-2946152/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "posthog-startup-americaine-analyse-produit",
+    "title": "PostHog : l'analyse produit open source devenue licorne",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup PostHog",
+    "startups": [
+      {
+        "nom": "PostHog",
+        "site": "posthog.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://posthog.com/handbook/company/story",
+      "https://yourstory.com/2025/09/peak-xv-leads-yc-backed-posthogs-75m-series-e-round-unicorn",
+      "https://www.builtinsf.com/articles/posthog-raises-70m-series-d-20250616",
+      "https://posthog.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/posthog-startup-americaine-analyse-produit.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5678996",
+      "auteur": "magnetme",
+      "url": "https://pixabay.com/photos/session-office-business-meeting-5678996/"
+    }
   }
 ]
