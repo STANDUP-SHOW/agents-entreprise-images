@@ -21475,5 +21475,27 @@
       "auteur": "tookapic",
       "url": "https://pixabay.com/photos/work-desk-computer-night-hacker-933061/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "youtube-arrete-remunerer-musique-generee-ia-abonnements",
+    "title": "YouTube cesse de rémunérer la musique 100 % IA via les abonnements",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "YouTube – exclusion de la musique 100 % IA des revenus d'abonnement – 4 décembre 2026",
+    "sources": [
+      "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
+      "https://www.clubic.com/actualite-642931-youtube-morceaux-ia-revenus-abonnement-voix-artistes.html",
+      "https://www.frenchweb.fr/breaking-news/youtube-exclut-les-titres-entierement-generes-par-ia-des-revenus-d-abonnement/d45fe937-5fb7-4d9f-9f30-0fdf960e2006"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/youtube-arrete-remunerer-musique-generee-ia-abonnements.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3409677",
+      "auteur": "covertnine",
+      "url": "https://pixabay.com/photos/studio-recording-audio-musician-3409677/"
+    }
   }
 ]
