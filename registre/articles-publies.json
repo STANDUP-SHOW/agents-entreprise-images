@@ -21702,5 +21702,34 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/building-professional-employee-2762318/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "blee-startup-americaine-conformite-marketing-ia",
+    "title": "Blee : la start-up qui contrôle la conformité du marketing par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Blee",
+    "startups": [
+      {
+        "nom": "Blee",
+        "site": "blee.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://inforcapital.com/news/blee-raises-20m-series-a-to-tackle-the-new-ai-generated-content-compliance-problem/",
+      "https://www.thesaasnews.com/news/blee-raises-20m-series-a/",
+      "https://www.ycombinator.com/companies/blee"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/blee-startup-americaine-conformite-marketing-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2945401",
+      "auteur": "DCG_MAK",
+      "url": "https://pixabay.com/photos/checklist-list-ticked-off-hook-2945401/"
+    }
   }
 ]
