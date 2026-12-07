@@ -22115,5 +22115,44 @@
       "auteur": "MamaShaw",
       "url": "https://pixabay.com/photos/training-volunteers-learning-2247391/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cloner-voix-dirigeant-salarie-agent-vocal-ia-legal-pme",
+    "title": "Peut-on cloner la voix du dirigeant ou d'un salarié pour un agent vocal IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : cloner la voix du dirigeant ou d'un salarié pour un agent vocal IA (RGPD, AI Act)",
+    "question": "Peut-on cloner la voix du dirigeant ou d'un salarié pour un agent vocal IA ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.dualmedia.com/fr/clone-vocal-par-ia-legal/",
+    "solutions_comparees": [
+      "ElevenLabs",
+      "Microsoft Azure voix personnalisée",
+      "Voxygen",
+      "Acapela Group",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/definition/biometrie",
+      "https://www.cnil.fr/fr/les-bases-legales/consentement",
+      "https://artificialintelligenceact.eu/fr/article/50/",
+      "https://www.actuia.com/actualite/voix-clonee-par-ia-francoise-cadol-met-en-demeure-lediteur-de-tomb-raider/",
+      "https://elevenlabs.io/pricing",
+      "https://learn.microsoft.com/fr-fr/azure/ai-services/speech-service/custom-neural-voice",
+      "https://www.voxygen.fr/mentions-legales?hsLang=fr",
+      "https://www.acapela-group.com/about-us/",
+      "https://zeydo.fr/voice",
+      "https://zeydo.fr/telephonie"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cloner-voix-dirigeant-salarie-agent-vocal-ia-legal-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1003561",
+      "auteur": "rafabendo",
+      "url": "https://pixabay.com/photos/mic-music-studio-music-studio-1003561/"
+    }
   }
 ]
