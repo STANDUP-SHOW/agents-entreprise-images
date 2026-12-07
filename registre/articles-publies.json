@@ -21878,5 +21878,37 @@
       "auteur": "magnetme",
       "url": "https://pixabay.com/photos/session-office-business-meeting-5678996/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-posthog-tarification-a-l-usage",
+    "title": "Business model de PostHog : la licorne qui vend ses outils à l'usage",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model PostHog",
+    "startups": [
+      {
+        "nom": "PostHog",
+        "site": "posthog.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://posthog.com/handbook/company/story",
+      "https://posthog.com/handbook/how-we-make-money",
+      "https://posthog.com/pricing",
+      "https://yourstory.com/2025/09/peak-xv-leads-yc-backed-posthogs-75m-series-e-round-unicorn",
+      "https://www.builtinsf.com/articles/posthog-raises-70m-series-d-20250616",
+      "https://posthog.com/about"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-posthog-tarification-a-l-usage.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2717006",
+      "auteur": "Goumbik",
+      "url": "https://pixabay.com/photos/office-business-notebook-statistics-2717006/"
+    }
   }
 ]
