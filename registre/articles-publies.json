@@ -22075,5 +22075,45 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/coins-currency-investment-insurance-948603/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-organisme-de-formation-qualiopi-inscriptions-taches",
+    "title": "Un organisme de formation peut-il confier inscriptions et suivi Qualiopi à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans un organisme de formation (inscriptions, financements, assiduité, Qualiopi)",
+    "question": "Un organisme de formation peut-il confier inscriptions et suivi Qualiopi à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://cafoc.ac-nantes.fr/",
+    "solutions_comparees": [
+      "Articulate 360 AI",
+      "Teachable",
+      "Digiforma",
+      "Dendreo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/",
+      "https://cafoc.ac-nantes.fr/",
+      "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "https://www.articulate.com/360/pricing/",
+      "https://www.teachable.com/pricing",
+      "https://www.digiforma.com/fonctionnalites/assistant-ia-petronille/",
+      "https://www.digiforma.com/tarifs/",
+      "https://www.dendreo.com/assistant-ia",
+      "https://www.dendreo.com/prix",
+      "https://zeydo.fr/agents/agent-support-formation",
+      "https://zeydo.fr/agents/assistant-formation-formation-education"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-organisme-de-formation-qualiopi-inscriptions-taches.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2247391",
+      "auteur": "MamaShaw",
+      "url": "https://pixabay.com/photos/training-volunteers-learning-2247391/"
+    }
   }
 ]
