@@ -21560,5 +21560,26 @@
       "auteur": "catmoz",
       "url": "https://pixabay.com/photos/oil-rig-sea-oil-gas-drill-2191711/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inde-regles-fiscales-investisseurs-etrangers-startups-tiger-global",
+    "title": "Inde : la fiscalité des fonds étrangers clarifiée après Tiger Global",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Inde – nouvelle règle 75 (Eleventh Amendment Rules 2026) sur les avantages conventionnels des investisseurs étrangers – 4 décembre 2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "https://thetechportal.com/2026/12/05/india-provides-clarity-on-what-global-vcs-must-show-to-get-tax-relief/",
+      "https://inc42.com/buzz/after-tiger-global-ruling-can-new-tax-treaty-rules-ease-investor-concerns/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inde-regles-fiscales-investisseurs-etrangers-startups-tiger-global.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "428334",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/document-agreement-documents-sign-428334/"
+    }
   }
 ]
