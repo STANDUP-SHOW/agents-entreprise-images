@@ -21910,5 +21910,55 @@
       "auteur": "Goumbik",
       "url": "https://pixabay.com/photos/office-business-notebook-statistics-2717006/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-open-source-croissance-par-le-produit-2026-12-07",
+    "title": "5 startups américaines bâties sur l'open source et le gratuit",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : open source et croissance par le produit",
+    "startups": [
+      {
+        "nom": "PostHog",
+        "site": "posthog.com"
+      },
+      {
+        "nom": "Supabase",
+        "site": "supabase.com"
+      },
+      {
+        "nom": "LangChain",
+        "site": "langchain.com"
+      },
+      {
+        "nom": "Infisical",
+        "site": "infisical.com"
+      },
+      {
+        "nom": "Resend",
+        "site": "resend.com"
+      }
+    ],
+    "theme": "open source et croissance par le produit",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/supabase-announces-150m-funding-turso-130000054.html",
+      "https://techcrunch.com/2026/06/05/supabase-doubles-valuation-to-10b-in-8-months/",
+      "https://posthog.com/handbook/company/story",
+      "https://www.langchain.com/blog/series-c",
+      "https://infisical.com/blog/series-b",
+      "https://www.securityweek.com/secrets-management-firm-infisical-valued-at-600-million-after-40-million-raise/",
+      "https://resend.com/blog/6-million-users",
+      "https://sacra.com/c/resend/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-open-source-croissance-par-le-produit-2026-12-07.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2589420",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/laptop-apple-keyboard-technology-2589420/"
+    }
   }
 ]
