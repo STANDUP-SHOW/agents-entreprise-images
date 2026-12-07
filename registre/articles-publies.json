@@ -21960,5 +21960,45 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/laptop-apple-keyboard-technology-2589420/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-cabinet-expertise-comptable-taches-collaborateurs",
+    "title": "Cabinet d'expertise comptable : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans un cabinet d'expertise comptable (côté cabinet)",
+    "question": "Quelles tâches un cabinet d'expertise comptable peut-il confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://lessentieldeleco.fr/8452-experts-comptables-lia-avance-plus-vite-que-les-cabinets/",
+    "solutions_comparees": [
+      "Karbon",
+      "Basis",
+      "Pennylane",
+      "Agentix (Inqom)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://lessentieldeleco.fr/8452-experts-comptables-lia-avance-plus-vite-que-les-cabinets/",
+      "https://www.pennylane.com/fr/expert-comptable/ia",
+      "https://www.agentix.fr/",
+      "https://www.inqom.com/",
+      "https://www.karbonhq.com/pricing",
+      "https://www.getbasis.ai/solutions/small-firms",
+      "https://www.getbasis.ai/legal/privacy-policy",
+      "https://zeydo.fr/agents/assistant-comptable",
+      "https://zeydo.fr/agents/assistant-fiscal",
+      "https://zeydo.fr/agents/analyste-comptable-junior",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-cabinet-expertise-comptable-taches-collaborateurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2672195",
+      "auteur": "5317367",
+      "url": "https://pixabay.com/photos/cheques-administration-hand-2672195/"
+    }
   }
 ]
