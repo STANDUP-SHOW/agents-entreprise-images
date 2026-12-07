@@ -21790,5 +21790,34 @@
       "auteur": "ulleo",
       "url": "https://pixabay.com/photos/nuclear-power-plant-3545244/"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "resolvd-startup-americaine-achats-hopitaux-ia",
+    "title": "Resolvd : des agents IA pour récupérer l'argent perdu des hôpitaux",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Resolvd",
+    "startups": [
+      {
+        "nom": "Resolvd",
+        "site": "resolvd.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/resolvd-raises-7m-hospital-supply-150400738.html",
+      "https://www.thesaasnews.com/news/resolvd-raises-7m-seed/",
+      "https://pulse2.com/resolvd-profile-ananth-manivannan-interview/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/resolvd-startup-americaine-achats-hopitaux-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2165180",
+      "auteur": "jje10tw",
+      "url": "https://pixabay.com/photos/houses-door-light-blue-2165180/"
+    }
   }
 ]
