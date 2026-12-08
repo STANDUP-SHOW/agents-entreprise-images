@@ -22302,5 +22302,26 @@
       "auteur": "olga-filo",
       "url": "https://pixabay.com/photos/man-woman-office-language-manager-3864064/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "meta-muse-agent-ia-personnel-france-carrefour-fnac-leboncoin",
+    "title": "Meta lance Muse en France, un agent IA qui achète à votre place",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Meta – lancement de l'agent Muse en France (7 décembre 2026)",
+    "sources": [
+      "https://about.fb.com/fr/news/2026/12/lancement-de-muse-en-france-un-assistant-ia-personnalise-que-vous-controlez/",
+      "https://www.presse-citron.net/fait-courses-envoie-mails-votre-place-meta-lance-agent-ia-muse-france/",
+      "https://www.cbnews.fr/digital/meta-lance-france-son-assistant-ia-muse"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/meta-muse-agent-ia-personnel-france-carrefour-fnac-leboncoin.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5717067",
+      "auteur": "MarieXMartin",
+      "url": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/"
+    }
   }
 ]
