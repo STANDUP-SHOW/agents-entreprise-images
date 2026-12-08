@@ -22197,5 +22197,26 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/trader-city-london-trading-stock-5129770/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "founda-health-rachete-firely-interoperabilite-donnees-sante-fhir",
+    "title": "Founda Health rachète Firely, pionnier du standard de santé FHIR",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Founda Health – rachat de Firely + EMH Partners majoritaire",
+    "sources": [
+      "https://tech.eu/2026/12/07/founda-health-acquires-firely-to-advance-global-healthcare-interoperability",
+      "https://www.dutchstartup.ai/en/news/founda-health-acquires-firely-and-brings-in-emh-partners-as-majority-shareholder",
+      "https://wisevoter.com/world/2026/12/07/founda-health-acquires-firely-fhir"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/founda-health-rachete-firely-interoperabilite-donnees-sante-fhir.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4099428",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/medical-equipment-medicine-4099428/"
+    }
   }
 ]
