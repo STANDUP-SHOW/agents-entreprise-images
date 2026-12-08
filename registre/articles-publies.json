@@ -22640,5 +22640,54 @@
       "auteur": "DanielaElenaTentis",
       "url": "https://pixabay.com/photos/beautiful-business-woman-phone-2910261/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-fondateurs-anciens-geants-tech-2026-12-08",
+    "title": "5 startups américaines fondées par des anciens des géants de la tech",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : Fondateurs issus des géants de la tech (HubSpot, SpaceX, OpenAI, Microsoft, Google)",
+    "startups": [
+      {
+        "nom": "Day AI",
+        "site": "day.ai"
+      },
+      {
+        "nom": "K2 Space",
+        "site": "k2space.com"
+      },
+      {
+        "nom": "Chai Discovery",
+        "site": "chaidiscovery.com"
+      },
+      {
+        "nom": "Zipher",
+        "site": "zipher.ai"
+      },
+      {
+        "nom": "Pangram Labs",
+        "site": "pangram.com"
+      }
+    ],
+    "theme": "Fondateurs issus des géants de la tech (HubSpot, SpaceX, OpenAI, Microsoft, Google)",
+    "sources": [
+      "https://news.crunchbase.com/startups/google-stanford-and-the-idf-professional-backgrounds-of-unicorn-founders/",
+      "https://uk.entrepreneur.com/?p=9027",
+      "https://www.upstartsmedia.com/p/day-ai-sequoia-ai-crm",
+      "https://www.unite.ai/k2-space-raises-500m-at-more-than-double-its-valuation/",
+      "https://dealroom.co/news/138854-chai-discovery-raises-400m-series-c-at-3-8b-valuation-for-ai-drug-discov/",
+      "https://siliconangle.com/2026/11/24/zipher-lands-53m-to-put-ai-agents-not-data-engineers-in-charge-of-data-workloads/",
+      "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-fondateurs-anciens-geants-tech-2026-12-08.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1633202",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/transamerica-pyramid-skyline-city-1633202/"
+    }
   }
 ]
