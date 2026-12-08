@@ -22281,5 +22281,26 @@
       "auteur": "ApexDigitalAgency",
       "url": "https://pixabay.com/photos/website-web-design-development-code-8305451/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-microsoft-nvidia-notion-standard-contexte-agents-ia-interoperable",
+    "title": "Agents IA : OpenAI, Microsoft et Nvidia veulent un contexte portable",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI / Microsoft / Nvidia / Notion – lettre Interoperable Context (contexte portable des agents IA)",
+    "sources": [
+      "https://interoperable-context.org/letter",
+      "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-microsoft-nvidia-notion-standard-contexte-agents-ia-interoperable.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3864064",
+      "auteur": "olga-filo",
+      "url": "https://pixabay.com/photos/man-woman-office-language-manager-3864064/"
+    }
   }
 ]
