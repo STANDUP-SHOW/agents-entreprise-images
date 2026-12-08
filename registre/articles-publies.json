@@ -22689,5 +22689,49 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/transamerica-pyramid-skyline-city-1633202/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-garage-automobile-independant-taches-comptoir-atelier",
+    "title": "Garage automobile indépendant : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour un garage automobile indépendant (comptoir, rendez-vous, devis)",
+    "question": "Quelles tâches d'un garage automobile indépendant confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://findskill.ai/fr/blog/receptionniste-ia-garage-mecanique-appels-perdus-audit/ ; https://www.movalib.com/assistant-ia-telephonique (consultés le 08/12/2026)",
+    "solutions_comparees": [
+      "Tekmetric",
+      "Goodcall",
+      "Movalib Pro",
+      "Allo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.tekmetric.com/pricing",
+      "https://www.tekmetric.com/ai-info",
+      "https://www.goodcall.com/pricing",
+      "https://help.goodcall.com/en/articles/8007566-terms-of-service",
+      "https://www.movalib.com/tarifs",
+      "https://www.movalib.com/assistant-ia-telephonique",
+      "https://www.movalib.com/mentions-legales",
+      "https://www.withallo.com/fr/industries/garages-auto",
+      "https://www.withallo.com/legal-notice",
+      "https://zeydo.fr/agents/assistant-garage",
+      "https://zeydo.fr/agents/agent-prise-de-rendez-vous-garage",
+      "https://zeydo.fr/agents/agent-devis-automobile",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-garage-automobile-independant-taches-comptoir-atelier.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2861853",
+      "auteur": "HutchRock",
+      "url": "https://pixabay.com/photos/winter-tires-tire-service-automobile-2861853/"
+    },
+    "mots": 2669
   }
 ]
