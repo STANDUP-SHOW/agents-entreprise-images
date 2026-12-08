@@ -22733,5 +22733,49 @@
       "url": "https://pixabay.com/photos/winter-tires-tire-service-automobile-2861853/"
     },
     "mots": 2669
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-restaurant-reservations-no-shows-achats-stocks",
+    "title": "Restaurant : un agent IA peut-il gérer réservations, achats et stocks ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour un restaurant indépendant (réservations, non-présentations, achats, stocks)",
+    "question": "Un agent IA peut-il gérer les réservations, les achats et les stocks d'un restaurant ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.zenchef.com/fr/solution/solutions-ia-pour-les-restaurants (guide « L'intelligence artificielle dans le secteur de la restauration » et offres IA, consulté le 08/12/2026)",
+    "solutions_comparees": [
+      "Slang AI",
+      "SevenRooms",
+      "Zenchef",
+      "Inpulse",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.slang.ai/pricing",
+      "https://www.slang.ai/about",
+      "https://sevenrooms.com/",
+      "https://about.doordash.com/en-us/news/doordash-completes-acquisition-of-sevenrooms",
+      "https://www.zenchef.com/fr/solution/solutions-ia-pour-les-restaurants",
+      "https://www.zenchef.com/fr/tarifs",
+      "https://www.zenchef.com/fr/legal-notice",
+      "https://www.inpulse.ai/",
+      "https://www.inpulse.ai/mentions-legales",
+      "https://zeydo.fr/agents/agent-reservation-restaurant",
+      "https://zeydo.fr/agents/assistant-achats-restaurant",
+      "https://zeydo.fr/agents/assistant-stock-restaurant",
+      "https://zeydo.fr/temp-agency"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-restaurant-reservations-no-shows-achats-stocks.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2585582",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-man-chef-kitchen-chopping-2585582/"
+    },
+    "mots": 2421
   }
 ]
