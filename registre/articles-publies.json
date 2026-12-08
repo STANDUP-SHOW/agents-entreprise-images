@@ -22374,5 +22374,33 @@
       "auteur": "Boskampi",
       "url": "https://pixabay.com/photos/computer-computer-code-programming-1873831/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "numeric-startup-americaine-cloture-comptable-ia",
+    "title": "Numeric : l'IA qui raccourcit la clôture comptable des entreprises",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Numeric",
+    "startups": [
+      {
+        "nom": "Numeric",
+        "site": "numeric.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.finanzen.net/nachricht/aktien/numeric-raises-51m-series-b-expanding-from-close-management-to-comprehensive-finance-platform-15292005",
+      "https://www.internationalaccountingbulletin.com/news/numeric-series-b-round/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/numeric-startup-americaine-cloture-comptable-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "861327",
+      "auteur": "Edar",
+      "url": "https://pixabay.com/photos/business-calculator-calculation-861327/"
+    }
   }
 ]
