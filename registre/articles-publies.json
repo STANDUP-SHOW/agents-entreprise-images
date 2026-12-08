@@ -22491,5 +22491,33 @@
       "auteur": "Eliens",
       "url": "https://pixabay.com/photos/tunnel-to-dig-deep-depth-amsterdam-353597/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "zipher-startup-americaine-agents-ia-donnees",
+    "title": "Zipher : les agents IA qui font baisser la facture cloud des données",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Zipher",
+    "startups": [
+      {
+        "nom": "Zipher",
+        "site": "zipher.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/11/24/zipher-lands-53m-to-put-ai-agents-not-data-engineers-in-charge-of-data-workloads/",
+      "https://www.cxodigitalpulse.com/zipher-raises-53-million-to-automate-enterprise-data-workloads/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zipher-startup-americaine-agents-ia-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "584498",
+      "auteur": "stux",
+      "url": "https://pixabay.com/photos/cable-computer-rack-data-exchange-584498/"
+    }
   }
 ]
