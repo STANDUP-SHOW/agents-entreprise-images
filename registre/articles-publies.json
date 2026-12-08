@@ -22548,5 +22548,35 @@
       "auteur": "Lance_D",
       "url": "https://pixabay.com/photos/new-york-city-manhattan-city-2533361/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "day-ai-startup-americaine-crm-ia",
+    "title": "Day AI : le CRM des anciens de HubSpot qui se remplit tout seul",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Day AI",
+    "startups": [
+      {
+        "nom": "Day AI",
+        "site": "day.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.upstartsmedia.com/p/day-ai-sequoia-ai-crm",
+      "https://pulse2.com/day-ai-20-million-series-a/",
+      "https://techcrunch.com/2024/06/20/ex-hubspot-exec-builds-ai-powered-crm-learns-for-you-with-4m-seed-led-sequoia",
+      "https://day.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/day-ai-startup-americaine-crm-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4131482",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/job-interview-handshake-hiring-4131482/"
+    }
   }
 ]
