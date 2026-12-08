@@ -22218,5 +22218,26 @@
       "auteur": "fernandozhiminaicela",
       "url": "https://pixabay.com/photos/medical-equipment-medicine-4099428/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "blue-origin-leve-10-milliards-dollars-valorisation-140-milliards",
+    "title": "Blue Origin lève 10 milliards de dollars et vaut plus de 140 milliards",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Blue Origin – série A de plus de 10 Md$ – valorisation 140 Md$",
+    "sources": [
+      "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "https://thenextweb.com/news/blue-origin-10bn-first-outside-round-140bn",
+      "https://siliconangle.com/2026/12/07/jeff-bezos-blue-origin-raises-10b-in-first-outside-funding-round/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/blue-origin-leve-10-milliards-dollars-valorisation-140-milliards.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "92191",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/cape-canaveral-florida-launch-pad-92191/"
+    }
   }
 ]
