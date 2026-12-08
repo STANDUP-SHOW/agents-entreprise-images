@@ -22519,5 +22519,34 @@
       "auteur": "stux",
       "url": "https://pixabay.com/photos/cable-computer-rack-data-exchange-584498/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "bilt-startup-americaine-loyers-recompenses",
+    "title": "Bilt : la fintech new-yorkaise qui récompense le paiement du loyer",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Bilt",
+    "startups": [
+      {
+        "nom": "Bilt",
+        "site": "bilt.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://financialit.net/node/66135",
+      "https://techcrunch.com/?p=2655908",
+      "https://stocktwits.com/news-articles/markets/equity/bilt-rockets-to-10-8-b-valuation-after-wells-fargo-split-what-s-next-for-the-rent-rewards-unicorn/ch8cPpiR5md"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bilt-startup-americaine-loyers-recompenses.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2533361",
+      "auteur": "Lance_D",
+      "url": "https://pixabay.com/photos/new-york-city-manhattan-city-2533361/"
+    }
   }
 ]
