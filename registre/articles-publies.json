@@ -22821,5 +22821,46 @@
       "url": "https://pixabay.com/photos/man-phone-smartphone-office-6545806/"
     },
     "mots": 2310
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "laisser-salaries-creer-leurs-agents-ia-encadrer-pme",
+    "title": "Faut-il laisser les salariés d'une PME créer leurs propres agents IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : laisser les salariés créer leurs propres agents IA (agent sprawl, gouvernance)",
+    "question": "Faut-il laisser les salariés d'une PME créer leurs propres agents IA, et comment l'encadrer ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.okta.com/identity-101/what-is-agent-sprawl/ ; https://ibm.com/think/topics/ai-agent-sprawl (consultés le 08/12/2026)",
+    "solutions_comparees": [
+      "Microsoft Copilot Studio",
+      "Google Gemini Gems",
+      "Dust",
+      "Mistral Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.okta.com/identity-101/what-is-agent-sprawl/",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://help.openai.com/en/articles/8554397-creating-a-gpt",
+      "https://learn.microsoft.com/fr-fr/microsoft-copilot-studio/guidance/sec-gov-intro",
+      "https://learn.microsoft.com/fr-fr/microsoft-copilot-studio/billing-licensing",
+      "https://support.google.com/gemini/answer/15146780?hl=fr",
+      "https://dust.tt/home/pricing",
+      "https://dust.tt/home/platform-privacy",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/workforce",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/laisser-salaries-creer-leurs-agents-ia-encadrer-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3691439",
+      "auteur": "Campaign_Creators",
+      "url": "https://pixabay.com/photos/client-business-marketing-website-3691439/"
+    },
+    "mots": 2267
   }
 ]
