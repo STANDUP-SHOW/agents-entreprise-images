@@ -22608,5 +22608,37 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/notebook-hand-pen-write-writing-2178656/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-day-ai-crm-facture-par-agent",
+    "title": "Business model de Day AI : le CRM facturé par agent IA, pas par siège",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Day AI",
+    "startups": [
+      {
+        "nom": "Day AI",
+        "site": "day.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://day.ai/pricing",
+      "https://day.ai/",
+      "https://www.upstartsmedia.com/p/day-ai-sequoia-ai-crm",
+      "https://pulse2.com/day-ai-20-million-series-a/",
+      "https://techcrunch.com/2024/06/20/ex-hubspot-exec-builds-ai-powered-crm-learns-for-you-with-4m-seed-led-sequoia",
+      "https://sequoiacap.com/podcast/training-data-christopher-odonnell"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-day-ai-crm-facture-par-agent.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2910261",
+      "auteur": "DanielaElenaTentis",
+      "url": "https://pixabay.com/photos/beautiful-business-woman-phone-2910261/"
+    }
   }
 ]
