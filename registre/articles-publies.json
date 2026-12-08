@@ -22430,5 +22430,37 @@
       "auteur": "WikiImages",
       "url": "https://pixabay.com/photos/space-station-63130/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "chai-discovery-startup-americaine-anticorps-ia",
+    "title": "Chai Discovery : l'IA soutenue par OpenAI qui dessine des anticorps",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Chai Discovery",
+    "startups": [
+      {
+        "nom": "Chai Discovery",
+        "site": "chaidiscovery.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://dealroom.co/news/138854-chai-discovery-raises-400m-series-c-at-3-8b-valuation-for-ai-drug-discov/",
+      "https://www.eweek.com/news/chai-discovery-ai-funding/",
+      "https://siliconangle.com/?p=725176",
+      "https://menlovc.com/?p=19466",
+      "https://www.chaidiscovery.com/careers",
+      "https://www.dailymaverick.co.za/article/2024-09-09-openai-thrive-capital-back-six-month-old-ai-drug-discovery-startup"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/chai-discovery-startup-americaine-anticorps-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3827740",
+      "auteur": "Belova59",
+      "url": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827740/"
+    }
   }
 ]
