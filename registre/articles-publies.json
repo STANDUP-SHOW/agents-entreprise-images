@@ -22578,5 +22578,35 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/job-interview-handshake-hiring-4131482/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "pangram-startup-americaine-detection-ia",
+    "title": "Pangram : la startup new-yorkaise qui repère les textes écrits par IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Pangram Labs",
+    "startups": [
+      {
+        "nom": "Pangram Labs",
+        "site": "pangram.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+      "https://thenextweb.com/news/pangram-50m-series-a-a16z-ai-detection",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
+      "https://www.pangram.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pangram-startup-americaine-detection-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2178656",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/notebook-hand-pen-write-writing-2178656/"
+    }
   }
 ]
