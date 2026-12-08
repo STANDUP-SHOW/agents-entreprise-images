@@ -22777,5 +22777,49 @@
       "url": "https://pixabay.com/photos/people-man-chef-kitchen-chopping-2585582/"
     },
     "mots": 2421
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-integree-smartphone-iphone-android-suffit-tpe-local-cloud",
+    "title": "IA intégrée au smartphone : suffit-elle à une TPE ou faut-il un vrai agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : l'IA intégrée aux smartphones (Apple Intelligence, Gemini Nano) suffit-elle à une TPE ?",
+    "question": "L'IA intégrée au smartphone suffit-elle à une TPE ou faut-il un vrai agent IA ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-apple-intelligence-en-renfort-du-mdm-dans-ios-182-95608.html ; https://www.computerworld.com/article/3498346/apple-gives-it-the-power-to-switch-off-apple-intelligence.html (consultés le 08/12/2026)",
+    "solutions_comparees": [
+      "Apple Intelligence",
+      "Gemini Nano",
+      "Mistral Vibe",
+      "Proton Lumo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.lemondeinformatique.fr/actualites/lire-apple-intelligence-en-renfort-du-mdm-dans-ios-182-95608.html",
+      "https://www.apple.com/fr/apple-intelligence/",
+      "https://support.apple.com/fr-fr/121115",
+      "https://developer.android.com/ai/gemini-nano",
+      "https://mistral.ai/fr/pricing",
+      "https://mistral.ai/products/le-chat",
+      "https://proton.me/fr/business/lumo",
+      "https://proton.me/support/lumo-privacy",
+      "https://proton.me/fr/business/lumo/pricing",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-integree-smartphone-iphone-android-suffit-tpe-local-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6545806",
+      "auteur": "ayushrao021",
+      "url": "https://pixabay.com/photos/man-phone-smartphone-office-6545806/"
+    },
+    "mots": 2310
   }
 ]
