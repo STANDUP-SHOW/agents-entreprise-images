@@ -22402,5 +22402,33 @@
       "auteur": "Edar",
       "url": "https://pixabay.com/photos/business-calculator-calculation-861327/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "k2-space-startup-americaine-satellites-haute-puissance",
+    "title": "K2 Space : les anciens de SpaceX qui fabriquent des satellites géants",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup K2 Space",
+    "startups": [
+      {
+        "nom": "K2 Space",
+        "site": "k2space.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/k2-space-raises-500m-at-more-than-double-its-valuation/",
+      "https://builtin.com/articles/k2-space-raises-250m-series-c-20251212"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/k2-space-startup-americaine-satellites-haute-puissance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "63130",
+      "auteur": "WikiImages",
+      "url": "https://pixabay.com/photos/space-station-63130/"
+    }
   }
 ]
