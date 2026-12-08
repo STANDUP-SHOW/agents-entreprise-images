@@ -22154,5 +22154,27 @@
       "auteur": "rafabendo",
       "url": "https://pixabay.com/photos/mic-music-studio-music-studio-1003561/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "amd-rachete-robotec-ai-simulation-robots-ia-physique-varsovie",
+    "title": "AMD rachète Robotec.ai pour muscler sa simulation robotique",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "AMD – rachat de Robotec.ai (simulation robotique, Varsovie)",
+    "sources": [
+      "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "https://www.robotec.ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amd-rachete-robotec-ai-simulation-robots-ia-physique-varsovie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4915799",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-mechanical-4915799/"
+    }
   }
 ]
