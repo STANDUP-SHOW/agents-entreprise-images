@@ -22344,5 +22344,35 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/building-establishment-indoor-2559580/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "langchain-startup-americaine-agents-ia-open-source",
+    "title": "LangChain : l'open source devenu la boîte à outils des agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup LangChain",
+    "startups": [
+      {
+        "nom": "LangChain",
+        "site": "langchain.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.langchain.com/blog/series-c",
+      "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
+      "https://techcrunch.com/2025/10/21/open-source-agentic-startup-langchain-hits-1-25b-valuation/",
+      "https://research.contrary.com/company/langchain"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/langchain-startup-americaine-agents-ia-open-source.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1873831",
+      "auteur": "Boskampi",
+      "url": "https://pixabay.com/photos/computer-computer-code-programming-1873831/"
+    }
   }
 ]
