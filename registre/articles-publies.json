@@ -22862,5 +22862,44 @@
       "url": "https://pixabay.com/photos/client-business-marketing-website-3691439/"
     },
     "mots": 2267
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "louer-agent-ia-quelques-semaines-pic-activite-saisonnier-pme",
+    "title": "Pic d'activité saisonnier : peut-on louer un agent IA juste quelques semaines ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : louer un agent IA quelques semaines pour un pic d'activité saisonnier (facturation à l'usage, au mois ou à la durée)",
+    "question": "Peut-on louer un agent IA juste quelques semaines pour un pic d'activité saisonnier ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.eesel.ai/fr/blog/support-ia-pour-black-friday ; https://www.cm.com/fr-fr/blog/black-friday-agents-ia-service-client/ (consultés le 08/12/2026)",
+    "solutions_comparees": [
+      "Intercom Fin",
+      "Zendesk",
+      "Crisp",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.eesel.ai/fr/blog/support-ia-pour-black-friday",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://fin.ai/pricing",
+      "https://www.zendesk.fr/pricing/",
+      "https://crisp.chat/fr/pricing/",
+      "https://dust.tt/home/pricing",
+      "https://dust.tt/home/platform-privacy",
+      "https://zeydo.fr/temp-agency",
+      "https://zeydo.fr/ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/louer-agent-ia-quelques-semaines-pic-activite-saisonnier-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1572059",
+      "auteur": "sigre",
+      "url": "https://pixabay.com/photos/business-man-company-office-1572059/"
+    },
+    "mots": 2227
   }
 ]
