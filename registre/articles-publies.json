@@ -22462,5 +22462,34 @@
       "auteur": "Belova59",
       "url": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827740/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "traysar-startup-americaine-defense-souterraine",
+    "title": "Traysar : la startup texane qui envoie des robots dans les tunnels",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Traysar",
+    "startups": [
+      {
+        "nom": "Traysar",
+        "site": "traysar.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://dealroom.co/news/134935-traysar-emerges-from-stealth-with-25m-seed-for-subterranean-defence-tech/",
+      "https://www.calcalistech.com/ctechnews/article/syc1yaqqgg",
+      "https://traysar.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/traysar-startup-americaine-defense-souterraine.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "353597",
+      "auteur": "Eliens",
+      "url": "https://pixabay.com/photos/tunnel-to-dig-deep-depth-amsterdam-353597/"
+    }
   }
 ]
