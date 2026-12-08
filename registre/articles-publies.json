@@ -22239,5 +22239,26 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/cape-canaveral-florida-launch-pad-92191/"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "routine": "redacteur-quotidien-1",
+    "slug": "viktor-leve-100-millions-dollars-employe-ia-valorisation-2-milliards",
+    "title": "Viktor lève 100 millions de dollars pour son employé IA dans Slack",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Viktor (Zeta AI) – série B 100 M$ – valorisation 2 Md$",
+    "sources": [
+      "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+      "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+      "https://www.journaldunet.com/intelligence-artificielle/1559891-nous-voulons-faire-de-notre-employe-ia-viktor-le-mode-de-gestion-par-defaut-des-entreprises/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/viktor-leve-100-millions-dollars-employe-ia-valorisation-2-milliards.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "791849",
+      "auteur": "kaboompics",
+      "url": "https://pixabay.com/photos/working-female-work-desk-office-791849/"
+    }
   }
 ]
