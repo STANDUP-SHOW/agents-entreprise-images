@@ -23455,5 +23455,55 @@
       "https://zeydo.fr/pricing",
       "https://zeydo.fr/security"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "assistant-programmation-ia-local-ou-cloud-code-pme",
+    "title": "Assistant de programmation IA : local ou cloud pour le code d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : assistant de programmation IA en local ou dans le cloud",
+    "question": "Faut-il utiliser un assistant de programmation IA dans le cloud ou en local pour le code d'une PME ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://cyber.gouv.fr/actualites/lanssi-et-le-bsi-publient-leurs-recommandations-de-securite-concernant-les-assistants-de-programmation-bases-sur-lia/",
+    "solutions_comparees": [
+      "GitHub Copilot",
+      "Claude Code",
+      "Mistral Vibe",
+      "JetBrains AI",
+      "ZeyDo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/assistant-programmation-ia-local-ou-cloud-code-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "933392",
+      "auteur": "tookapic",
+      "url": "https://pixabay.com/photos/monitor-programming-933392/"
+    },
+    "sources": [
+      "https://agents-entreprise.fr/article/client-interdit-ia-contrat-pme-sous-traitante-ia-locale",
+      "https://agents-entreprise.fr/article/contenus-crees-ia-a-qui-appartiennent-droit-auteur-pme",
+      "https://agents-entreprise.fr/article/ia-locale-combien-salaries-simultanes-pme",
+      "https://agents-entreprise.fr/article/quel-modele-ia-local-pme-mistral-llama-qwen-gemma",
+      "https://agents-entreprise.fr/article/secret-des-affaires-ia-cloud-ou-local-proteger-donnees-pme",
+      "https://agents-entreprise.fr/article/shadow-ia-salaries-chatgpt-sans-autorisation-pme",
+      "https://claude.com/pricing",
+      "https://cyber.gouv.fr/actualites/lanssi-et-le-bsi-publient-leurs-recommandations-de-securite-concernant-les-assistants-de-programmation-bases-sur-lia/",
+      "https://docs.github.com/en/copilot/get-started/plans",
+      "https://github.com/features/copilot/plans",
+      "https://mistral.ai/products/mistral-code",
+      "https://ollama.com/library/devstral",
+      "https://pixabay.com/photos/monitor-programming-933392/",
+      "https://pixabay.com/users/tookapic-1386459/",
+      "https://www.jetbrains.com/company/contacts/",
+      "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+      "https://www.jetbrains.com/help/ai-assistant/use-custom-models.html",
+      "https://zeydo.fr/agents/developpeur-junior",
+      "https://zeydo.fr/agents/testeur-logiciel",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/pricing"
+    ]
   }
 ]
