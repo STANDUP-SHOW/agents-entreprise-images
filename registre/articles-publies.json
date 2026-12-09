@@ -23306,5 +23306,37 @@
       "auteur": "445693",
       "url": "https://pixabay.com/photos/laser-show-light-laser-light-show-589727/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nox-metals-startup-americaine-metal-decoupe-en-ligne",
+    "title": "Nox Metals : le métal découpé sur mesure vendu comme en e-commerce",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nox Metals",
+    "startups": [
+      {
+        "nom": "Nox Metals",
+        "site": "noxmetals.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://noxmetals.com/blog/nox-metals-series-a",
+      "https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/",
+      "https://pulse2.com/nox-metals-raises-64-million-to-expand-u-s-metals-supply-capacity/",
+      "https://www.ycombinator.com/companies/nox-metals",
+      "https://noxmetals.com/services/custom-plate-cutting",
+      "https://noxmetals.com/noxdrops"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nox-metals-startup-americaine-metal-decoupe-en-ligne.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5635000",
+      "auteur": "tianya1223",
+      "url": "https://pixabay.com/photos/warehouse-steel-metal-iron-5635000/"
+    }
   }
 ]
