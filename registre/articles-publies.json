@@ -23094,5 +23094,36 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/cafe-barista-coffee-shop-counter-1869656/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "crystil-startup-americaine-couts-ia-entreprise",
+    "title": "Crystil : la startup d'Austin qui mesure ce que coûte et rapporte l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Crystil",
+    "startups": [
+      {
+        "nom": "Crystil",
+        "site": "crystil.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/crystil-raises-6-million-seed-140500461.html",
+      "https://pulse2.com/crystil-raises-6-million-in-seed-funding/",
+      "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
+      "https://crystil.com/news/blog/why-i-chose-to-co-found-crystil",
+      "https://crystil.com/about"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/crystil-startup-americaine-couts-ia-entreprise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "925379",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/analytics-charts-traffic-marketing-925379/"
+    }
   }
 ]
