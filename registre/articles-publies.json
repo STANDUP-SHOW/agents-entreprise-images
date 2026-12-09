@@ -23073,5 +23073,26 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-4941336/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tide-assist-agent-ia-partage-finances-tpe-neobanque",
+    "title": "Tide Assist : un agent IA partagé pour gérer les finances des TPE",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Tide – lancement de l'agent Tide Assist – 8 déc. 2026",
+    "sources": [
+      "https://thenextweb.com/news/tide-assist-ai-agent-small-business-finance-admin",
+      "https://finance.yahoo.com/small-business/articles/tide-rolls-specialist-ai-business-090000092.html",
+      "https://wisevoter.com/world/2026/12/08/tide-launches-tide-assist-ai-agent"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tide-assist-agent-ia-partage-finances-tpe-neobanque.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1869656",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/cafe-barista-coffee-shop-counter-1869656/"
+    }
   }
 ]
