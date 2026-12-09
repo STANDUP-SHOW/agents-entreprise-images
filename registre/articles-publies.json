@@ -22987,5 +22987,27 @@
       "auteur": "DarkoStojanovic",
       "url": "https://pixabay.com/photos/laboratory-test-tubes-563423/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "white-circle-leve-60-millions-dollars-securite-agents-ia-paris",
+    "title": "White Circle lève 60 millions de dollars pour surveiller les agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "White Circle – série A – 60 M$ (valorisation 500 M$)",
+    "sources": [
+      "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+      "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+      "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+      "https://pulse2.com/white-circle-raises-60-million-in-series-a-at-500-million-valuation-to-supervise-ai-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/white-circle-leve-60-millions-dollars-securite-agents-ia-paris.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849826",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/student-typing-keyboard-text-849826/"
+    }
   }
 ]
