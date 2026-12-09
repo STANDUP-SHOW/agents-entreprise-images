@@ -23411,5 +23411,49 @@
       "auteur": "PourquoiPas",
       "url": "https://pixabay.com/photos/company-model-woman-message-girl-841174/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-rediger-envoyer-newsletter-emailing-pme",
+    "title": "Un agent IA peut-il rédiger et envoyer la newsletter et les e-mailings d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier la newsletter et l'e-mailing à un agent IA",
+    "question": "Un agent IA peut-il rédiger, programmer et suivre la newsletter et les e-mailings d'une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+    "solutions_comparees": [
+      "Mailchimp",
+      "HubSpot Marketing Hub",
+      "Brevo",
+      "Sinch Mailjet",
+      "ZeyDo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-rediger-envoyer-newsletter-emailing-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1185626",
+      "auteur": "janeb13",
+      "url": "https://pixabay.com/photos/computer-pc-workplace-home-office-1185626/"
+    },
+    "sources": [
+      "https://agents-entreprise.fr/article/agent-ia-gerer-reseaux-sociaux-entreprise-pme",
+      "https://agents-entreprise.fr/article/agent-ia-registre-traitements-rgpd-pme",
+      "https://agents-entreprise.fr/article/creer-visuels-marketing-ia-pme-quel-outil-cout",
+      "https://mailchimp.com/pricing/marketing/",
+      "https://pixabay.com/photos/computer-pc-workplace-home-office-1185626/",
+      "https://pixabay.com/users/janeb13-725943/",
+      "https://www.brevo.com/fr/pricing/",
+      "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.hubspot.com/pricing/marketing",
+      "https://www.mailjet.com/fr/tarifs/",
+      "https://zeydo.fr/agents/agent-gestion-campagnes",
+      "https://zeydo.fr/agents/redacteur-newsletter",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ]
   }
 ]
