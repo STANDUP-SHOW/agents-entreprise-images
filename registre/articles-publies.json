@@ -23216,5 +23216,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/bowl-french-fries-food-fries-1842294/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "lassie-startup-americaine-agents-ia-cabinets-dentaires",
+    "title": "Lassie : des agents d'IA qui gèrent le back-office des dentistes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Lassie",
+    "startups": [
+      {
+        "nom": "Lassie",
+        "site": "lassie.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://a16z.com/announcement/investing-in-lassie/",
+      "https://aijourn.com/lassie-raises-35m-led-by-andreessen-horowitz-to-build-ai-for-small-businesses-to-run-themselves/",
+      "https://www.upstartsmedia.com/p/toothy-ai-lassie-raises-35m"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lassie-startup-americaine-agents-ia-cabinets-dentaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2584260",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/chair-dentist-dental-clinic-teeth-2584260/"
+    }
   }
 ]
