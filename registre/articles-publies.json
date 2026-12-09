@@ -23187,5 +23187,34 @@
       "auteur": "rupixen",
       "url": "https://pixabay.com/photos/cyber-security-crack-crime-access-4511128/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "bites-startup-americaine-commande-repas-sans-commission",
+    "title": "Bites : l'appli de commande de repas à 1 $ du fondateur de Grubhub",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Bites",
+    "startups": [
+      {
+        "nom": "Bites",
+        "site": "withbites.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "https://finance.yahoo.com/technology/ai/articles/bites-founded-grubhubs-former-ceo-144900121.html",
+      "https://pulse2.com/bites-raises-6-million-seed-round-as-its-food-ordering-app-reaches-130000-locations/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bites-startup-americaine-commande-repas-sans-commission.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1842294",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/bowl-french-fries-food-fries-1842294/"
+    }
   }
 ]
