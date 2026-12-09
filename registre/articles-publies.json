@@ -23338,5 +23338,39 @@
       "auteur": "tianya1223",
       "url": "https://pixabay.com/photos/warehouse-steel-metal-iron-5635000/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-nox-metals-distribution-metal-en-ligne",
+    "title": "Business model de Nox Metals : le distributeur de métal sans devis",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Nox Metals",
+    "startups": [
+      "Nox Metals"
+    ],
+    "theme": null,
+    "sources": [
+      "https://noxmetals.com/blog/nox-metals-series-a",
+      "https://noxmetals.com/services/custom-plate-cutting",
+      "https://noxmetals.com/standard-sizes",
+      "https://noxmetals.com/products/6061-t651-plate-0-25x12x12-inch",
+      "https://noxmetals.com/noxdrops",
+      "https://noxmetals.com/api-docs",
+      "https://www.ycombinator.com/companies/nox-metals",
+      "https://pulse2.com/nox-metals-raises-64-million-to-expand-u-s-metals-supply-capacity/",
+      "https://techstartups.com/2026/12/08/startup-funding-news-today-december-8-2026-viktor-navi-georgiamune-kora-security-nox-metals-rayneo-more/",
+      "https://fractory.com/fr/",
+      "https://www.xometry.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-nox-metals-distribution-metal-en-ligne.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "932218",
+      "auteur": "tookapic",
+      "url": "https://pixabay.com/photos/bullion-silver-bars-silver-bars-932218/"
+    }
   }
 ]
