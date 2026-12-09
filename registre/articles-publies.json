@@ -23597,5 +23597,58 @@
       "https://zeydo.fr/pricing",
       "https://zeydo.fr/security"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "signaler-contenus-crees-ia-communication-pme-ai-act",
+    "title": "Textes et images créés par l'IA : faut-il le signaler dans la communication d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : signaler les contenus générés par IA (AI Act article 50, deepfakes, textes)",
+    "question": "Une PME doit-elle signaler les textes, images et vidéos créés par l'IA dans sa communication ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://digital-strategy.ec.europa.eu/fr/factpages/quick-facts-transparency-rules-ai-systems",
+    "solutions_comparees": [
+      "Adobe Firefly",
+      "Google Gemini SynthID",
+      "Black Forest Labs FLUX",
+      "Mistral Vibe",
+      "ZeyDo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/signaler-contenus-crees-ia-communication-pme-ai-act.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3871156",
+      "auteur": "ambels22",
+      "url": "https://pixabay.com/photos/color-work-space-working-design-3871156/"
+    },
+    "sources": [
+      "https://agents-entreprise.fr/article/agent-ia-informer-clients-transparence-ai-act-article-50",
+      "https://agents-entreprise.fr/article/charte-utilisation-ia-pme-contenu-valeur-juridique",
+      "https://agents-entreprise.fr/article/contenus-crees-ia-a-qui-appartiennent-droit-auteur-pme",
+      "https://agents-entreprise.fr/article/creer-visuels-marketing-ia-pme-quel-outil-cout",
+      "https://artificialintelligenceact.eu/article/50/",
+      "https://bfl.ai/legal/imprint",
+      "https://bfl.ai/pricing",
+      "https://deepmind.google/models/synthid/",
+      "https://digital-strategy.ec.europa.eu/fr/factpages/quick-facts-transparency-rules-ai-systems",
+      "https://help.bfl.ai/articles/3705384267-c2pa-in-flux-generated-images",
+      "https://mistral.ai/fr/pricing",
+      "https://mistral.ai/products/mistral-code",
+      "https://pixabay.com/photos/color-work-space-working-design-3871156/",
+      "https://pixabay.com/users/ambels22-3251729/",
+      "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+      "https://www.adobe.com/fr/products/firefly/plans.html",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047663185",
+      "https://www.vie-publique.fr/loi/288793-loi-influenceurs-proposition-de-loi-delaporte-vojetta",
+      "https://zeydo.fr/agents/designer-social-media",
+      "https://zeydo.fr/agents/redacteur-marketing",
+      "https://zeydo.fr/agents/social-media-assistant",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ]
   }
 ]
