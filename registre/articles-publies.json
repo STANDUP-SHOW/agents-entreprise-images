@@ -23552,5 +23552,50 @@
       "https://zeydo.fr/pricing",
       "https://zeydo.fr/security"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-payer-carte-entreprise-achats-pme",
+    "title": "Peut-on laisser un agent IA payer avec la carte bancaire de l'entreprise ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier un moyen de paiement (carte, virement) à un agent IA",
+    "question": "Peut-on laisser un agent IA payer des achats avec la carte de l'entreprise, et avec quels garde-fous ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://newsroom.mastercard.com/news/europe/en/perspectives/en/2026/europe-is-building-the-foundations-for-trusted-agentic-commerce/",
+    "solutions_comparees": [
+      "Ramp Agent Cards",
+      "Mastercard Agent Pay",
+      "Qonto",
+      "Spendesk",
+      "ZeyDo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-payer-carte-entreprise-achats-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3415340",
+      "auteur": "rostichep",
+      "url": "https://pixabay.com/photos/ecommerce-payment-pay-silver-3415340/"
+    },
+    "sources": [
+      "https://agents-entreprise.fr/article/agent-ia-controler-notes-de-frais-salaries-pme",
+      "https://agents-entreprise.fr/article/agent-ia-piege-email-document-injection-prompt-pme",
+      "https://agents-entreprise.fr/article/agent-ia-proteger-pme-fraude-faux-rib-virement",
+      "https://agents-entreprise.fr/article/laisser-agent-ia-negocier-prix-remises-clients-fournisseurs-pme",
+      "https://agents-entreprise.fr/article/quelles-decisions-laisser-agent-ia-validation-humaine-pme",
+      "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "https://newsroom.mastercard.com/news/europe/en/perspectives/en/2026/europe-is-building-the-foundations-for-trusted-agentic-commerce/",
+      "https://pixabay.com/photos/ecommerce-payment-pay-silver-3415340/",
+      "https://pixabay.com/users/rostichep-7301172/",
+      "https://ramp.com/blog/virtual-cards-for-ai-agents",
+      "https://thepaypers.com/fintech/news/qonto-rolls-out-ai-agents-for-banking-operations-across-600000-sme-customers",
+      "https://www.spendesk.com/fr/product/cards/virtual-cards/",
+      "https://zeydo.fr/agents/agent-de-paiement",
+      "https://zeydo.fr/agents/gestionnaire-de-notes-de-frais",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ]
   }
 ]
