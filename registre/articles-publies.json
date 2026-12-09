@@ -23009,5 +23009,26 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/student-typing-keyboard-text-849826/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "dotfile-leve-12-millions-dollars-conformite-kyc-kyb-agents-ia",
+    "title": "Dotfile lève 12 millions de dollars pour automatiser la conformité",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Dotfile – série A – 12 M$",
+    "sources": [
+      "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+      "https://techfundingnews.com/dotfile-12m-series-a-compliance-automation/",
+      "https://finovate.com/verification-platform-dotfile-raises-12-million-in-series-a-funding/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/dotfile-leve-12-millions-dollars-conformite-kyc-kyb-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4969581",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/stamp-table-pen-financial-4969581/"
+    }
   }
 ]
