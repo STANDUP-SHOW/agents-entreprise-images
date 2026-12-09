@@ -23156,5 +23156,36 @@
       "auteur": "JohnsonMartin",
       "url": "https://pixabay.com/photos/code-programming-python-1084923/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "formal-startup-americaine-securite-acces-agents-ia",
+    "title": "Formal : la startup qui encadre les accès des agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Formal",
+    "startups": [
+      {
+        "nom": "Formal",
+        "site": "formal.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.scworld.com/brief/cybersecurity-startup-formal-raises-35-million-to-secure-ai-agents",
+      "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+      "https://www.ycombinator.com/companies/formal",
+      "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "https://www.wallix.com/fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/formal-startup-americaine-securite-acces-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4511128",
+      "auteur": "rupixen",
+      "url": "https://pixabay.com/photos/cyber-security-crack-crime-access-4511128/"
+    }
   }
 ]
