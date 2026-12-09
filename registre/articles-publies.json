@@ -22965,5 +22965,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/blue-building-pattern-freedom-1283011/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "quobly-leve-25-millions-euros-serie-a-140-millions-ordinateur-quantique-silicium",
+    "title": "Quobly lève 25 millions d'euros et porte sa série A à 140 millions",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Quobly – extension de série A – 25 M€ (140 M€ au total)",
+    "sources": [
+      "https://tech.eu/2026/12/08/quobly-brings-series-a-to-eur140m-to-scale-its-silicon-based-quantum-computers/",
+      "https://www.maddyness.com/2026/12/08/quantique-quobly-porte-sa-serie-a-a-140-millions-deuros-pour-industrialiser-son-pari-du-silicium/",
+      "https://www.boursorama.com/bourse/actualites/quobly-leve-des-fonds-en-vue-d-une-introduction-en-bourse-aux-etats-unis-et-en-europe-vers-2030-3c79a523be6532f800adca56bb030f48",
+      "https://www.prnewswire.com/news-releases/quobly-expands-series-a-to-140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computers-302959322.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/quobly-leve-25-millions-euros-serie-a-140-millions-ordinateur-quantique-silicium.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "563423",
+      "auteur": "DarkoStojanovic",
+      "url": "https://pixabay.com/photos/laboratory-test-tubes-563423/"
+    }
   }
 ]
