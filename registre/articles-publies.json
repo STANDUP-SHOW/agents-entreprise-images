@@ -23030,5 +23030,27 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/stamp-table-pen-financial-4969581/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "canva-cora-agent-ia-unique-design-modeles-maison-cout",
+    "title": "Canva lance Cora, un agent IA unique pour piloter toute sa plateforme",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Canva – lancement de l'agent Cora – 8 déc. 2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/",
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/canva-releases-cora-one-ai-agent-to-rule-them-all-on-the-design-platform/",
+      "https://diginomica.com/canva-launches-cora-conversational-ai-orchestrates-end-end-visual-design-projects"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/canva-cora-agent-ia-unique-design-modeles-maison-cout.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4570797",
+      "auteur": "yatsusimnetcojp",
+      "url": "https://pixabay.com/photos/graphics-tablet-designer-computer-4570797/"
+    }
   }
 ]
