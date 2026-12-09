@@ -22901,5 +22901,27 @@
       "url": "https://pixabay.com/photos/business-man-company-office-1572059/"
     },
     "mots": 2227
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "samsung-rachete-modexus-14-5-milliards-refroidissement-data-centers-ia",
+    "title": "Samsung rachète Modexus 14,5 milliards de dollars pour refroidir l'IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Samsung Electronics – rachat de Modexus Solutions – 14,5 Md$",
+    "sources": [
+      "https://biztimes.com/samsung-reaches-agreement-to-acquire-modexus-solutions-for-14-5-billion/",
+      "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "https://za.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-4618288"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/samsung-rachete-modexus-14-5-milliards-refroidissement-data-centers-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4161383",
+      "auteur": "Tama66",
+      "url": "https://pixabay.com/photos/pipes-ventilation-metal-lines-4161383/"
+    }
   }
 ]
