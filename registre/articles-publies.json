@@ -23125,5 +23125,36 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/analytics-charts-traffic-marketing-925379/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "litellm-startup-americaine-passerelle-modeles-ia",
+    "title": "LiteLLM : la passerelle open source qui relie 140 fournisseurs d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup LiteLLM",
+    "startups": [
+      {
+        "nom": "LiteLLM",
+        "site": "litellm.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://aiweekly.co/alerts/litellm-raises-247m-led-by-kleiner-perkins-tops-25m-arr",
+      "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+      "https://www.ycombinator.com/companies/litellm",
+      "https://www.litellm.ai/",
+      "https://www.litellm.ai/enterprise"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/litellm-startup-americaine-passerelle-modeles-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1084923",
+      "auteur": "JohnsonMartin",
+      "url": "https://pixabay.com/photos/code-programming-python-1084923/"
+    }
   }
 ]
