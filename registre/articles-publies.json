@@ -22923,5 +22923,26 @@
       "auteur": "Tama66",
       "url": "https://pixabay.com/photos/pipes-ventilation-metal-lines-4161383/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ibou-moteur-recherche-francais-babbar-xavier-niel-concurrent-google",
+    "title": "Ibou, le moteur de recherche français de Babbar, veut défier Google",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Ibou (Babbar) – ouverture au public du moteur de recherche – 7 déc. 2026",
+    "sources": [
+      "https://siecledigital.fr/2026/12/08/soutenu-par-xavier-niel-le-moteur-de-recherche-francais-ibou-part-a-lassaut-de-google/",
+      "https://www.nouvelles-technologies.eu/actualites/ibou-lance-son-moteur-de-recherche-francais-et-independant/",
+      "https://www.blogdumoderateur.com/ibou-moteur-recherche-respecte-editeurs-lecteurs/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ibou-moteur-recherche-francais-babbar-xavier-niel-concurrent-google.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "593358",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/entrepreneur-start-up-man-planning-593358/"
+    }
   }
 ]
