@@ -23275,5 +23275,36 @@
       "auteur": "scratsmacker",
       "url": "https://pixabay.com/photos/outdoors-new-york-skyline-nyc-city-5129182/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "beacon-photonics-startup-americaine-lasers-sur-puce",
+    "title": "Beacon Photonics : des lasers de précision gravés sur puce de silicium",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Beacon Photonics",
+    "startups": [
+      {
+        "nom": "Beacon Photonics",
+        "site": "beaconphotonics.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techfundingnews.com/beacon-photonics-20m-seed-playground-global/",
+      "https://www.unite.ai/beacon-photonics-raises-20m-seed-to-commercialize-chip-scale-lasers/",
+      "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers",
+      "https://innovation.ucsb.edu/blog/news/beacon-photonics-first-industry-member-ucsb-oasis",
+      "https://craft.co/beacon-photonics"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/beacon-photonics-startup-americaine-lasers-sur-puce.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "589727",
+      "auteur": "445693",
+      "url": "https://pixabay.com/photos/laser-show-light-laser-light-show-589727/"
+    }
   }
 ]
