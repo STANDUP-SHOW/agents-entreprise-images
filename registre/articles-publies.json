@@ -23505,5 +23505,52 @@
       "https://zeydo.fr/local-ai",
       "https://zeydo.fr/pricing"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "microsoft-365-ou-google-workspace-ia-copilot-gemini-pme",
+    "title": "Microsoft 365 ou Google Workspace : quelle suite choisir pour l'IA d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : choisir entre Microsoft 365 (Copilot) et Google Workspace (Gemini) pour l'IA",
+    "question": "Faut-il choisir Microsoft 365 ou Google Workspace pour profiter de l'IA dans une PME ?",
+    "theme": "choisir-une-solution",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-microsoft-baisse-le-prix-de-m365%C2%A0copilot%C2%A0pour-les-pme-98552.html",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Google Workspace Gemini",
+      "Infomaniak kSuite",
+      "Nextcloud Hub",
+      "ZeyDo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-365-ou-google-workspace-ia-copilot-gemini-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4784910",
+      "auteur": "14995841",
+      "url": "https://pixabay.com/photos/meeting-happy-good-news-business-4784910/"
+    },
+    "sources": [
+      "https://agents-entreprise.fr/article/cloud-act-pme-donnees-ia-americaine",
+      "https://agents-entreprise.fr/article/ia-integree-logiciels-ou-agent-ia-independant-pme",
+      "https://agents-entreprise.fr/article/quel-assistant-ia-choisir-pme-chatgpt-claude-gemini-mistral",
+      "https://agents-entreprise.fr/article/salaries-utilisent-pas-outil-ia-reussir-adoption-pme",
+      "https://nextcloud.com/assistant/",
+      "https://pixabay.com/photos/meeting-happy-good-news-business-4784910/",
+      "https://pixabay.com/users/14995841-14995841/",
+      "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+      "https://workspace.google.com/intl/fr/pricing",
+      "https://www.infomaniak.com/fr/euria",
+      "https://www.infomaniak.com/fr/ksuite",
+      "https://www.lemondeinformatique.fr/actualites/lire-microsoft-baisse-le-prix-de-m365%C2%A0copilot%C2%A0pour-les-pme-98552.html",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://zeydo.fr/agents/assistant-administratif",
+      "https://zeydo.fr/agents/assistant-de-direction",
+      "https://zeydo.fr/logiciels",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ]
   }
 ]
