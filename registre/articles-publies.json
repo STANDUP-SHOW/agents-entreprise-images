@@ -23245,5 +23245,35 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/chair-dentist-dental-clinic-teeth-2584260/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "obin-startup-americaine-agents-ia-assurance-gestion-actifs",
+    "title": "Obin : les agents d'IA new-yorkais taillés pour assureurs et gérants",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Obin",
+    "startups": [
+      {
+        "nom": "Obin",
+        "site": "obin.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/obin-raises-28m-series-a-to-scale-governed-ai-agents-in-finance/",
+      "https://pulse2.com/obin-reaches-35-million-in-funding-to-deploy-ai-agents-across-financial-services/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+      "https://obin.ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/obin-startup-americaine-agents-ia-assurance-gestion-actifs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5129182",
+      "auteur": "scratsmacker",
+      "url": "https://pixabay.com/photos/outdoors-new-york-skyline-nyc-city-5129182/"
+    }
   }
 ]
