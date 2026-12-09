@@ -22944,5 +22944,26 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/entrepreneur-start-up-man-planning-593358/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-1",
+    "slug": "aws-azure-dma-controleurs-acces-cloud-commission-europeenne-obligations",
+    "title": "AWS et Azure soumis au DMA : ce que Bruxelles impose au cloud",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Commission européenne – désignation DMA d'AWS et Azure – 8 déc. 2026",
+    "sources": [
+      "https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/",
+      "https://www.silicon.fr/cloud-1370/cloud-lue-soumet-aws-et-azure-au-dma-230963",
+      "https://www.presse-citron.net/europe-bruxelles-amazon-web-services-microsoft-azure-cloud-digital-markets-act/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aws-azure-dma-controleurs-acces-cloud-commission-europeenne-obligations.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1283011",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/blue-building-pattern-freedom-1283011/"
+    }
   }
 ]
