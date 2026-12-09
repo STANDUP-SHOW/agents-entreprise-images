@@ -23372,5 +23372,44 @@
       "auteur": "tookapic",
       "url": "https://pixabay.com/photos/bullion-silver-bars-silver-bars-932218/"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-petites-entreprises-oubliees-2026-12-09",
+    "title": "5 startups américaines au service des métiers oubliés par la tech",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups qui vendent aux petites entreprises que la tech néglige",
+    "startups": [
+      "Lassie",
+      "Bites",
+      "Nox Metals",
+      "Mia Labs",
+      "Adaptive"
+    ],
+    "theme": "5 startups américaines qui vendent aux petites entreprises que la tech néglige",
+    "sources": [
+      "https://a16z.com/announcement/investing-in-lassie/",
+      "https://aijourn.com/lassie-raises-35m-led-by-andreessen-horowitz-to-build-ai-for-small-businesses-to-run-themselves/",
+      "https://www.upstartsmedia.com/p/toothy-ai-lassie-raises-35m",
+      "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "https://finance.yahoo.com/technology/ai/articles/bites-founded-grubhubs-former-ceo-144900121.html",
+      "https://noxmetals.com/blog/nox-metals-series-a",
+      "https://noxmetals.com/services/custom-plate-cutting",
+      "https://aijourn.com/mia-labs-raises-20m-series-a-to-power-the-ai-super-employee-behind-350-dealerships/",
+      "https://www.builtinaustin.com/articles/mia-labs-raises-20m-series-a-20260122",
+      "https://www.voiceaispace.com/tool/mia-labs",
+      "https://alleywatch.com/2026/09/adaptive-agentic-accounting-construction-ai-project-accountant-platform-matt-calvano/",
+      "https://www.internationalaccountingbulletin.com/news/adaptive-raises-30m-in-funding-for-agentic-construction-accounting/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-petites-entreprises-oubliees-2026-12-09.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "841174",
+      "auteur": "PourquoiPas",
+      "url": "https://pixabay.com/photos/company-model-woman-message-girl-841174/"
+    }
   }
 ]
