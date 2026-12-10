@@ -24145,5 +24145,44 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/whiteboard-man-presentation-write-849813/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "pharmacie-officine-agent-ia-tiers-payant-donnees-sante-secret",
+    "title": "Pharmacie : peut-on confier le tiers payant à un agent IA sans risquer le secret ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA en pharmacie d'officine (tiers payant, données de santé, secret)",
+    "question": "Une pharmacie d'officine peut-elle confier sa gestion (tiers payant, commandes) à un agent IA sans risquer le secret et les données de santé ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.cegedim.fr/Communique/SmartRx_GuideIA_31032026.pdf (guide IA en officine Smart Rx, 31/03/2026) ; https://www.lequotidiendupharmacien.fr/exercice-pro/klaimly-une-solution-pour-gerer-automatiquement-les-rejets (09/04/2026)",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "OpenAI ChatGPT for Healthcare",
+      "Smart Rx (Cegedim)",
+      "Klaimly",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cegedim.fr/Communique/SmartRx_GuideIA_31032026.pdf",
+      "https://www.lequotidiendupharmacien.fr/exercice-pro/klaimly-une-solution-pour-gerer-automatiquement-les-rejets",
+      "https://esante.gouv.fr/faq/dans-quelle-situation-parle-t-dhebergement-de-donnee-de-sante",
+      "https://www.ordre.pharmacien.fr/je-suis/patient-grand-public/mes-droits/le-secret-professionnel",
+      "https://learn.microsoft.com/fr-fr/compliance/regulatory/offering-hds-france",
+      "https://hitconsultant.net/2026/01/08/the-gpt-5-era-openai-launches-openai-for-healthcare-and-gpt-5-2-to-power-the-modern-hospital",
+      "https://zeydo.fr/agents/preparateur-pharmacie-gestion-tiers-payant",
+      "https://zeydo.fr/agents/preparateur-pharmacie-maintien-domicile",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/faq"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pharmacie-officine-agent-ia-tiers-payant-donnees-sante-secret.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7039539",
+      "auteur": "quiquemanx",
+      "url": "https://pixabay.com/photos/woman-pharmacy-health-medication-7039539/"
+    }
   }
 ]
