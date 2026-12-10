@@ -23983,5 +23983,33 @@
       "auteur": "giulioperricone",
       "url": "https://pixabay.com/photos/pasta-food-cook-italy-wheat-4227341/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "apptor-ai-startup-americaine-fidelisation-clients-ia",
+    "title": "Apptor AI : l'agent IA qui pilote la fidélisation des marques",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Apptor AI",
+    "startups": [
+      {
+        "nom": "Apptor AI",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.newswire.com/newsroom/en/computers-technology-and-internet/apptor-ai-secures-7-million-in-funding-for-its-agentic-customer-growth-1548366",
+      "https://www.thesaasnews.com/news/apptor-ai-raises-7m-seed/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/apptor-ai-startup-americaine-fidelisation-clients-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2618277",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/analytics-charts-graphics-marketing-2618277/"
+    }
   }
 ]
