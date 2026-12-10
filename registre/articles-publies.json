@@ -23798,5 +23798,26 @@
       "auteur": "reallywellmadedesks",
       "url": "https://pixabay.com/photos/office-desk-workspace-businessman-6952918/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "microsoft-brad-smith-loi-securite-ia-congres-agents-risque-interne",
+    "title": "Sécurité de l'IA : Microsoft réclame une loi et encadre les agents",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Microsoft (Brad Smith) – appel au Congrès pour une loi sur la sécurité de l'IA + livre blanc – 8/12/2026",
+    "sources": [
+      "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
+      "https://siecledigital.fr/2026/12/08/microsoft-craint-que-lia-echappe-au-controle-humain-et-appelle-washington-a-agir-rapidement/",
+      "https://www.presse-citron.net/lia-echappe-au-controle-humain-le-president-de-microsoft-tire-la-sonnette-dalarme-et-appelle-a-legiferer/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-brad-smith-loi-securite-ia-congres-agents-risque-interne.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4077168",
+      "auteur": "1778011",
+      "url": "https://pixabay.com/photos/us-capitol-building-washington-dc-4077168/"
+    }
   }
 ]
