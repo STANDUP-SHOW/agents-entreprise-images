@@ -23735,5 +23735,26 @@
       "auteur": "keshavnaidu",
       "url": "https://pixabay.com/photos/man-work-think-laptop-professional-1205084/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "atom-computing-leve-355-millions-dollars-ordinateur-quantique-atomes-neutres",
+    "title": "Atom Computing lève 355 millions de dollars pour le quantique",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Atom Computing – série D – 355 M$ – valorisation 5,9 Md$ (USIT)",
+    "sources": [
+      "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+      "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+      "https://thenextweb.com/news/atom-computing-series-d-355m-quantum-5-9bn-valuation"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/atom-computing-leve-355-millions-dollars-ordinateur-quantique-atomes-neutres.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "275984",
+      "auteur": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/microscope-slide-research-close-up-275984/"
+    }
   }
 ]
