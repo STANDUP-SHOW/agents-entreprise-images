@@ -23819,5 +23819,27 @@
       "auteur": "1778011",
       "url": "https://pixabay.com/photos/us-capitol-building-washington-dc-4077168/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "claude-microsoft-365-outils-ecriture-emails-teams-activation-reglages-admin",
+    "title": "Claude envoie désormais des e-mails dans Microsoft 365 : les réglages",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – activation par défaut des outils d'écriture Claude Microsoft 365 (Always ask) – 9/12/2026",
+    "sources": [
+      "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "https://thenextweb.com/news/claude-microsoft-365-write-tools-on-by-default-email-teams",
+      "https://www.unite.ai/anthropic-starts-enabling-claudes-microsoft-365-write-tools-by-default/",
+      "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/claude-microsoft-365-outils-ecriture-emails-teams-activation-reglages-admin.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2178566",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/hands-laptop-working-businessman-2178566/"
+    }
   }
 ]
