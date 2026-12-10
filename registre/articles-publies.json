@@ -24223,5 +24223,46 @@
       "auteur": "phily_shotz",
       "url": "https://pixabay.com/photos/duct-tape-packaging-package-5501773/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-locale-mac-mini-mac-studio-pme-suffisant-ou-serveur",
+    "title": "IA locale : un Mac mini ou un Mac Studio suffit-il pour les agents IA d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : IA locale sur Mac mini / Mac Studio",
+    "question": "Un Mac mini ou un Mac Studio suffit-il pour faire tourner les agents IA d'une PME en local ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.economiematin.fr/intelligence-artificielle-locale-le-mac-mini-m4-a-600e (11/03/2026)",
+    "solutions_comparees": [
+      "Ollama",
+      "LM Studio",
+      "Mistral AI (auto-hébergé)",
+      "Nextcloud Assistant",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.economiematin.fr/intelligence-artificielle-locale-le-mac-mini-m4-a-600e",
+      "https://www.apple.com/fr/mac-mini/specs/",
+      "https://www.apple.com/fr/shop/buy-mac/mac-mini",
+      "https://www.apple.com/fr/mac-studio/specs/",
+      "https://ollama.com/library/ministral-3",
+      "https://ollama.com/pricing",
+      "https://lmstudio.ai/",
+      "https://mistral.ai/fr/products/la-plateforme",
+      "https://nextcloud.com/assistant/",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/faq"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-locale-mac-mini-mac-studio-pme-suffisant-ou-serveur.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7407597",
+      "auteur": "sarahblocks",
+      "url": "https://pixabay.com/photos/thinking-business-work-man-7407597/"
+    }
   }
 ]
