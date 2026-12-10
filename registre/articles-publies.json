@@ -23870,5 +23870,33 @@
       "auteur": "eihnenfeldt",
       "url": "https://pixabay.com/photos/business-woman-portrait-ipad-746766/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "tapstitch-startup-americaine-mode-a-la-demande",
+    "title": "Tapstitch : la mode à la demande sans stock qui pèse 150 M$ par an",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Tapstitch",
+    "startups": [
+      {
+        "nom": "Tapstitch",
+        "site": "tapstitch.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html",
+      "https://www.thesaasnews.com/news/tapstitch-raises-42m-series-a/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tapstitch-startup-americaine-mode-a-la-demande.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1338629",
+      "auteur": "1139623",
+      "url": "https://pixabay.com/photos/store-clothes-clothing-line-1338629/"
+    }
   }
 ]
