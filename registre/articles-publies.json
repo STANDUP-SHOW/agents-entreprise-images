@@ -24011,5 +24011,34 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/analytics-charts-graphics-marketing-2618277/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "zo-computer-startup-americaine-cloud-agents-ia",
+    "title": "Zo Computer : le cloud new-yorkais où agents IA et équipes travaillent",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Zo Computer",
+    "startups": [
+      {
+        "nom": "Zo Computer",
+        "site": "zo.computer"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.zo.computer/blog/series-a",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+      "https://www.zo.computer/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zo-computer-startup-americaine-cloud-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2777254",
+      "auteur": "dlohner",
+      "url": "https://pixabay.com/photos/computer-server-mainframe-cable-2777254/"
+    }
   }
 ]
