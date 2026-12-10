@@ -23898,5 +23898,33 @@
       "auteur": "1139623",
       "url": "https://pixabay.com/photos/store-clothes-clothing-line-1338629/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nuvacore-startup-americaine-processeurs-ia",
+    "title": "Nuvacore : les anciens de Nuvia relancent la course au processeur IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nuvacore",
+    "startups": [
+      {
+        "nom": "Nuvacore",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nuvacore-startup-americaine-processeurs-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "564810",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/circuit-board-computer-chip-564810/"
+    }
   }
 ]
