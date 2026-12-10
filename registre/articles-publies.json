@@ -24097,5 +24097,53 @@
       "auteur": "dimitrisvetsikas1969",
       "url": "https://pixabay.com/photos/bulldozer-excavator-heavy-machine-2195329/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-fabriquer-logiciel-agents-ia-2026-12-10",
+    "title": "5 startups américaines qui outillent ceux qui bâtissent avec l'IA",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : outils pour bâtir avec l'IA",
+    "startups": [
+      {
+        "nom": "Hercules",
+        "site": "hercules.app"
+      },
+      {
+        "nom": "Blitzy",
+        "site": "blitzy.com"
+      },
+      {
+        "nom": "Zo Computer",
+        "site": "zo.computer"
+      },
+      {
+        "nom": "LiteLLM",
+        "site": "litellm.ai"
+      },
+      {
+        "nom": "Crystil",
+        "site": "crystil.com"
+      }
+    ],
+    "theme": "Startups américaines qui outillent les entreprises bâtissant avec l'IA (applications sur mesure, modernisation du code, cloud pour agents, passerelle de modèles, coûts de l'IA)",
+    "sources": [
+      "https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/",
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+      "https://www.zo.computer/blog/series-a",
+      "https://aiweekly.co/alerts/litellm-raises-247m-led-by-kleiner-perkins-tops-25m-arr",
+      "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-fabriquer-logiciel-agents-ia-2026-12-10.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849813",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/whiteboard-man-presentation-write-849813/"
+    }
   }
 ]
