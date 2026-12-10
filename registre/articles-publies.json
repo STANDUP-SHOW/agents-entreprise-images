@@ -24184,5 +24184,44 @@
       "auteur": "quiquemanx",
       "url": "https://pixabay.com/photos/woman-pharmacy-health-medication-7039539/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "retours-remboursements-boutique-en-ligne-agent-ia-pme",
+    "title": "E-commerce : peut-on confier les retours et remboursements à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour les retours et remboursements d'une boutique en ligne",
+    "question": "Une boutique en ligne peut-elle confier ses retours et remboursements à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.eesel.ai/fr/blog/lia-peut-elle-gerer-les-remboursements-et-retours (consulté le 10/12/2026) ; https://www.shippypro.com/blog/fr/automatisation-retours-ecommerce",
+    "solutions_comparees": [
+      "Loop Returns",
+      "Intercom Fin",
+      "Sendcloud",
+      "Revers.io",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.eesel.ai/fr/blog/lia-peut-elle-gerer-les-remboursements-et-retours",
+      "https://www.legalplace.fr/guides/droit-retractation-internet/",
+      "https://www.iubenda.com/fr/blog/la-nouvelle-fonction-de-retractation-en-ligne-ce-que-signifie-la-directive-ue-2023-2673-pour-votre-entreprise/",
+      "https://www.loopreturns.com/pricing/",
+      "https://fin.ai/pricing",
+      "https://www.sendcloud.com/fr/tarifs/",
+      "https://www.revers.io/fr",
+      "https://zeydo.fr/agents/agent-support-retours",
+      "https://zeydo.fr/agents/agent-support-e-commerce",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/retours-remboursements-boutique-en-ligne-agent-ia-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5501773",
+      "auteur": "phily_shotz",
+      "url": "https://pixabay.com/photos/duct-tape-packaging-package-5501773/"
+    }
   }
 ]
