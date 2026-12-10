@@ -23693,5 +23693,26 @@
       "auteur": "KaweewatT",
       "url": "https://pixabay.com/photos/hand-product-finished-goods-5983141/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "twin-startup-francaise-meta-preavis-quitter-whatsapp-agent-ia-muse",
+    "title": "Twin face à Meta : la startup française sommée de quitter WhatsApp",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Twin (Hugo Mercier) – préavis Meta 30 jours WhatsApp hors EEE/Brésil/Turquie",
+    "sources": [
+      "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+      "https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/",
+      "https://www.ecranmobile.fr/actu/i/98925293/twin-assistant-ia-meta-whatsapp-preavis-30-jours"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/twin-startup-francaise-meta-preavis-quitter-whatsapp-agent-ia-muse.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "586268",
+      "auteur": "niekverlaan",
+      "url": "https://pixabay.com/photos/telephone-mobile-call-samsung-586268/"
+    }
   }
 ]
