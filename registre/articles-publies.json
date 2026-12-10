@@ -24040,5 +24040,33 @@
       "auteur": "dlohner",
       "url": "https://pixabay.com/photos/computer-server-mainframe-cable-2777254/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "blitzy-startup-americaine-agents-code-entreprises",
+    "title": "Blitzy : des milliers d'agents IA pour moderniser le code des groupes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Blitzy",
+    "startups": [
+      {
+        "nom": "Blitzy",
+        "site": "blitzy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/05/05/blitzy-raises-200m-1-4b-valuation-deploy-thousands-coding-agents-parallel/",
+      "https://www.bostonglobe.com/2026/05/05/business/blitzy-ai-software-cambridge-unicorn-startup/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/blitzy-startup-americaine-agents-code-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5606639",
+      "auteur": "suixin390",
+      "url": "https://pixabay.com/photos/data-computer-programming-codes-5606639/"
+    }
   }
 ]
