@@ -23671,5 +23671,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/bricks-chairs-classroom-empty-2181920/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "odoo-valorise-10-milliards-euros-premiere-decacorne-belge-cession-secondaire",
+    "title": "Odoo valorisé 10 milliards d'euros, première décacorne de Belgique",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Odoo – cession secondaire 300 M€ General Atlantic/Summit – valorisation 10 Md€",
+    "sources": [
+      "https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/",
+      "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108",
+      "https://www.lavenir.net/regions/brabantwallon/ottignies-louvain-la-neuve/2026/12/09/odoo-est-la-premiere-decacorne-belge-la-valorisation-de-lentreprise-depasse-10-milliards-deuros-CV6GBQVQQZEGTPQM5QGZYZMPSI/",
+      "https://mlq.ai/news/odoo-valued-at-10-billion-euros-in-a-300-million-euro-secondary-sale/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/odoo-valorise-10-milliards-euros-premiere-decacorne-belge-cession-secondaire.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5983141",
+      "auteur": "KaweewatT",
+      "url": "https://pixabay.com/photos/hand-product-finished-goods-5983141/"
+    }
   }
 ]
