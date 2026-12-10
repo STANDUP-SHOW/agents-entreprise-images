@@ -24264,5 +24264,43 @@
       "auteur": "sarahblocks",
       "url": "https://pixabay.com/photos/thinking-business-work-man-7407597/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "tva-abonnement-ia-chatgpt-claude-etranger-autoliquidation-pme",
+    "title": "Abonnement ChatGPT, Claude ou Mistral : comment gérer la TVA dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : TVA des abonnements IA étrangers (autoliquidation, factures)",
+    "question": "Comment gérer la TVA d'un abonnement ChatGPT, Claude ou autre IA facturé depuis l'étranger dans une PME ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.ssdnodes.com/learn/lang/fr/claude-subscription-vat-and-invoices (10/11/2026) ; https://www.datev-community.de/t5/Betriebliches-Rechnungswesen/Rechnungen-Open-AI/m-p/567183",
+    "solutions_comparees": [
+      "OpenAI ChatGPT Business",
+      "Anthropic Claude",
+      "Mistral Vibe",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.ssdnodes.com/learn/lang/fr/claude-subscription-vat-and-invoices",
+      "https://support.claude.com/fr/articles/9889408-ajouter-ou-mettre-a-jour-l-identifiant-fiscal-ou-tva-de-votre-compte-claude-payant",
+      "https://help.openai.com/en/articles/9038389-updating-billing-information-tax-id-and-vat-id",
+      "https://www.indy.fr/guide/fiscalite/taxes/tva/autoliquidation/",
+      "https://copeps.fr/actualites/comment-autoliquider-la-tva-sur-ca3/",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/agent-gestion-tva",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tva-abonnement-ia-chatgpt-claude-etranger-autoliquidation-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "178124",
+      "auteur": "AlexanderStein",
+      "url": "https://pixabay.com/photos/calculator-ballpoint-pen-calculation-178124/"
+    }
   }
 ]
