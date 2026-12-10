@@ -23841,5 +23841,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/hands-laptop-working-businessman-2178566/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "hercules-startup-americaine-logiciel-sur-mesure-ia",
+    "title": "Hercules : l'IA qui permet aux PME de bâtir leur propre ERP ou CRM",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Hercules",
+    "startups": [
+      {
+        "nom": "Hercules",
+        "site": "hercules.app"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "https://hercules.app/blog/series-a",
+      "https://hercules.app/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hercules-startup-americaine-logiciel-sur-mesure-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "746766",
+      "auteur": "eihnenfeldt",
+      "url": "https://pixabay.com/photos/business-woman-portrait-ipad-746766/"
+    }
   }
 ]
