@@ -23714,5 +23714,26 @@
       "auteur": "niekverlaan",
       "url": "https://pixabay.com/photos/telephone-mobile-call-samsung-586268/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "exa-leve-500-millions-dollars-moteur-recherche-agents-ia-valorisation-7-milliards",
+    "title": "Exa lève 500 millions de dollars pour la recherche web des agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Exa – série D – 500 M$ – valorisation 7 Md$ (Menlo Ventures)",
+    "sources": [
+      "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+      "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "https://mlq.ai/news/exa-raises-500-million-at-a-7-billion-valuation-for-ai-agent-search/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/exa-leve-500-millions-dollars-moteur-recherche-agents-ia-valorisation-7-milliards.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1205084",
+      "auteur": "keshavnaidu",
+      "url": "https://pixabay.com/photos/man-work-think-laptop-professional-1205084/"
+    }
   }
 ]
