@@ -23926,5 +23926,34 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/circuit-board-computer-chip-564810/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "relief-cardiovascular-startup-americaine-insuffisance-cardiaque",
+    "title": "Relief Cardiovascular : un implant pour soulager le cœur défaillant",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Relief Cardiovascular",
+    "startups": [
+      {
+        "nom": "Relief Cardiovascular",
+        "site": "reliefcardio.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://citoday.com/news/relief-cardiovascular-raises-62-million-in-series-b-financing",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
+      "https://www.prnewswire.com/news-releases/relief-cardiovascular-announces-12m-series-a-financing-to-advance-first-in-human-study-of-the-relief-system-302345056.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/relief-cardiovascular-startup-americaine-insuffisance-cardiaque.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1822458",
+      "auteur": "sasint",
+      "url": "https://pixabay.com/photos/surgery-hospital-doctor-care-1822458/"
+    }
   }
 ]
