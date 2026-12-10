@@ -24302,5 +24302,43 @@
       "auteur": "AlexanderStein",
       "url": "https://pixabay.com/photos/calculator-ballpoint-pen-calculation-178124/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cabinet-avocats-agent-ia-taches-confier-recherche-delais-pme",
+    "title": "Cabinet d'avocats : quelles tâches confier à un agent IA, et lesquelles garder ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans un petit cabinet d'avocats",
+    "question": "Quelles tâches un petit cabinet d'avocats peut-il confier à un agent IA, et lesquelles garder ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.cnb.avocat.fr/fr/etudes-observatoire/enquete-ia-volet-avocat-une-technologie-qui-fait-evoluer-lexercice-de-lavocat (CNB, 11/09/2025) ; guide déontologie et IA adopté par le CNB les 12-13/03/2026",
+    "solutions_comparees": [
+      "Harvey",
+      "Thomson Reuters CoCounsel Legal",
+      "Doctrine",
+      "Lefebvre Dalloz GenIA-L",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnb.avocat.fr/fr/etudes-observatoire/enquete-ia-volet-avocat-une-technologie-qui-fait-evoluer-lexercice-de-lavocat",
+      "https://cnb.avocat.fr/assembleegenerale/retour-sur-l-assemblee-generale-des-12-13-mars-2026",
+      "https://www.harvey.ai/pricing",
+      "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+      "https://www.doctrine.fr/tarifs",
+      "https://www.lefebvre-dalloz.fr/genia-l/",
+      "https://zeydo.fr/agents/assistant-juridique",
+      "https://zeydo.fr/agents/juriste-junior",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-avocats-agent-ia-taches-confier-recherche-delais-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5806011",
+      "auteur": "advogadoaguilar",
+      "url": "https://pixabay.com/photos/man-lawyer-office-desk-computer-5806011/"
+    }
   }
 ]
