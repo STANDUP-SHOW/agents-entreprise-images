@@ -24068,5 +24068,34 @@
       "auteur": "suixin390",
       "url": "https://pixabay.com/photos/data-computer-programming-codes-5606639/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-hercules-logiciel-sur-mesure-pme",
+    "title": "Business model de Hercules : vendre aux PME leur propre logiciel",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Hercules",
+    "startups": [
+      {
+        "nom": "Hercules",
+        "site": "hercules.app"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "https://hercules.app/blog/series-a",
+      "https://hercules.app/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-hercules-logiciel-sur-mesure-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2195329",
+      "auteur": "dimitrisvetsikas1969",
+      "url": "https://pixabay.com/photos/bulldozer-excavator-heavy-machine-2195329/"
+    }
   }
 ]
