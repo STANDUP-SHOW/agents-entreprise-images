@@ -23777,5 +23777,26 @@
       "auteur": "TheDigitalWay",
       "url": "https://pixabay.com/photos/office-pen-calculator-calculation-1574717/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gemini-agent-google-minis-agents-ia-equipes-workspace-entreprises",
+    "title": "Gemini Agent : Google lance ses « minis », collègues IA des équipes",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google – lancement mondial Gemini Agent + minis (Workspace) – 9/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+      "https://www.journaldunet.com/intelligence-artificielle/1560059-gemini-agent-la-riposte-de-google-a-claude-et-chatgpt-dans-l-entreprise/",
+      "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gemini-agent-google-minis-agents-ia-equipes-workspace-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6952918",
+      "auteur": "reallywellmadedesks",
+      "url": "https://pixabay.com/photos/office-desk-workspace-businessman-6952918/"
+    }
   }
 ]
