@@ -23650,5 +23650,26 @@
       "https://zeydo.fr/pricing",
       "https://zeydo.fr/security"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "magic-refuse-10-milliards-dollars-pivot-securite-ia-longrun",
+    "title": "Magic refuse 10 milliards de dollars et pivote vers la sécurité IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Magic – refus valorisation 10 Md$, licenciements, pivot alignement Longrun",
+    "sources": [
+      "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+      "https://startupfortune.com/magic-turns-down-a-10-billion-valuation-and-lays-off-a-third-of-its-staff-to-work-on-ai-safety/",
+      "https://www.securities.io/magic-rejects-vc-offer-at-10-billion-valuation-in-ai-pivot/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/magic-refuse-10-milliards-dollars-pivot-securite-ia-longrun.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2181920",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/bricks-chairs-classroom-empty-2181920/"
+    }
   }
 ]
