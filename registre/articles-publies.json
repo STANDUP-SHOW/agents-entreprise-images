@@ -23955,5 +23955,33 @@
       "auteur": "sasint",
       "url": "https://pixabay.com/photos/surgery-hospital-doctor-care-1822458/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mecka-startup-americaine-donnees-robots",
+    "title": "Mecka : la startup new-yorkaise qui filme nos gestes pour les robots",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mecka",
+    "startups": [
+      {
+        "nom": "Mecka",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mecka-startup-americaine-donnees-robots.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4227341",
+      "auteur": "giulioperricone",
+      "url": "https://pixabay.com/photos/pasta-food-cook-italy-wheat-4227341/"
+    }
   }
 ]
