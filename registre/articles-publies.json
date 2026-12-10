@@ -23756,5 +23756,26 @@
       "auteur": "PublicDomainPictures",
       "url": "https://pixabay.com/photos/microscope-slide-research-close-up-275984/"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "routine": "redacteur-quotidien-1",
+    "slug": "trame-labs-leve-4-millions-dollars-donnees-directions-financieres-ia",
+    "title": "Trame Labs lève 4 millions de dollars pour l'IA des équipes finance",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Trame Labs – amorçage – 4 M$ (Sistafund)",
+    "sources": [
+      "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/",
+      "https://tech.eu/2026/12/09/trame-labs-vision-for-ai-driven-finance-teams-attracts-4m-in-funding/",
+      "https://www.ledecouvert.fr/levees-de-fonds-startups/trame-labs-leve-4-millions-de-dollars-pour-les-donnees-finance-122026-2006/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/trame-labs-leve-4-millions-dollars-donnees-directions-financieres-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1574717",
+      "auteur": "TheDigitalWay",
+      "url": "https://pixabay.com/photos/office-pen-calculator-calculation-1574717/"
+    }
   }
 ]
