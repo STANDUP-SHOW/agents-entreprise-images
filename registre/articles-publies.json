@@ -24830,5 +24830,45 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-goulets-etranglement-2026-12-11.webp"
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agence-immobiliere-transaction-agent-ia-taches-mandat-compromis-acte",
+    "title": "Agence immobilière : quelles tâches confier à un agent IA, du mandat à l'acte ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une agence immobilière de transaction",
+    "question": "Quelles tâches une agence immobilière de transaction peut-elle confier à un agent IA, du mandat à l'acte ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.mysweetimmo.com/2026/09/28/lia-va-t-elle-remplacer-les-agents-immobiliers/ (28/09/2026) ; https://www.journaldunet.com/intelligence-artificielle/1546777-en-2026-un-agent-immobilier-sans-ia-perdra-la-course-au-mandat/ (17/12/2025)",
+    "solutions_comparees": [
+      "Lofty",
+      "Microsoft 365 Copilot Business",
+      "Apimo CRM AI",
+      "Leedflow",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.journaldunet.com/intelligence-artificielle/1546777-en-2026-un-agent-immobilier-sans-ia-perdra-la-course-au-mandat/",
+      "https://www.mysweetimmo.com/2026/09/28/lia-va-t-elle-remplacer-les-agents-immobiliers/",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.bloctel.gouv.fr/",
+      "https://lofty.com/ai",
+      "https://lofty.com/pricing",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://www.apimo.com/fr",
+      "https://leedflow.com/",
+      "https://zeydo.fr/agents/assistant-transaction"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agence-immobiliere-transaction-agent-ia-taches-mandat-compromis-acte.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3113198",
+      "auteur": "geralt",
+      "url": "https://pixabay.com/photos/purchase-house-house-purchase-3113198/"
+    },
+    "mots": 2450
   }
 ]
