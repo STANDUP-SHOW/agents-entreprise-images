@@ -24447,5 +24447,26 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-teamwork-4941342/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gojiberry-leve-4-millions-dollars-agent-ia-prospection-commerciale",
+    "title": "Gojiberry lève 4 millions de dollars pour son agent IA commercial",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Gojiberry – amorçage – 4 M$ (Y Combinator, Kima, Blast) – 10/12/2026",
+    "sources": [
+      "https://www.journaldunet.com/start-up/1560077-gojiberry-leve-4-millions-de-dollars-pour-automatiser-la-prospection-commerciale/",
+      "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/",
+      "https://tech.eu/2026/12/10/from-prospecting-to-revenue-y-combinator-backed-gojiberry-raises-4m-for-ai-powered-sales/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gojiberry-leve-4-millions-dollars-agent-ia-prospection-commerciale.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2386192",
+      "auteur": "andresruiz",
+      "url": "https://pixabay.com/photos/phone-office-work-out-of-office-2386192/"
+    }
   }
 ]
