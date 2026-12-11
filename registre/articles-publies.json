@@ -24340,5 +24340,26 @@
       "auteur": "advogadoaguilar",
       "url": "https://pixabay.com/photos/man-lawyer-office-desk-computer-5806011/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "black-forest-labs-rachete-mimic-robotics-ia-physique-usines",
+    "title": "Black Forest Labs rachète Mimic Robotics et mise sur l'IA physique",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Black Forest Labs – rachat de Mimic Robotics (neuf chiffres) – 10/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+      "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/black-forest-labs-rachete-mimic-robotics-ia-physique-usines.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "114192",
+      "auteur": "36936",
+      "url": "https://pixabay.com/photos/technology-industry-machine-114192/"
+    }
   }
 ]
