@@ -24947,5 +24947,44 @@
       "url": "https://pixabay.com/photos/network-equipment-hardware-internet-915569/"
     },
     "mots": 2550
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "recruter-alternants-juniors-ia-taches-simples-pme",
+    "title": "Faut-il encore recruter des alternants et des juniors quand l'IA fait les tâches simples ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : recruter alternants et juniors à l'heure de l'IA (étude Banque de France, PwC)",
+    "question": "Faut-il encore recruter des alternants et des juniors quand l'IA fait les tâches simples ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.blogdumoderateur.com/ia-freine-embauche-jeunes/ (14/10/2026) ; https://www.lemondeinformatique.fr/actualites/lire-l-ia-durcit-les-exigences-de-competences-pour-les-emplois-juniors-100561.html (03/07/2026)",
+    "solutions_comparees": [
+      "ChatGPT Business",
+      "Microsoft 365 Copilot Business",
+      "Mistral Vibe Team",
+      "Dust Pro",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.blogdumoderateur.com/ia-freine-embauche-jeunes/",
+      "https://www.banque-france.fr/fr/actualites/ia-generative-les-premiers-changements-du-marche-du-travail-sur-les-jeunes",
+      "https://www.lemondeinformatique.fr/actualites/lire-l-ia-durcit-les-exigences-de-competences-pour-les-emplois-juniors-100561.html",
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F23556",
+      "https://help.openai.com/en/articles/8792828-what-is-chatgpt-team",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/developpeur-junior"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/recruter-alternants-juniors-ia-taches-simples-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3047535",
+      "auteur": "DAVIDCRAYde",
+      "url": "https://pixabay.com/photos/people-handyman-adult-industry-3047535/"
+    },
+    "mots": 2450
   }
 ]
