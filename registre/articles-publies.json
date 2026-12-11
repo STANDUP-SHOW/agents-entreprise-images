@@ -24404,5 +24404,27 @@
       "auteur": "u_jrmjeviymr",
       "url": "https://pixabay.com/photos/music-e-sports-gamer-man-portrait-7502317/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "runlayer-leve-90-millions-dollars-securite-gouvernance-agents-ia",
+    "title": "Runlayer lève 90 millions de dollars pour contrôler les agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Runlayer – série B – 90 M$ (ICONIQ) – 10/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+      "https://pulse2.com/runlayer-raises-90-million-series-b-led-by-iconiq-to-secure-and-manage-enterprise-ai-agents/",
+      "https://www.runlayer.com/blog"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/runlayer-leve-90-millions-dollars-securite-gouvernance-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1486361",
+      "auteur": "markusspiske",
+      "url": "https://pixabay.com/photos/code-programming-computer-data-1486361/"
+    }
   }
 ]
