@@ -24592,5 +24592,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amca-startup-americaine-pieces-critiques-defense.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "ascertain-startup-americaine-autorisations-prealables-ia",
+    "title": "Ascertain : l'IA new-yorkaise qui gère les autorisations médicales",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Ascertain",
+    "startups": [
+      {
+        "nom": "Ascertain",
+        "site": "ascertain.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+      "https://pulse2.com/ascertain-raises-24-million-to-expand-healthcare-ai-platform/",
+      "https://finance.yahoo.com/news/ascertain-raises-10-million-series-160000320.html"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4099432",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/treatment-hospital-clinic-medicine-4099432/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ascertain-startup-americaine-autorisations-prealables-ia.webp"
   }
 ]
