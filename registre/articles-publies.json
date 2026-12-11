@@ -24532,5 +24532,35 @@
       "auteur": "youareweb",
       "url": "https://pixabay.com/photos/banking-district-business-district-284406/"
     }
+  },
+  {
+    "type": "fiche",
+    "slug": "slip-robotics-startup-americaine-chargement-camions",
+    "title": "Slip Robotics : des robots loués pour charger les camions sans cariste",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Slip Robotics",
+    "startups": [
+      {
+        "nom": "Slip Robotics",
+        "site": "sliprobotics.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/slip-robotics-raises-60-million-160100918.html",
+      "https://pulse2.com/slip-robotics-raises-60-million-series-c-led-by-event-horizon-capital-to-expand-autonomous-industrial-material-handling/",
+      "https://hoodline.com/2026/12/atlanta-startup-slip-robotics-nabs-60m-as-its-bots-load-trucks-in-five-minutes/",
+      "https://techcrunch.com/2024/12/17/slip-robotics-snags-28m-for-its-bots-that-can-load-a-truck-in-five-minutes/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7124135",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/warehouse-factory-building-building-7124135/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/slip-robotics-startup-americaine-chargement-camions.webp"
   }
 ]
