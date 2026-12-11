@@ -24622,5 +24622,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ascertain-startup-americaine-autorisations-prealables-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "alloy-startup-americaine-menopause-en-ligne",
+    "title": "Alloy : la télémédecine new-yorkaise de la ménopause déjà rentable",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Alloy Health",
+    "startups": [
+      {
+        "nom": "Alloy Health",
+        "site": "myalloy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+      "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
+      "https://www.forbes.com/sites/geristengel/2026/06/22/a-21-million-company-is-betting-against-the-250-million-race-in-menopause-care/",
+      "https://finance.yahoo.com/news/exclusive-menopause-startup-alloy-raises-133111014.html"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3972560",
+      "auteur": "OrnaW",
+      "url": "https://pixabay.com/photos/woman-portrait-business-haircut-3972560/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/alloy-startup-americaine-menopause-en-ligne.webp"
   }
 ]
