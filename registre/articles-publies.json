@@ -24361,5 +24361,27 @@
       "auteur": "36936",
       "url": "https://pixabay.com/photos/technology-industry-machine-114192/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "nscale-renonce-rachat-anyscale-1-65-milliard-crise-financement",
+    "title": "Nscale renonce au rachat d'Anyscale à 1,65 milliard de dollars",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Nscale – abandon du rachat d'Anyscale (1,65 Md$) – 9/12/2026",
+    "sources": [
+      "https://dealroom.co/news/180422-nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch/",
+      "https://www.rttnews.com/3721934/nscale-abandons-anyscale-acquisition-amid-funding-pressures.aspx",
+      "https://www.briefs.co/news/nscale-drops-1-65b-anyscale-acquisition-will-launch-joint-se/",
+      "https://ceoeconomy.com/article/nscale-weighs-selling-flagship-45b-anthropic-data-center-site-after-ip"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nscale-renonce-rachat-anyscale-1-65-milliard-crise-financement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2181980",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/chairs-conference-room-contemporary-2181980/"
+    }
   }
 ]
