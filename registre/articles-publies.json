@@ -24383,5 +24383,26 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/chairs-conference-room-contemporary-2181980/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ubisoft-tencent-448-millions-euros-vantage-studios-refinancement-dette",
+    "title": "Ubisoft obtient 448 millions d'euros de Tencent pour sa dette",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Ubisoft – investissement de Tencent 448 M€ (Vantage Studios) – 9/12/2026",
+    "sources": [
+      "https://siecledigital.fr/2026/12/10/en-difficulte-financiere-ubisoft-obtient-un-nouvel-investissement-de-448-millions-deuros-de-tencent/",
+      "https://next.ink/273306/ubisoft-compte-a-nouveau-sur-tencent-pour-refinancer-sa-dette/",
+      "https://www.presse-citron.net/le-geant-chinois-tencent-vole-au-secours-dubisoft-et-investit-448-millions-deuros/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ubisoft-tencent-448-millions-euros-vantage-studios-refinancement-dette.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7502317",
+      "auteur": "u_jrmjeviymr",
+      "url": "https://pixabay.com/photos/music-e-sports-gamer-man-portrait-7502317/"
+    }
   }
 ]
