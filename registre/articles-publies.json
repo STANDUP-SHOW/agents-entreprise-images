@@ -24512,5 +24512,25 @@
       "auteur": "USA-Reiseblogger",
       "url": "https://pixabay.com/photos/europe-palace-europe-flags-germany-5414752/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "databricks-genie-financial-services-agents-ia-banques-assurances",
+    "title": "Databricks lance Genie, des agents IA pour banques et assureurs",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Databricks – lancement Genie for Financial Services – 10/12/2026",
+    "sources": [
+      "SiliconANGLE;Databricks",
+      "blog;Securities.io"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/databricks-genie-financial-services-agents-ia-banques-assurances.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "284406",
+      "auteur": "youareweb",
+      "url": "https://pixabay.com/photos/banking-district-business-district-284406/"
+    }
   }
 ]
