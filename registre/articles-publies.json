@@ -24772,5 +24772,63 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-alloy-menopause-rentable.webp"
+  },
+  {
+    "type": "inspiration",
+    "slug": "inspiration-americaine-goulets-etranglement-2026-12-11",
+    "title": "5 startups américaines qui s'attaquent aux goulets d'étranglement",
+    "category_slug": "inspiration-americaine",
+    "evenement": "Inspiration américaine : startups qui débloquent les goulets d'étranglement",
+    "startups": [
+      {
+        "nom": "Slip Robotics",
+        "site": "sliprobotics.com"
+      },
+      {
+        "nom": "Amca",
+        "site": "amca.com"
+      },
+      {
+        "nom": "Ascertain",
+        "site": "ascertain.com"
+      },
+      {
+        "nom": "Setpoint",
+        "site": "setpoint.io"
+      },
+      {
+        "nom": "Lenora Health",
+        "site": "lenorahealth.com"
+      }
+    ],
+    "theme": "Startups américaines qui débloquent les goulets d'étranglement opérationnels (chargement, pièces critiques, autorisations, vérification de garanties, santé des salariés)",
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/slip-robotics-raises-60-million-160100918.html",
+      "https://hoodline.com/2026/12/atlanta-startup-slip-robotics-nabs-60m-as-its-bots-load-trucks-in-five-minutes/",
+      "https://pulse2.com/slip-robotics-raises-60-million-series-c-led-by-event-horizon-capital-to-expand-autonomous-industrial-material-handling/",
+      "https://techcrunch.com/2024/12/17/slip-robotics-snags-28m-for-its-bots-that-can-load-a-truck-in-five-minutes/",
+      "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html",
+      "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
+      "https://www.tectonicdefense.com/amca-raises-960m-series-c/",
+      "https://www.tectonicdefense.com/manufacturing-startup-amca-closes-300m-series-b/",
+      "https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/",
+      "https://finance.yahoo.com/news/ascertain-raises-10-million-series-160000320.html",
+      "https://www.businesswire.com/news/home/20220412006029/en/Northwell-Health-and-Aegis-Ventures-Launch-Ascertain-Healthcare-AI-Company-Creation-Platform-to-Improve",
+      "https://finance.yahoo.com/technology/ai/articles/setpoint-secures-330m-strategic-investment-133700190.html",
+      "https://beinsure.com/news/setpoint-secures-330mn-from-hg-expand-ai-asset-backed-finance/",
+      "https://techcrunch.com/2022/12/07/andreessen-horowitz-leads-43m-series-a-for-setpoint-which-aims-to-be-the-stripe-for-credit/",
+      "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "https://hitconsultant.net/2026/12/10/lenora-health-raises-7-5-million-edison-partners-first-party-healthcare/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": 2570237,
+      "auteur": "topserwer",
+      "url": "https://pixabay.com/photos/steel-wypa%C5%82ki-plate-metal-2570237/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-goulets-etranglement-2026-12-11.webp"
   }
 ]
