@@ -24740,5 +24740,37 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/archimedes-vascular-startup-americaine-hypertension.webp"
+  },
+  {
+    "type": "analyse",
+    "slug": "business-model-alloy-menopause-rentable",
+    "title": "Alloy : comment la ménopause en ligne devient rentable sans méga-levée",
+    "category_slug": "startups",
+    "evenement": "Analyse business model Alloy Health",
+    "startups": [
+      {
+        "nom": "Alloy Health",
+        "site": "myalloy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.forbes.com/sites/geristengel/2026/06/22/a-21-million-company-is-betting-against-the-250-million-race-in-menopause-care/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+      "https://finance.yahoo.com/news/exclusive-menopause-startup-alloy-raises-133111014.html",
+      "https://finance.yahoo.com/healthcare/articles/bettersleep-alloy-health-partner-support-133000415.html",
+      "https://www.myalloy.com/weight",
+      "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE13924.pdf"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": 257349,
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/medicine-tablets-blister-pack-257349/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-alloy-menopause-rentable.webp"
   }
 ]
