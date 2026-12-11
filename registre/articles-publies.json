@@ -24870,5 +24870,43 @@
       "url": "https://pixabay.com/photos/purchase-house-house-purchase-3113198/"
     },
     "mots": 2450
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agence-de-voyages-agent-ia-taches-devis-dossiers-assistance-voyageurs",
+    "title": "Agence de voyages : quelles tâches confier à un agent IA sans perdre le conseil ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une agence de voyages",
+    "question": "Quelles tâches une agence de voyages peut-elle confier à un agent IA sans renoncer au conseil ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.lechotouristique.com/article/sondage-2026-sur-lintelligence-artificielle-professionnels-du-voyage-quen-pensez-vous (2026) ; https://www.tourmag.com/Intelligence-artificielle-personnalisation-le-tourisme-en-2026-selon-Amadeus_a129607.html (03/12/2025)",
+    "solutions_comparees": [
+      "ChatGPT Business",
+      "Claude Team",
+      "Ezus",
+      "Mistral Vibe Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.tourmag.com/Intelligence-artificielle-personnalisation-le-tourisme-en-2026-selon-Amadeus_a129607.html",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.actu-juridique.fr/breves/droit-du-tourisme/responsabilite-de-lorganisateur-de-croisieres/",
+      "https://help.openai.com/en/articles/8792828-what-is-chatgpt-team",
+      "https://claude.com/pricing",
+      "https://www.ezus.io/fr/tarifs",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/agents/agent-de-voyage"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agence-de-voyages-agent-ia-taches-devis-dossiers-assistance-voyageurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4516107",
+      "auteur": "Edeltravel_",
+      "url": "https://pixabay.com/photos/holidays-book-online-travel-book-4516107/"
+    },
+    "mots": 2600
   }
 ]
