@@ -24562,5 +24562,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/slip-robotics-startup-americaine-chargement-camions.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "amca-startup-americaine-pieces-critiques-defense",
+    "title": "Amca : la start-up qui rachète et modernise les usines de la défense",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Amca",
+    "startups": [
+      {
+        "nom": "Amca",
+        "site": "amca.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html",
+      "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
+      "https://www.tectonicdefense.com/amca-raises-960m-series-c/",
+      "https://manufacturingdive.com/news/boeing-lockheed-supplier-amca-jai-malik-series-b-300m-factories-ai-deploy/820650"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3738903",
+      "auteur": "Ralphs_Fotos",
+      "url": "https://pixabay.com/photos/milling-cutters-metal-shavings-tool-3738903/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amca-startup-americaine-pieces-critiques-defense.webp"
   }
 ]
