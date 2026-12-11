@@ -24986,5 +24986,43 @@
       "url": "https://pixabay.com/photos/people-handyman-adult-industry-3047535/"
     },
     "mots": 2450
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-microsoft-teams-slack-messagerie-interne-pme",
+    "title": "Faire travailler un agent IA dans Teams ou Slack : comment s'y prendre dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans la messagerie interne (Microsoft Teams, Slack)",
+    "question": "Comment faire travailler un agent IA dans Microsoft Teams ou Slack dans une PME ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://www.mindstudio.ai/blog/ai-agents-slack-teams-boost-workplace-productivity ; https://slack.com/intl/fr-fr/blog/news/agent-first-workspace-slack (31/03/2026)",
+    "solutions_comparees": [
+      "Slack Business+",
+      "Microsoft 365 Copilot Business",
+      "Dust Pro",
+      "Infomaniak kChat",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://slack.com/intl/fr-fr/blog/news/agent-first-workspace-slack",
+      "https://slack.com/intl/fr-fr/pricing",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://dust.tt/home/pricing",
+      "https://www.infomaniak.com/fr/kchat",
+      "https://zeydo.fr/logiciels",
+      "https://zeydo.fr/agents/assistant-de-direction",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-microsoft-teams-slack-messagerie-interne-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2281591",
+      "auteur": "StarFlames",
+      "url": "https://pixabay.com/photos/write-help-business-men-discussion-2281591/"
+    },
+    "mots": 2500
   }
 ]
