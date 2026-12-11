@@ -24490,5 +24490,27 @@
       "auteur": "yousafbhutta",
       "url": "https://pixabay.com/photos/writing-woman-phone-desk-work-7292232/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "quality-jobs-act-ue-licenciement-algorithme-decision-humaine-ia",
+    "title": "Quality Jobs Act : l'UE veut interdire les licenciements par l'IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Commission européenne – Quality Jobs Act (licenciement décidé par un humain) – présentation 15/12/2026",
+    "sources": [
+      "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+      "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/",
+      "https://eutoday.net/eu-quality-jobs-act-artificial-intelligence-algorithmic-dismissals/",
+      "https://www.unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/quality-jobs-act-ue-licenciement-algorithme-decision-humaine-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5414752",
+      "auteur": "USA-Reiseblogger",
+      "url": "https://pixabay.com/photos/europe-palace-europe-flags-germany-5414752/"
+    }
   }
 ]
