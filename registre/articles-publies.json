@@ -24652,5 +24652,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/alloy-startup-americaine-menopause-en-ligne.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "lenora-health-startup-americaine-sante-salaries",
+    "title": "Lenora Health : la santé des salariés gérée et payée aux économies",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Lenora Health",
+    "startups": [
+      {
+        "nom": "Lenora Health",
+        "site": "lenorahealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "https://hitconsultant.net/2026/12/10/lenora-health-raises-7-5-million-edison-partners-first-party-healthcare/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4925683",
+      "auteur": "MULTIMEDIOSDS",
+      "url": "https://pixabay.com/photos/woman-executive-professional-4925683/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lenora-health-startup-americaine-sante-salaries.webp"
   }
 ]
