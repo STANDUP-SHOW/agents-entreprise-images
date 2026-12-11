@@ -24426,5 +24426,26 @@
       "auteur": "markusspiske",
       "url": "https://pixabay.com/photos/code-programming-computer-data-1486361/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "conduct-leve-100-millions-dollars-valorisation-1-35-milliard-erp-sap-ia",
+    "title": "Conduct lève 100 millions de dollars pour moderniser les ERP par l'IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Conduct – série B – 100 M$ à 1,35 Md$ (ICONIQ) – 10/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+      "https://finance.yahoo.com/technology/ai/articles/palantir-alums-hit-1-35b-130000478.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/conduct-leve-100-millions-dollars-valorisation-1-35-milliard-erp-sap-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4941342",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-teamwork-4941342/"
+    }
   }
 ]
