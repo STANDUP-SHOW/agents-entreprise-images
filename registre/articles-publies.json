@@ -24681,5 +24681,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lenora-health-startup-americaine-sante-salaries.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "setpoint-startup-americaine-financement-adosse-actifs",
+    "title": "Setpoint : le logiciel texan qui vérifie les garanties des prêteurs",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Setpoint",
+    "startups": [
+      {
+        "nom": "Setpoint",
+        "site": "setpoint.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/setpoint-secures-330m-strategic-investment-133700190.html",
+      "https://beinsure.com/news/setpoint-secures-330mn-from-hg-expand-ai-asset-backed-finance/",
+      "https://techcrunch.com/2022/12/07/andreessen-horowitz-leads-43m-series-a-for-setpoint-which-aims-to-be-the-stripe-for-credit/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4092613",
+      "auteur": "micaelabustamantefg",
+      "url": "https://pixabay.com/photos/office-work-desk-meeting-pen-blog-4092613/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/setpoint-startup-americaine-financement-adosse-actifs.webp"
   }
 ]
