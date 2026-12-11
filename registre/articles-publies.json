@@ -24908,5 +24908,44 @@
       "url": "https://pixabay.com/photos/holidays-book-online-travel-book-4516107/"
     },
     "mots": 2600
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "donnees-hebergees-europe-chatgpt-claude-copilot-residence-suffit-pme",
+    "title": "Données hébergées en Europe : l'option des IA américaines suffit-elle à une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : résidence des données en Europe chez OpenAI, Anthropic, Microsoft (Claude dans l'EU Data Boundary le 09/12/2026)",
+    "question": "L'option « données hébergées en Europe » des IA américaines suffit-elle à une PME, ou faut-il passer à l'hybride ou au local ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://learn.microsoft.com/en-sg/answers/questions/5867930/timeline-for-claude-in-microsoft-foundry-to-run-on (2026) ; https://sonomos.ai/blog/claude-eu-data-residency-2026/ (09/2026)",
+    "solutions_comparees": [
+      "OpenAI ChatGPT / API",
+      "Microsoft 365 Copilot",
+      "Anthropic Claude",
+      "Mistral AI",
+      "OVHcloud AI Endpoints",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://learn.microsoft.com/en-us/copilot/microsoft-365/connect-to-ai-subprocessor",
+      "https://learn.microsoft.com/fr-fr/privacy/eudb/eu-data-boundary-learn",
+      "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "https://openai.com/index/introducing-data-residency-in-europe/",
+      "https://claude.com/regional-compliance",
+      "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/",
+      "https://zeydo.fr/local-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/donnees-hebergees-europe-chatgpt-claude-copilot-residence-suffit-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "915569",
+      "auteur": "chrisci",
+      "url": "https://pixabay.com/photos/network-equipment-hardware-internet-915569/"
+    },
+    "mots": 2550
   }
 ]
