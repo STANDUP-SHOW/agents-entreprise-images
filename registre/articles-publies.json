@@ -24468,5 +24468,27 @@
       "auteur": "andresruiz",
       "url": "https://pixabay.com/photos/phone-office-work-out-of-office-2386192/"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-1",
+    "slug": "claude-duet-agent-ia-proactif-150-pays-europe-pas-encore-disponible",
+    "title": "Claude Duet sort de préversion dans 150 pays, mais pas en Europe",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – Claude Duet sort de préversion, 150 pays hors EEE – 10/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/",
+      "https://cryptobriefing.com/stripe-tools-anthropic-claude-duet/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/claude-duet-agent-ia-proactif-150-pays-europe-pas-encore-disponible.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7292232",
+      "auteur": "yousafbhutta",
+      "url": "https://pixabay.com/photos/writing-woman-phone-desk-work-7292232/"
+    }
   }
 ]
