@@ -24710,5 +24710,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/setpoint-startup-americaine-financement-adosse-actifs.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "archimedes-vascular-startup-americaine-hypertension",
+    "title": "Archimedes Vascular : un implant californien contre l'hypertension",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Archimedes Vascular",
+    "startups": [
+      {
+        "nom": "Archimedes Vascular",
+        "site": "archimedesvascular.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/archimedes-vascular-secures-16-million-130000084.html",
+      "https://www.medicaldesignandoutsourcing.com/archimedes-vascular-barostent-neuromodulation-hypertension-ray-cohen/",
+      "https://www.massdevice.com/archimedes-vascular-raises-16m-in-series-b-for-first-of-its-kind-endovascular-implant/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2030261",
+      "auteur": "Kost9n4",
+      "url": "https://pixabay.com/photos/analysis-biochemistry-biologist-2030261/"
+    },
+    "date": "2026-12-11",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/archimedes-vascular-startup-americaine-hypertension.webp"
   }
 ]
