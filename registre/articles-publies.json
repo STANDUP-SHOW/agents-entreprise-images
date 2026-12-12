@@ -25560,5 +25560,58 @@
       "auteur": "lawrence_monk",
       "url": "https://pixabay.com/photos/website-code-html-coding-647013/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-economie-physique-2026-12-12",
+    "title": "5 startups américaines qui modernisent l'économie physique à suivre",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : économie physique",
+    "startups": [
+      {
+        "nom": "Mojave",
+        "site": "mojavehvac.com"
+      },
+      {
+        "nom": "Branch Energy",
+        "site": "branchenergy.com"
+      },
+      {
+        "nom": "Harmoni",
+        "site": "harmoni.io"
+      },
+      {
+        "nom": "Mesa Quantum",
+        "site": "mesaquantum.com"
+      },
+      {
+        "nom": "Piston",
+        "site": "piston.com"
+      }
+    ],
+    "theme": "Startups américaines qui modernisent l'économie physique existante (bâtiments, énergie, usines, navigation, carburant)",
+    "sources": [
+      "https://pulse2.com/mojave-raises-19-million-series-b/",
+      "https://www.facilitiesdive.com/news/19m-fundraise-highlights-desiccant-hvac-potential-mojave-systems/833243/",
+      "https://pv-magazine-usa.com/2026/09/16/branch-energy-raises-33-million-for-grid-in-a-box-batteries-to-bypass-years-long-data-center-queue/",
+      "https://mercomindia.com/branch-energy-raises-33million-expand-distributed-battery-storage",
+      "https://dealroom.co/news/149702-harmoni-raises-10m-to-retrofit-americas-old-factories-with-ai/",
+      "https://pulse2.com/harmoni-raises-10-million-series-a-to-scale-ai-factory-orchestration-platform/",
+      "https://quantumcomputingreport.com/mesa-quantum-raises-11-8m-to-scale-chip-scale-quantum-sensors-and-alternative-pnt-infrastructure/",
+      "https://tectonicdefense.com/exclusive-quantum-sensing-startup-mesa-quantum-raises-11-8m",
+      "https://www.freightwaves.com/news/piston-raises-15m-to-expand-cardless-fuel-payments-network",
+      "https://fintech.global/2026/09/10/piston-raises-15m-to-scale-cardless-fuel-payments/",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-28-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-economie-physique-2026-12-12.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2819147",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/welding-welder-work-machine-2819147/"
+    }
   }
 ]
