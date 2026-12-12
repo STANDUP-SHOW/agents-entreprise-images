@@ -25613,5 +25613,42 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/welding-welder-work-machine-2819147/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "entreprise-proprete-nettoyage-agent-ia-taches-devis-planning-remplacements",
+    "title": "Entreprise de propreté : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une entreprise de propreté (devis, remplacements, contrôle qualité, recrutement)",
+    "question": "Quelles tâches une entreprise de propreté peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://monde-proprete.com/sites/default/files/2025-03/infographie-IA-.pdf",
+    "solutions_comparees": [
+      "Housecall Pro",
+      "ChatGPT Business",
+      "PROPRET",
+      "Organilog",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://monde-proprete.com/sites/default/files/2025-03/infographie-IA-.pdf",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F990",
+      "https://www.housecallpro.com/pricing/",
+      "https://openai.com/business/chatgpt-pricing/",
+      "https://www.propret.fr/tarifs",
+      "https://www.organilog.com/mentions-legales/",
+      "https://zeydo.fr/catalogue",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/entreprise-proprete-nettoyage-agent-ia-taches-devis-planning-remplacements.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8660309",
+      "auteur": "renkilde",
+      "url": "https://pixabay.com/photos/cleaning-office-desk-wiping-8660309/"
+    }
   }
 ]
