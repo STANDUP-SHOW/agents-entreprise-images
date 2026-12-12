@@ -25688,5 +25688,42 @@
       "auteur": "Anyusha",
       "url": "https://pixabay.com/photos/heap-paper-side-note-3324375/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "entreprise-paysage-jardinage-agent-ia-taches-devis-meteo-tournees",
+    "title": "Entreprise de paysage : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une entreprise de paysage et de jardinage (devis, météo, tournées, suivi des plantations, recrutement saisonnier)",
+    "question": "Quelles tâches une entreprise de paysage ou de jardinage peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.yourgreenpal.com/blog/ai-in-landscaping-why-83-of-pros-haven-t-adopted-it-yet",
+    "solutions_comparees": [
+      "Aspire",
+      "ChatGPT Business",
+      "DATAflor",
+      "Obat",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.yourgreenpal.com/blog/ai-in-landscaping-why-83-of-pros-haven-t-adopted-it-yet",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12",
+      "https://www.youraspire.com/aspire-plans",
+      "https://openai.com/business/chatgpt-pricing/",
+      "https://www.dataflor.de/",
+      "https://www.obat.fr/tarifs",
+      "https://zeydo.fr/catalogue",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/entreprise-paysage-jardinage-agent-ia-taches-devis-meteo-tournees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3623282",
+      "auteur": "GermansLat",
+      "url": "https://pixabay.com/photos/summer-garden-flowers-gardener-3623282/"
+    }
   }
 ]
