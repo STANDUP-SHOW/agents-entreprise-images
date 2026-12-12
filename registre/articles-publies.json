@@ -25179,5 +25179,27 @@
       "url": "https://pixabay.com/photos/computer-cyber-investigation-3028682/"
     },
     "mots": 1529
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-model-7-risque-automatisation-recherche-ia-agents-entreprises",
+    "title": "Anthropic Model 7 : l'IA qui accélère sa propre recherche inquiète",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – rapports de risque Model 7 (seuil R&D automatisée, risque « incertain ») – 10/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+      "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk",
+      "https://www.unite.ai/anthropic-reclassifies-model-7s-automated-r-and-d-risk-as-uncertain/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-model-7-risque-automatisation-recherche-ia-agents-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1124585",
+      "auteur": "Peggy_Marco",
+      "url": "https://pixabay.com/photos/camera-monitoring-security-1124585/"
+    },
+    "mots": 1564
   }
 ]
