@@ -25763,5 +25763,45 @@
       "auteur": "kalhh",
       "url": "https://pixabay.com/photos/hand-hearing-aid-hearing-loss-287292/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "client-exiger-humain-pas-ia-service-client-pme-droit",
+    "title": "Un client peut-il exiger de parler à un humain plutôt qu’à l’agent IA d’une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : droit du client à un interlocuteur humain face à l'agent IA (RGPD art. 22, AI Act, étude Hostinger)",
+    "question": "Un client peut-il exiger de parler à un humain plutôt qu'à l'agent IA d'une PME ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://siecledigital.fr/2026/08/04/9-francais-sur-10-veulent-savoir-sils-parlent-a-une-ia-ou-a-un-humain-selon-cette-etude/",
+    "solutions_comparees": [
+      "Fin (Intercom)",
+      "Zendesk",
+      "Crisp",
+      "Zaion",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://siecledigital.fr/2026/08/04/9-francais-sur-10-veulent-savoir-sils-parlent-a-une-ia-ou-a-un-humain-selon-cette-etude/",
+      "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article22",
+      "https://fin.ai/pricing",
+      "https://www.intercom.com/legal/privacy",
+      "https://www.zendesk.fr/pricing/",
+      "https://crisp.chat/fr/pricing/",
+      "https://www.zaion.ai/mentions-legales/",
+      "https://zeydo.fr/support-center",
+      "https://zeydo.fr/standard-telephonique",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/client-exiger-humain-pas-ia-service-client-pme-droit.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": 707889,
+      "auteur": "ronaldo",
+      "url": "https://pixabay.com/photos/headset-phone-mic-707889/"
+    }
   }
 ]
