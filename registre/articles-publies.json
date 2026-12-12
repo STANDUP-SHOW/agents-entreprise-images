@@ -25529,5 +25529,36 @@
       "auteur": "tunechick83",
       "url": "https://pixabay.com/photos/drawing-comic-artist-digital-2228403/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-firecrawl-donnees-web-agents-ia",
+    "title": "Business model de Firecrawl : vendre le web en crédits aux agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Firecrawl",
+    "startups": [
+      {
+        "nom": "Firecrawl",
+        "site": "firecrawl.dev"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.firecrawl.dev/pricing",
+      "https://dealroom.co/news/155341-firecrawl-raises-75m-series-b-to-build-a-knowledge-library-for-ai-agents/",
+      "https://siliconangle.com/2025/08/19/firecrawl-raises-14-5m-grow-ai-ready-web-data-infrastructure/",
+      "https://natlawreview.com/press-releases/firecrawl-announces-145-million-series-funding-put-web-data-tap-ai-agents",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-28-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-firecrawl-donnees-web-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "647013",
+      "auteur": "lawrence_monk",
+      "url": "https://pixabay.com/photos/website-code-html-coding-647013/"
+    }
   }
 ]
