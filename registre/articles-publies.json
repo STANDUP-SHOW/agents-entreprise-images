@@ -25046,5 +25046,27 @@
       "url": "https://pixabay.com/photos/particle-accelerator-gsi-1903637/"
     },
     "mots": 1683
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lemlist-valorisee-270-millions-dollars-cession-secondaire-sans-levee-de-fonds",
+    "title": "Lemlist valorisée 270 millions de dollars sans jamais lever de fonds",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Lemlist – cession secondaire 90 M$ (Noteus Partners) – valorisation 270 M$ – 10/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/lemlist-self-funded-sales-platform-070000220.html",
+      "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
+      "https://www.linformatique.org/lemlist-valorisation-270-millions-dollars-sans-levee-fonds/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lemlist-valorisee-270-millions-dollars-cession-secondaire-sans-levee-de-fonds.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4991094",
+      "auteur": "barbaracascao",
+      "url": "https://pixabay.com/photos/city-window-architecture-urban-4991094/"
+    },
+    "mots": 1591
   }
 ]
