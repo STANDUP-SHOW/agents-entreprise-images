@@ -25135,5 +25135,27 @@
       "url": "https://pixabay.com/photos/class-practice-retractable-shelves-1227100/"
     },
     "mots": 1544
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "blynt-leve-6-millions-dollars-agents-vocaux-ia-modeles-metier-daphni",
+    "title": "Blynt lève 6 millions de dollars pour fiabiliser les agents vocaux IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Blynt – pré-amorçage – 6 M$ (5,5-5,6 M€) mené par Daphni – 09/12/2026",
+    "sources": [
+      "https://www.blynt.ai/press",
+      "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114",
+      "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/blynt-leve-6-millions-dollars-agents-vocaux-ia-modeles-metier-daphni.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "338481",
+      "auteur": "TheAngryTeddy",
+      "url": "https://pixabay.com/photos/microphone-audio-recording-podcast-338481/"
+    },
+    "mots": 1553
   }
 ]
