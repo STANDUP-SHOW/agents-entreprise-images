@@ -25201,5 +25201,28 @@
       "url": "https://pixabay.com/photos/camera-monitoring-security-1124585/"
     },
     "mots": 1564
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "adobe-photoshop-acrobat-meta-muse-copilot-claude-agents-ia-connecteurs",
+    "title": "Adobe met Photoshop et Acrobat dans Muse, Copilot et Claude",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Adobe for Muse (Meta) + connecteurs Copilot Cowork et Claude élargis, 10/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/adobe-for-muse-copilot-claude-connectors",
+      "https://www.unite.ai/adobe-brings-creative-and-document-tools-to-metas-muse-ai-agent/",
+      "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/",
+      "https://siliconangle.com/2026/12/09/adobes-stock-tumbles-on-weak-outlook-and-rising-concerns-itll-become-the-first-victim-of-the-saaspocalypse/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/adobe-photoshop-acrobat-meta-muse-copilot-claude-agents-ia-connecteurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2707653",
+      "auteur": "alexx-ego",
+      "url": "https://pixabay.com/photos/image-editing-photoshop-2707653/"
+    },
+    "mots": 1810
   }
 ]
