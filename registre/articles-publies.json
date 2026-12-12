@@ -25113,5 +25113,27 @@
       "url": "https://pixabay.com/photos/machine-tubes-blue-pipes-factory-495376/"
     },
     "mots": 1569
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "zainar-leve-190-millions-dollars-localisation-robots-reseaux-5g-wifi",
+    "title": "ZaiNar lève 190 millions de dollars pour localiser les robots en 5G",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "ZaiNar – série A2 – 190 M$ – valorisation 3,5 Md$ (Steve Jurvetson, IfMagic Ventures) – 10/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
+      "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+      "https://pulse2.com/zainar-raises-190-million-series-a2-at-3-5-billion-valuation-to-build-spatial-intelligence-infrastructure-for-physical-ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zainar-leve-190-millions-dollars-localisation-robots-reseaux-5g-wifi.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1227100",
+      "auteur": "aniset",
+      "url": "https://pixabay.com/photos/class-practice-retractable-shelves-1227100/"
+    },
+    "mots": 1544
   }
 ]
