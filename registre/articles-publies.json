@@ -25725,5 +25725,43 @@
       "auteur": "GermansLat",
       "url": "https://pixabay.com/photos/summer-garden-flowers-gardener-3623282/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "salarie-situation-handicap-ia-amenagement-poste-pme-agefiph",
+    "title": "Salarié en situation de handicap : l’IA peut-elle aider à aménager son poste ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : IA et aménagement du poste d'un salarié en situation de handicap (Agefiph, OETH)",
+    "question": "L'IA peut-elle aider une PME à aménager le poste d'un salarié en situation de handicap ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://innovation.agefiph.fr/sites/handinnov/files/medias/fichiers/2026-07/Note_IA_Agefiph%20-%20210526_v3.pdf",
+    "solutions_comparees": [
+      "Otter.ai",
+      "ChatGPT Business",
+      "Rogervoice",
+      "Le Chat (Mistral AI)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://innovation.agefiph.fr/sites/handinnov/files/medias/fichiers/2026-07/Note_IA_Agefiph%20-%20210526_v3.pdf",
+      "https://www.monparcourshandicap.gouv.fr/glossaire/oeth",
+      "https://www.bemyeyes.com/terms-of-service/",
+      "https://otter.ai/pricing",
+      "https://openai.com/business/chatgpt-pricing/",
+      "https://rogervoice.com/fr/politique-de-confidentialite/",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/workforce",
+      "https://zeydo.fr/standard-telephonique"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salarie-situation-handicap-ia-amenagement-poste-pme-agefiph.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "287292",
+      "auteur": "kalhh",
+      "url": "https://pixabay.com/photos/hand-hearing-aid-hearing-loss-287292/"
+    }
   }
 ]
