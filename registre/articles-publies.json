@@ -25024,5 +25024,27 @@
       "url": "https://pixabay.com/photos/write-help-business-men-discussion-2281591/"
     },
     "mots": 2500
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "proqcima-alice-bob-quandela-quobly-retenus-pasqal-c12-ecartes",
+    "title": "Proqcima : Alice & Bob, Quandela et Quobly retenus, Pasqal écarté",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Proqcima phase 2 – Alice & Bob, Quandela, Quobly retenus (36 M€ chacun), Pasqal et C12 écartés – 11/12/2026",
+    "sources": [
+      "https://www.notretemps.com/depeches/trois-entreprises-selectionnees-par-la-france-pour-developper-un-ordinateur-quantique-144778",
+      "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/",
+      "https://www.latribune.fr/article/defense-aerospatiale/defense/4448777007598914/quantique-de-defense-le-trio-alice-bob-quandela-et-quobly-reste-dans-larene"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/proqcima-alice-bob-quandela-quobly-retenus-pasqal-c12-ecartes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1903637",
+      "auteur": "AchimWeidner",
+      "url": "https://pixabay.com/photos/particle-accelerator-gsi-1903637/"
+    },
+    "mots": 1683
   }
 ]
