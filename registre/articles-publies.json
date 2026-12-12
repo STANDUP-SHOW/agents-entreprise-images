@@ -25224,5 +25224,35 @@
       "url": "https://pixabay.com/photos/image-editing-photoshop-2707653/"
     },
     "mots": 1810
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "astrocade-startup-americaine-creation-jeux-video-ia",
+    "title": "Astrocade : la start-up californienne qui crée des jeux vidéo par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Astrocade",
+    "startups": [
+      {
+        "nom": "Astrocade",
+        "site": "astrocade.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/astrocade-raises-60-million-series-b-1-co-led-by-sequoia-and-peak-xv-as-monthly-users-reach-15-million/",
+      "https://www.thesaasnews.com/news/astrocade-raises-60m-series-b-1/",
+      "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
+      "https://fortune.com/2026/05/05/astrocade-raises-56-million-series-b-sequoia-video-games-platform-ali-amir-sadeghian/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/astrocade-startup-americaine-creation-jeux-video-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5571759",
+      "auteur": "Surprising_Media",
+      "url": "https://pixabay.com/photos/girls-young-phones-fountain-jets-5571759/"
+    }
   }
 ]
