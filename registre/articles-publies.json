@@ -25376,5 +25376,36 @@
       "auteur": "SwidaAlba",
       "url": "https://pixabay.com/photos/black-and-white-work-sign-hand-3436120/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mesa-quantum-startup-americaine-capteurs-quantiques",
+    "title": "Mesa Quantum : des horloges atomiques sur puce pour se passer du GPS",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mesa Quantum",
+    "startups": [
+      {
+        "nom": "Mesa Quantum",
+        "site": "mesaquantum.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://quantumcomputingreport.com/mesa-quantum-raises-11-8m-to-scale-chip-scale-quantum-sensors-and-alternative-pnt-infrastructure/",
+      "https://tectonicdefense.com/exclusive-quantum-sensing-startup-mesa-quantum-raises-11-8m",
+      "https://secure.businesswire.com/news/home/20260924055614/en/Mesa-Quantum-Raises-Oversubscribed-%2411.8-Million-Round-to-End-Dependence-on-Fragile-GPS",
+      "https://www.colorado.edu/venturepartners/2025/03/10/internal-news/alum-sristy-agrawal-leads-cu-boulder-startup-mesa-quantum-success",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-28-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mesa-quantum-startup-americaine-capteurs-quantiques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5423760",
+      "auteur": "nanoslavic",
+      "url": "https://pixabay.com/photos/mother-board-electronics-computer-5423760/"
+    }
   }
 ]
