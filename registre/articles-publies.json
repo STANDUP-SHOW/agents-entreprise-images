@@ -25315,5 +25315,35 @@
       "auteur": "hpgruesen",
       "url": "https://pixabay.com/photos/hall-roof-ventilation-2560454/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "flai-startup-americaine-ia-concessions-automobiles",
+    "title": "Flai : l'agent d'IA qui prend les rendez-vous des concessions auto",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Flai",
+    "startups": [
+      {
+        "nom": "Flai",
+        "site": "useflai.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/10/06/flais-ai-dealership-software-is-booking-50000-appointments-per-month/",
+      "https://dealroom.co/news/160361-flai-lands-27m-series-a-as-ai-dealership-software-books-50-000-appointme/",
+      "https://techcrunch.com/2025/10/03/flai-is-the-latest-startup-bringing-ai-to-car-dealerships/",
+      "https://www.ycombinator.com/companies/flai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/flai-startup-americaine-ia-concessions-automobiles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "791390",
+      "auteur": "kaboompics",
+      "url": "https://pixabay.com/photos/key-car-key-hand-man-boy-guy-791390/"
+    }
   }
 ]
