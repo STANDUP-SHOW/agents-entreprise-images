@@ -25284,5 +25284,36 @@
       "auteur": "JirkaF",
       "url": "https://pixabay.com/photos/gas-station-fuel-refueling-oil-727162/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mojave-startup-americaine-climatisation-dessiccant",
+    "title": "Mojave : la start-up qui réinvente la climatisation par l'humidité",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mojave Energy Systems",
+    "startups": [
+      {
+        "nom": "Mojave Energy Systems",
+        "site": "mojavehvac.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/mojave-raises-19-million-series-b/",
+      "https://www.facilitiesdive.com/news/19m-fundraise-highlights-desiccant-hvac-potential-mojave-systems/833243/",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-28-26/",
+      "https://prnewswire.com/news-releases/mojave-announces-plans-to-manufacture-in-south-carolina-301967175.html",
+      "https://prnewswire.com/news-releases/mojave-launches-sales-partner-program-in-southeastern-us-302000675.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mojave-startup-americaine-climatisation-dessiccant.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2560454",
+      "auteur": "hpgruesen",
+      "url": "https://pixabay.com/photos/hall-roof-ventilation-2560454/"
+    }
   }
 ]
