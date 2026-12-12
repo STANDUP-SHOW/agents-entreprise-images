@@ -25254,5 +25254,35 @@
       "auteur": "Surprising_Media",
       "url": "https://pixabay.com/photos/girls-young-phones-fountain-jets-5571759/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "piston-startup-americaine-paiement-carburant-flottes",
+    "title": "Piston : la fintech qui supprime la carte carburant des transporteurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Piston",
+    "startups": [
+      {
+        "nom": "Piston",
+        "site": "piston.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.freightwaves.com/news/piston-raises-15m-to-expand-cardless-fuel-payments-network",
+      "https://fintech.global/2026/09/10/piston-raises-15m-to-scale-cardless-fuel-payments/",
+      "https://yourstory.com/2026/09/piston-raises-15-million-in-series-a-led-by-fpv-ventures",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-14-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/piston-startup-americaine-paiement-carburant-flottes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "727162",
+      "auteur": "JirkaF",
+      "url": "https://pixabay.com/photos/gas-station-fuel-refueling-oil-727162/"
+    }
   }
 ]
