@@ -25345,5 +25345,36 @@
       "auteur": "kaboompics",
       "url": "https://pixabay.com/photos/key-car-key-hand-man-boy-guy-791390/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "comp-ai-startup-americaine-conformite-soc-2",
+    "title": "Comp AI : les agents d'IA qui préparent la conformité SOC 2 des PME",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Comp AI",
+    "startups": [
+      {
+        "nom": "Comp AI",
+        "site": "trycomp.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/09/17/comp-ai-sets-eyes-on-a-continiously-agentic-future-for-security-and-complaince/",
+      "https://www.msspalert.com/brief/comp-ai-raises-34-million-to-advance-ai-powered-compliance-software",
+      "https://dealroom.co/news/151545-comp-ai-raises-34m-series-a-to-automate-security-and-compliance/",
+      "https://www.businesswire.com/news/home/20261209465049/en/Comp-AI-Accelerates-Growth-with-Executive-Leadership-Appointments-and-U.S.-Expansion",
+      "https://www.trycomp.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/comp-ai-startup-americaine-conformite-soc-2.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3436120",
+      "auteur": "SwidaAlba",
+      "url": "https://pixabay.com/photos/black-and-white-work-sign-hand-3436120/"
+    }
   }
 ]
