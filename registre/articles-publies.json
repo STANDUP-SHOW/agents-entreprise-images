@@ -25499,5 +25499,35 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/tube-bender-work-machine-technology-2819137/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "melius-startup-americaine-agents-ia-creation",
+    "title": "Melius : des agents d'IA pour les équipes créatives",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Melius",
+    "startups": [
+      {
+        "nom": "Melius",
+        "site": "melius.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/?p=3174722",
+      "https://dealroom.co/news/160391-melius-lands-20m-series-a-for-its-ai-agents-lab-for-creative-teams/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-12-26/",
+      "https://www.melius.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/melius-startup-americaine-agents-ia-creation.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2228403",
+      "auteur": "tunechick83",
+      "url": "https://pixabay.com/photos/drawing-comic-artist-digital-2228403/"
+    }
   }
 ]
