@@ -25650,5 +25650,43 @@
       "auteur": "renkilde",
       "url": "https://pixabay.com/photos/cleaning-office-desk-wiping-8660309/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "documents-papier-scannes-ocr-ia-locale-ou-cloud-pme",
+    "title": "Documents scannés : faut-il les faire lire par une IA locale ou dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : lecture des documents papier scannés (OCR) par IA, en local, hybride ou cloud",
+    "question": "Faut-il faire lire ses documents papier scannés par une IA locale ou dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.journaldunet.com/solutions/dsi/1495685-entreprises-comment-aborder-la-numerisation-des-petites-et-moyennes-structures/",
+    "solutions_comparees": [
+      "Azure AI Document Intelligence",
+      "Amazon Textract",
+      "Mistral OCR",
+      "Yooz",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+      "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/",
+      "https://aws.amazon.com/textract/pricing/",
+      "https://mistral.ai/fr/news/mistral-ocr-3/",
+      "https://docling-project.github.io/docling/",
+      "https://www.getyooz.com/fr/tarifs",
+      "https://zeydo.fr/agents/operateur-de-saisie",
+      "https://zeydo.fr/agents/operateur-de-saisie-comptable",
+      "https://zeydo.fr/faq"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/documents-papier-scannes-ocr-ia-locale-ou-cloud-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3324375",
+      "auteur": "Anyusha",
+      "url": "https://pixabay.com/photos/heap-paper-side-note-3324375/"
+    }
   }
 ]
