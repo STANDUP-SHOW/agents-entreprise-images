@@ -25157,5 +25157,27 @@
       "url": "https://pixabay.com/photos/microphone-audio-recording-podcast-338481/"
     },
     "mots": 1553
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gpt-6-3-astra-openai-mode-persistant-agents-ia-entreprises",
+    "title": "GPT-6.3 Astra : OpenAI lance un mode persistant pour ses agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – lancement de GPT-6.3 Astra (audio/vidéo natifs, mode persistant) – 11/12/2026",
+    "sources": [
+      "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gpt-6-3-astra-openai-mode-persistant-agents-ia-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3028682",
+      "auteur": "rgaymon",
+      "url": "https://pixabay.com/photos/computer-cyber-investigation-3028682/"
+    },
+    "mots": 1529
   }
 ]
