@@ -25437,5 +25437,37 @@
       "auteur": "Maximilianovich",
       "url": "https://pixabay.com/photos/doctor-patient-consultation-5710153/"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "branch-energy-startup-americaine-batteries-batiments",
+    "title": "Branch Energy : des batteries gratuites chez les entreprises",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Branch Energy",
+    "startups": [
+      {
+        "nom": "Branch Energy",
+        "site": "branchenergy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pv-magazine-usa.com/2026/09/16/branch-energy-raises-33-million-for-grid-in-a-box-batteries-to-bypass-years-long-data-center-queue/",
+      "https://www.axios.com/pro/climate-deals/2026/09/15/branch-energy-33m-series-b",
+      "https://mercomindia.com/branch-energy-raises-33million-expand-distributed-battery-storage",
+      "https://www.goodwinlaw.com/en/news-and-events/news/2026/09/announcements-technology-goodwin-advises-branch-energy-33-million-series-b",
+      "https://houston.innovationmap.com/branch-energy-series-a-prelude-ventures-2668931615.html",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/branch-energy-startup-americaine-batteries-batiments.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4485701",
+      "auteur": "rauschenberger",
+      "url": "https://pixabay.com/photos/sunset-factory-electric-4485701/"
+    }
   }
 ]
