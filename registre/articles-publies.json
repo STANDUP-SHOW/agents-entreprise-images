@@ -25090,5 +25090,28 @@
       "url": "https://pixabay.com/photos/microphone-active-to-speak-704255/"
     },
     "mots": 1557
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "karman-industries-leve-320-millions-dollars-refroidissement-data-centers-ia",
+    "title": "Karman lève 320 millions de dollars pour refroidir les data centers IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Karman Industries – série B – 320 M$ – valorisation 1,6 Md$ (Interlagos, Riot Ventures, Google, Microsoft, Vertiv) – 11/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/",
+      "https://www.unite.ai/karman-industries-raises-320m-series-b-at-1-6b-valuation-to-scale-hpus/",
+      "https://www.securities.io/karman-secures-320m-series-b-at-1-6b-post-money-valuation/",
+      "https://finance.yahoo.com/technology/articles/data-center-cooling-startup-karman-140358689.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/karman-industries-leve-320-millions-dollars-refroidissement-data-centers-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "495376",
+      "auteur": "Martinelle",
+      "url": "https://pixabay.com/photos/machine-tubes-blue-pipes-factory-495376/"
+    },
+    "mots": 1569
   }
 ]
