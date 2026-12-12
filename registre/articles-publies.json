@@ -25068,5 +25068,27 @@
       "url": "https://pixabay.com/photos/city-window-architecture-urban-4991094/"
     },
     "mots": 1591
+  },
+  {
+    "date": "2026-12-12",
+    "routine": "redacteur-quotidien-1",
+    "slug": "macron-europe-faire-bloc-mistral-ai-bien-public-europeen-ecole-de-guerre",
+    "title": "Macron veut que l'Europe fasse bloc derrière Mistral AI dans l'IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Discours d'Emmanuel Macron à l'École de guerre – Mistral AI « bien public européen » – 10/12/2026",
+    "sources": [
+      "https://www.bfmtv.com/tech/intelligence-artificielle/si-nous-ne-voulons-pas-perdre-la-bataille-de-la-frontiere-il-faut-faire-bloc-sur-cet-acteur-de-reference-emmanuel-macron-appelle-a-soutenir-mistral-ai-pour-que-l-europe-reste-dans-la-course-face-aux-modeles-chinois-et-americains_AD-202612100636.html",
+      "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
+      "https://french.news.cn/20261210/7906afd4711643e1b7fe40324b3ee796/c.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/macron-europe-faire-bloc-mistral-ai-bien-public-europeen-ecole-de-guerre.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "704255",
+      "auteur": "fill",
+      "url": "https://pixabay.com/photos/microphone-active-to-speak-704255/"
+    },
+    "mots": 1557
   }
 ]
