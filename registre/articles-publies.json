@@ -26055,5 +26055,35 @@
       "auteur": "tookapic",
       "url": "https://pixabay.com/photos/dictionary-online-technology-932327/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "atomic-startup-americaine-planification-supply-chain",
+    "title": "Atomic : d'anciens de Tesla confient la gestion des stocks à l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Atomic (supply chain)",
+    "startups": [
+      {
+        "nom": "Atomic",
+        "site": "atomic.supply"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/09/29/ex-tesla-team-raises-12-5m-to-put-supply-chains-on-autopilot/",
+      "https://dealroom.co/news/157558-ex-tesla-planners-raise-13m-for-supply-chain-ai-startup-atomic/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-5-26/",
+      "https://portfolio.joinef.com/companies/flowlity"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/atomic-startup-americaine-planification-supply-chain.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2222002",
+      "auteur": "jmklatte",
+      "url": "https://pixabay.com/photos/warehouse-seed-industry-2222002/"
+    }
   }
 ]
