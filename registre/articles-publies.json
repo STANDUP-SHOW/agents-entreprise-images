@@ -25910,5 +25910,27 @@
       "auteur": "Couleur",
       "url": "https://pixabay.com/photos/potatoes-vegetable-food-harvest-1585060/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "rematiq-leve-23-millions-dollars-agents-ia-conformite-reglementaire-medtech",
+    "title": "REMATIQ lève 23 millions de dollars pour la conformité des medtechs",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "REMATIQ – série A – 23 M$ (Acton Capital, Karma Ventures) – 10/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/rematiq-raises-23-million-series-130000382.html",
+      "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/",
+      "https://pulse2.com/rematiq-raises-23-million-series-a-to-expand-ai-powered-regulatory-compliance-platform-for-life-sciences/",
+      "https://www.thesaasnews.com/news/rematiq-raises-23m-series-a/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rematiq-leve-23-millions-dollars-agents-ia-conformite-reglementaire-medtech.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "217041",
+      "auteur": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/laboratory-apparatus-equipment-217041/"
+    }
   }
 ]
