@@ -26026,5 +26026,34 @@
       "auteur": "sergeitokmakov",
       "url": "https://pixabay.com/photos/stock-market-island-gains-6695482/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "code-metal-startup-americaine-traduction-code-defense",
+    "title": "Code Metal : l'IA de Boston qui modernise le code des armées",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Code Metal",
+    "startups": [
+      {
+        "nom": "Code Metal",
+        "site": "codemetal.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/08/14/code-metal-lands-80-million-defense-tech-deal-with-pentagon-modernize-military-wargaming/",
+      "https://www.massrobotics.org/code-metal-raises-125-million-to-rewrite-the-defense-industrys-code-with-ai/",
+      "https://www.bostonglobe.com/2024/07/23/business/code-metal/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/code-metal-startup-americaine-traduction-code-defense.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "932327",
+      "auteur": "tookapic",
+      "url": "https://pixabay.com/photos/dictionary-online-technology-932327/"
+    }
   }
 ]
