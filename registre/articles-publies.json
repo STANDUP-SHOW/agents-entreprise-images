@@ -25868,5 +25868,26 @@
       "auteur": "PIX1861",
       "url": "https://pixabay.com/photos/chart-trading-courses-forex-1905224/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "rogo-leve-400-millions-dollars-serie-e-ia-finance-valorisation-3-75-milliards",
+    "title": "Rogo lève 400 millions de dollars pour son IA dédiée à la finance",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Rogo – série E – 400 M$ – valorisation 3,75 Md$ (Bessemer, General Catalyst) – 10/12/2026",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+      "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "https://mlq.ai/news/rogo-raises-400-million-at-375-billion-as-its-arr-passes-100-million/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rogo-leve-400-millions-dollars-serie-e-ia-finance-valorisation-3-75-milliards.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2606509",
+      "auteur": "geralt",
+      "url": "https://pixabay.com/photos/businessman-consulting-business-2606509/"
+    }
   }
 ]
