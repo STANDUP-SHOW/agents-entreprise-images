@@ -25889,5 +25889,26 @@
       "auteur": "geralt",
       "url": "https://pixabay.com/photos/businessman-consulting-business-2606509/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "chaincraft-leve-158-millions-euros-acides-gras-dechets-pomme-de-terre",
+    "title": "ChainCraft lève 158 millions d'euros pour ses acides gras biosourcés",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "ChainCraft – financement de plus de 158 M€ (PGGM/PFZW et Invest-NL 50 M€, subventions, financement de projet) pour l'usine de Ter Apelkanaal – décembre 2026",
+    "sources": [
+      "https://ioplus.nl/en/posts/from-potato-waste-to-raw-materials-chaincraft-raises-158m",
+      "https://worldbiomarketinsights.com/chaincraft-raises-e158m-for-fatty-acids/",
+      "https://tech.eu/2026/12/11/chaincraft-raises-158m-black-forest-labs-buys-mimic-robotics-and-challenging-an-industry-built-on-greenwashing/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/chaincraft-leve-158-millions-euros-acides-gras-dechets-pomme-de-terre.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1585060",
+      "auteur": "Couleur",
+      "url": "https://pixabay.com/photos/potatoes-vegetable-food-harvest-1585060/"
+    }
   }
 ]
