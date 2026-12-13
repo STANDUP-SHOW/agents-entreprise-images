@@ -26144,5 +26144,34 @@
       "auteur": "fernandozhiminaicela",
       "url": "https://pixabay.com/photos/lab-experiment-test-chemistry-3498584/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "syncere-startup-americaine-robot-lampe-domestique",
+    "title": "Syncere : le lampadaire robot qui plie le linge à domicile",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Syncere (Lume)",
+    "startups": [
+      {
+        "nom": "Syncere",
+        "site": "syncere.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/syncere-lume-robot-lamp-11m-a16z",
+      "https://pulse2.com/syncere-raises-11-million-pre-seed-round-led-by-a16z-speedrun-for-home-robotics",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/syncere-startup-americaine-robot-lampe-domestique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2596975",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/house-interior-design-room-couch-2596975/"
+    }
   }
 ]
