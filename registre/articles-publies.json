@@ -26250,5 +26250,44 @@
       "auteur": "Cobanams",
       "url": "https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-camping-hotellerie-plein-air-reservations-saison",
+    "title": "Camping : que peut confier un gestionnaire de plein air à un agent IA pour la saison ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour un camping (hôtellerie de plein air), réservations, avis, saison",
+    "question": "Que peut confier un gestionnaire de camping à un agent IA pour la saison ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.hospitalitynet.org/news/4134401/outdoor-travel-stays-strong-in-2026-as-ai-enters-trip-planning",
+    "solutions_comparees": [
+      "Campspot",
+      "Microsoft 365 Copilot Business",
+      "Ctoutvert",
+      "Mistral AI Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.hospitalitynet.org/news/4134401/outdoor-travel-stays-strong-in-2026-as-ai-enters-trip-planning",
+      "https://software.campspot.com/pricing",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://www.ctoutvert.com/",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/agent-reservation-hotel",
+      "https://zeydo.fr/agents/agent-avis-clients",
+      "https://zeydo.fr/agents/booking-operations-specialist",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/temp-agency"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-camping-hotellerie-plein-air-reservations-saison.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "987707",
+      "auteur": "sabinamajoor",
+      "url": "https://pixabay.com/photos/camping-outdoor-caravan-987707/"
+    }
   }
 ]
