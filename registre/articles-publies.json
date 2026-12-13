@@ -25803,5 +25803,27 @@
       "auteur": "ronaldo",
       "url": "https://pixabay.com/photos/headset-phone-mic-707889/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "nvidia-enquetes-federales-controle-interne-salaire-jensen-huang-1-dollar",
+    "title": "Nvidia : enquêtes fédérales, contrôles défaillants et salaire à 1 $",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Nvidia – dépôt du 10-Q et du 8-K (9/12/2026) : enquêtes SEC/Justice/Commerce, faiblesses de contrôle interne, salaire de Jensen Huang ramené à 1 $, audition à huis clos (10/12)",
+    "sources": [
+      "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/",
+      "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
+      "https://siecledigital.fr/2026/12/11/elle-a-remplace-temporairement-le-patron-de-nvidia-et-va-recevoir-plus-de-20-millions-de-dollars-pour-11-jours-din",
+      "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nvidia-enquetes-federales-controle-interne-salaire-jensen-huang-1-dollar.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4190944",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/audit-auditor-analysis-examination-4190944/"
+    }
   }
 ]
