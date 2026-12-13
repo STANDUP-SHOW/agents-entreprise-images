@@ -25976,5 +25976,26 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/student-woman-startup-business-849820/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "leboncoin-plateforme-preferee-agents-ia-serveur-mcp",
+    "title": "Leboncoin veut devenir la plateforme préférée des agents IA",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "evenement": "Leboncoin – stratégie agents IA et serveur MCP (interview de Benjamin Retourné, JDN, 11/12/2026)",
+    "sources": [
+      "https://www.journaldunet.com/intelligence-artificielle/1560199-nous-voulons-que-leboncoin-devienne-la-plateforme-preferee-des-agents-ia/",
+      "https://siecledigital.fr/2026/12/08/muse-arrive-en-europe-quelles-taches-peut-on-confier-au-nouvel-agent-ia-de-meta/",
+      "https://www.maddyness.com/2026/12/10/know-your-agent-qui-autorise-un-agent-ia-a-engager-une-entreprise/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/leboncoin-plateforme-preferee-agents-ia-serveur-mcp.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7010923",
+      "auteur": "Alexandra_Koch",
+      "url": "https://pixabay.com/photos/teenager-sofa-smartphone-man-7010923/"
+    }
   }
 ]
