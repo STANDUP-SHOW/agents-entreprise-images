@@ -25846,5 +25846,27 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/magnifier-schedules-tables-glasses-5245329/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-entre-nasdaq-100-coreweave-sort-reconstitution-annuelle",
+    "title": "Anthropic entre au Nasdaq-100, CoreWeave en sort : ce qui change",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Nasdaq – reconstitution annuelle du Nasdaq-100 (11/12/2026) : entrée d'Anthropic, GM, Hilton, Kimberly-Clark, Medline ; sortie de CoreWeave, Alnylam, DexCom, Microchip, Old Dominion – effet le 21/12",
+    "sources": [
+      "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+      "https://www.quiverquant.com/news/Nasdaq+Announces+2026+Nasdaq-100+Index+Reconstitution;+Anthropic,+General+Motors,+Hilton,+Kimberly-Clark+and+Medline+to+Join+Index",
+      "https://leverageshares.com/us/insights/anthropic-nasdaq-100/",
+      "https://www.kitco.com/news/off-the-wire/2026-02-04/nasdaq-proposes-fast-entry-rule-speed-inclusion-large-new-listings"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-entre-nasdaq-100-coreweave-sort-reconstitution-annuelle.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1905224",
+      "auteur": "PIX1861",
+      "url": "https://pixabay.com/photos/chart-trading-courses-forex-1905224/"
+    }
   }
 ]
