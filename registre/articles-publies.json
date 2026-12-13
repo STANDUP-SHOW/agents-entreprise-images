@@ -26115,5 +26115,34 @@
       "auteur": "Lockenkopf",
       "url": "https://pixabay.com/photos/mountain-horizon-iceland-sky-2799115/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "zoomlogi-startup-americaine-logistique-sante-ia",
+    "title": "Zoomlogi : l'IA qui veille sur les colis médicaux les plus sensibles",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Zoomlogi",
+    "startups": [
+      {
+        "nom": "Zoomlogi",
+        "site": "zoomlogi.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://hitconsultant.net/2026/12/11/zoomlogi-emerges-from-stealth-28m-ai-operating-system-critical-shipments/",
+      "https://pulse2.com/zoomlogi-raises-28-million-seed-and-series-a-funding-for-ai-powered-healthcare-logistics/",
+      "https://www.thesaasnews.com/news/zoomlogi-raises-28m-seed-series-a/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zoomlogi-startup-americaine-logistique-sante-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3498584",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/lab-experiment-test-chemistry-3498584/"
+    }
   }
 ]
