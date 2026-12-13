@@ -25932,5 +25932,27 @@
       "auteur": "PublicDomainPictures",
       "url": "https://pixabay.com/photos/laboratory-apparatus-equipment-217041/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "agents-ia-gerent-15-entreprises-reelles-toutes-perdent-argent-mmm-bench",
+    "title": "Agents IA chefs d'entreprise : 15 sociétés réelles, toutes en perte",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "evenement": "Andon Labs – résultats du benchmark MMM-Bench (Make Me a Million-Bench) : 15 entreprises réelles gérées par des agents IA, toutes en perte (publiés le 5/12, couverture 11-12/12/2026)",
+    "sources": [
+      "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/",
+      "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "https://thehype.news/mmm-bench-ai-agents-business/",
+      "https://chipdispatch.com/articles/15-ai-run-businesses-1-000-each-zero-profits-after-77-hours"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agents-ia-gerent-15-entreprises-reelles-toutes-perdent-argent-mmm-bench.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5475187",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/man-entrepreneur-business-manager-5475187/"
+    }
   }
 ]
