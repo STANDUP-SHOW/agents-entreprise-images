@@ -1,6 +1,6 @@
 # Compte rendu — redacteur-quotidien-1 — 13/12/2026
 
-**Bilan : 9/9 articles publiés** (3 startups, 3 levées de fonds, 3 agents IA), 8 en recomposition et 1 original, tous avec couverture Pixabay. Registre : 878 entrées.
+**Bilan : 9/9 articles publiés** (3 startups, 3 levées de fonds, 3 agents IA), 7 en recomposition et 2 originaux, tous avec couverture Pixabay. Registre : 878 entrées.
 
 ## Veille (sujets repérés)
 
@@ -36,7 +36,7 @@
 | 4 | [Rogo lève 400 millions de dollars pour son IA dédiée à la finance](https://agents-entreprise.fr/article/rogo-leve-400-millions-dollars-serie-e-ia-finance-valorisation-3-75-milliards) | levees-de-fonds | 1537 | recomposition | 2606509, geralt |
 | 5 | [ChainCraft lève 158 millions d'euros pour ses acides gras biosourcés](https://agents-entreprise.fr/article/chaincraft-leve-158-millions-euros-acides-gras-dechets-pomme-de-terre) | levees-de-fonds | 1539 | recomposition | 1585060, Couleur |
 | 6 | [REMATIQ lève 23 millions de dollars pour la conformité des medtechs](https://agents-entreprise.fr/article/rematiq-leve-23-millions-dollars-agents-ia-conformite-reglementaire-medtech) | levees-de-fonds | 1529 | recomposition | 217041, PublicDomainPictures |
-| 7 | [Agents IA chefs d'entreprise : 15 sociétés réelles, toutes en perte](https://agents-entreprise.fr/article/agents-ia-gerent-15-entreprises-reelles-toutes-perdent-argent-mmm-bench) | agents-ia | 1508 | recomposition | 5475187, Tumisu |
+| 7 | [Agents IA chefs d'entreprise : 15 sociétés réelles, toutes en perte](https://agents-entreprise.fr/article/agents-ia-gerent-15-entreprises-reelles-toutes-perdent-argent-mmm-bench) | agents-ia | 1508 | original | 5475187, Tumisu |
 | 8 | [IA au travail : 6 % des adultes s'en servent chaque jour, selon l'OCDE](https://agents-entreprise.fr/article/ocde-ia-generative-travail-6-pourcent-usage-quotidien-taches-secondaires) | agents-ia | 1559 | recomposition | 849820, StartupStockPhotos |
 | 9 | [Leboncoin veut devenir la plateforme préférée des agents IA](https://agents-entreprise.fr/article/leboncoin-plateforme-preferee-agents-ia-serveur-mcp) | agents-ia | 1526 | original (entretien JDN + 2 sources) | 7010923, Alexandra_Koch |
 
