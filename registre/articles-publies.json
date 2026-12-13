@@ -26085,5 +26085,35 @@
       "auteur": "jmklatte",
       "url": "https://pixabay.com/photos/warehouse-seed-industry-2222002/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "rainmaker-startup-americaine-ensemencement-nuages",
+    "title": "Rainmaker : des drones dans les nuages pour produire de l'eau",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Rainmaker",
+    "startups": [
+      {
+        "nom": "Rainmaker",
+        "site": "rainmaker.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/rainmaker-raises-100-million-series-b-to-scale-water-production-and-weather-modification/",
+      "https://dealroom.co/news/155105-rainmaker-raises-100m-series-b-to-scale-cloud-seeding-water-production/",
+      "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-5-26/",
+      "https://research.contrary.com/report/augustus-doricko-making-water-abundant-with-cloud-seeding"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rainmaker-startup-americaine-ensemencement-nuages.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2799115",
+      "auteur": "Lockenkopf",
+      "url": "https://pixabay.com/photos/mountain-horizon-iceland-sky-2799115/"
+    }
   }
 ]
