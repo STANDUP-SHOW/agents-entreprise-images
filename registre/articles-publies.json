@@ -26332,5 +26332,46 @@
       "auteur": "wal_172619",
       "url": "https://pixabay.com/photos/house-building-balconies-apartments-7124141/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-document-unique-duerp-evaluer-risques-agents-ia-pme",
+    "title": "Agents IA au travail : faut-il les intégrer au document unique (DUERP) d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : intégrer les agents IA et leurs effets (risques psychosociaux) dans le DUERP",
+    "question": "Faut-il intégrer les agents IA dans le document unique d'évaluation des risques (DUERP) d'une PME ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.editions-tissot.fr/actualite/sante-securite/integrer-lintelligence-artificielle-dans-le-duerp-une-necessite-emergente-face-a-des-difficultes-concretes",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot Business",
+      "Claude Team",
+      "OiRA (INRS)",
+      "Prevatis",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.editions-tissot.fr/actualite/sante-securite/integrer-lintelligence-artificielle-dans-le-duerp-une-necessite-emergente-face-a-des-difficultes-concretes",
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F35360",
+      "https://entreprendre.service-public.gouv.fr/actualites/A18908",
+      "https://www.inrs.fr/header/presse/cp-outils-evaluation-risques.html",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://claude.com/pricing",
+      "https://www.ehs.com/",
+      "https://www.prevatis.fr/logiciel-duerp",
+      "https://www.prevatis.fr/mentions-legales",
+      "https://zeydo.fr/agents/intervenant-prevention-risques-professionnels",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-document-unique-duerp-evaluer-risques-agents-ia-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4941168",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-civil-engineer-4941168/"
+    }
   }
 ]
