@@ -26289,5 +26289,48 @@
       "auteur": "sabinamajoor",
       "url": "https://pixabay.com/photos/camping-outdoor-caravan-987707/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-syndic-copropriete-assemblees-generales-appels-de-fonds",
+    "title": "Syndic de copropriété : quelles tâches confier à un agent IA, de l'AG aux appels de fonds ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour un cabinet de syndic de copropriété (AG, procès-verbaux, appels de fonds)",
+    "question": "Quelles tâches un syndic de copropriété peut-il confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://monimmeuble.com/actualite/le-salon-de-la-copropriete-2026-ouvre-ses-portes-a-paris-expo-les-4-et-5-11",
+    "solutions_comparees": [
+      "AppFolio",
+      "Vantaca",
+      "Vilogi",
+      "SimpleSyndic",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2615",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2636",
+      "https://monimmeuble.com/actualite/le-salon-de-la-copropriete-2026-ouvre-ses-portes-a-paris-expo-les-4-et-5-11",
+      "https://monimmeuble.com/?p=104952",
+      "https://www.appfolio.com/pricing",
+      "https://www.vantaca.com/",
+      "https://www.vilogi.com/",
+      "https://simplesyndic.fr/",
+      "https://zeydo.fr/agents/assistant-syndic",
+      "https://zeydo.fr/agents/agent-comptes-rendus-copropriete",
+      "https://zeydo.fr/agents/agent-convocations",
+      "https://zeydo.fr/agents/agent-appels-de-charges-assistant",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-syndic-copropriete-assemblees-generales-appels-de-fonds.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7124141",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/house-building-balconies-apartments-7124141/"
+    }
   }
 ]
