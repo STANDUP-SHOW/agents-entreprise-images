@@ -25825,5 +25825,26 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/audit-auditor-analysis-examination-4190944/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-rate-objectifs-novembre-ventes-entreprises-42-pourcent-gpt-6-2",
+    "title": "OpenAI rate ses objectifs de novembre : les ventes entreprises à -42 %",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "OpenAI – objectifs de revenus de novembre manqués, ventes entreprises -42 % (WSJ, 11-12/12/2026)",
+    "sources": [
+      "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-rate-objectifs-novembre-ventes-entreprises-42-pourcent-gpt-6-2.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5245329",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/magnifier-schedules-tables-glasses-5245329/"
+    }
   }
 ]
