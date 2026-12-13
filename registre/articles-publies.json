@@ -26213,5 +26213,42 @@
       "auteur": "stux",
       "url": "https://pixabay.com/photos/printed-circuit-board-1911693/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "payer-agent-ia-au-resultat-pme-tarification-par-resolution",
+    "title": "Payer un agent IA au résultat plutôt qu'à l'abonnement : bonne affaire pour une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : facturation des agents IA au résultat (par résolution) ou à l'abonnement",
+    "question": "Payer un agent IA au résultat plutôt qu'à l'abonnement est-il avantageux pour une PME ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://builtin.com/articles/outcome-based-pricing-ai-economy",
+    "solutions_comparees": [
+      "Intercom Fin",
+      "Zendesk AI agents",
+      "Crisp",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.intercom.com/pricing",
+      "https://fin.ai/pricing",
+      "https://www.zendesk.com/pricing/",
+      "https://builtin.com/articles/outcome-based-pricing-ai-economy",
+      "https://crisp.chat/fr/pricing/",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/zeydo-api"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/payer-agent-ia-au-resultat-pme-tarification-par-resolution.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1156121",
+      "auteur": "Cobanams",
+      "url": "https://pixabay.com/photos/calculator-table-invoice-work-pay-1156121/"
+    }
   }
 ]
