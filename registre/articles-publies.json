@@ -25954,5 +25954,27 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/man-entrepreneur-business-manager-5475187/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ocde-ia-generative-travail-6-pourcent-usage-quotidien-taches-secondaires",
+    "title": "IA au travail : 6 % des adultes s'en servent chaque jour, selon l'OCDE",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OCDE / Google / Ipsos – enquête mondiale sur l'IA (71 652 répondants, 62 pays) : 6 % d'usage quotidien au travail (décembre 2026) + Insee TIC ménages 2026 (49 % d'utilisateurs d'IA)",
+    "sources": [
+      "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
+      "https://devfeed.tech/articles/an-average-of-6-of-adults-in-oecd-countries-use-generative-ai-at-work-every-day-180568",
+      "https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898",
+      "https://www.presse-citron.net/insee-pourcentage-francais-intelligence-artificielle/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ocde-ia-generative-travail-6-pourcent-usage-quotidien-taches-secondaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849820",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/student-woman-startup-business-849820/"
+    }
   }
 ]
