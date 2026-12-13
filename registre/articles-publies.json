@@ -25997,5 +25997,34 @@
       "auteur": "Alexandra_Koch",
       "url": "https://pixabay.com/photos/teenager-sofa-smartphone-man-7010923/"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "liquid-compute-startup-americaine-bourse-puissance-calcul",
+    "title": "Liquid Compute : vers une bourse régulée du calcul pour l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Liquid Compute",
+    "startups": [
+      {
+        "nom": "Liquid Compute",
+        "site": "liquidcompute.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/liquid-compute-raises-15-million-seed-round/",
+      "https://dealroom.co/news/150971-liquid-compute-raises-15m-to-build-regulated-exchange-for-compute/",
+      "https://www.ycombinator.com/companies/liquid-compute"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/liquid-compute-startup-americaine-bourse-puissance-calcul.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6695482",
+      "auteur": "sergeitokmakov",
+      "url": "https://pixabay.com/photos/stock-market-island-gains-6695482/"
+    }
   }
 ]
