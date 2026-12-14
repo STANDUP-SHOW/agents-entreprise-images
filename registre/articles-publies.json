@@ -27031,5 +27031,42 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/auto-ecole-agent-ia-taches-inscription-examen-planning-lecons.webp"
+  },
+  {
+    "slug": "agent-ia-droits-acces-documents-confidentiels-salaries-pme",
+    "title": "Comment éviter qu'un agent IA montre des documents confidentiels au mauvais salarié ?",
+    "evenement": "Question PME : droits d'accès et partage excessif des documents avec un agent IA",
+    "question": "Comment éviter qu'un agent IA branché sur les fichiers de l'entreprise montre des documents confidentiels au mauvais salarié ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://next.ink/159394/copilot-indiscret-en-entreprise-microsoft-recommande-le-classement-des-donnees/",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Glean",
+      "Dust",
+      "Mistral AI Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://next.ink/159394/copilot-indiscret-en-entreprise-microsoft-recommande-le-classement-des-donnees/",
+      "https://learn.microsoft.com/fr-fr/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "https://learn.microsoft.com/en-us/sharepoint/sharepoint-copilot-best-practices",
+      "https://www.glean.com/security",
+      "https://dust.tt/home/pricing",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "933306",
+      "auteur": "tookapic",
+      "url": "https://pixabay.com/photos/office-binders-colorful-folders-933306/"
+    },
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-droits-acces-documents-confidentiels-salaries-pme.webp"
   }
 ]
