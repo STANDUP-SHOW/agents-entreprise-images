@@ -27068,5 +27068,43 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-droits-acces-documents-confidentiels-salaries-pme.webp"
+  },
+  {
+    "slug": "ceder-transmettre-pme-agents-ia-abonnements-donnees-repreneur",
+    "title": "Céder ou transmettre sa PME : que deviennent ses agents IA, abonnements et données ?",
+    "evenement": "Question PME : transmission d'entreprise et sort des agents IA, abonnements et données",
+    "question": "Que deviennent les agents IA, les abonnements et les données d'une PME lors de sa cession ou de sa transmission ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.studeria.fr/articles-de-blog/vendre-entreprise-ia-valorisation-objectif-reprises",
+    "solutions_comparees": [
+      "ChatGPT Business",
+      "Claude Team",
+      "Mistral AI Vibe",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://questions.assemblee-nationale.fr/q17/17-10855QE.htm",
+      "https://www.studeria.fr/articles-de-blog/vendre-entreprise-ia-valorisation-objectif-reprises",
+      "https://open.lefebvre-dalloz.fr/droit-affaires/contrats-commerciaux/cession-contrat_dz-oasis-000171",
+      "https://cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles",
+      "https://help.openai.com/en/articles/8801890",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3031679",
+      "auteur": "bertholdbrodersen",
+      "url": "https://pixabay.com/photos/trust-arrangement-shaking-hands-3031679/"
+    },
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ceder-transmettre-pme-agents-ia-abonnements-donnees-repreneur.webp"
   }
 ]
