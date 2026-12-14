@@ -26833,5 +26833,36 @@
       "auteur": "beear",
       "url": "https://pixabay.com/photos/technical-circuit-boards-electronics-647489/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-supabase-base-de-donnees-agents-ia",
+    "title": "Business model de Supabase : la base que choisissent les agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Supabase",
+    "startups": [
+      {
+        "nom": "Supabase",
+        "site": "supabase.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://supabase.com/pricing",
+      "https://techcrunch.com/2026/06/05/supabase-doubles-valuation-to-10b-in-8-months/",
+      "https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b/",
+      "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+      "https://pulse2.com/supabase-raises-150-million-and-acquires-turso/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-supabase-base-de-donnees-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2588957",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/code-technology-monitor-computer-2588957/"
+    }
   }
 ]
