@@ -26500,5 +26500,26 @@
       "auteur": "mastersenaiper",
       "url": "https://pixabay.com/photos/key-home-house-estate-business-2323278/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "group-ib-agent-ia-54-heures-institution-financiere-15-millions-donnees",
+    "title": "Agent IA : 54 heures dans une société financière, selon Group-IB",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Rapport Group-IB « Heist on Autopilot » : un agent IA 54 h dans une société financière, 54 organisations financières touchées (10/12/2026)",
+    "sources": [
+      "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "https://www.financexmagazine.com/post/ai-agent-attack-logs-reveal-a-54-hour-bank-breach",
+      "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/group-ib-agent-ia-54-heures-institution-financiere-15-millions-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1808082",
+      "auteur": "markusspiske",
+      "url": "https://pixabay.com/photos/neourban-laptop-hardware-computer-1808082/"
+    }
   }
 ]
