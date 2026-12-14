@@ -26542,5 +26542,27 @@
       "auteur": "igorovsyannykov",
       "url": "https://pixabay.com/photos/ability-arcade-background-button-2974644/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "nvidia-nanolize-agents-ia-reecrivent-code-45-59-pourcent-plus-court",
+    "title": "Nanolize : les agents IA de Nvidia allègent le code de 45 à 59 %",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Nvidia Research publie Nanolize (arXiv 2612.10354, 07/12/2026), couverture presse 13/12",
+    "sources": [
+      "https://arxiv.org/abs/2612.10354",
+      "https://nvlabs.github.io/nanolize",
+      "https://cryptobriefing.com/nvidia-nanolize-ai-agents-shrink-codebases/",
+      "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nvidia-nanolize-agents-ia-reecrivent-code-45-59-pourcent-plus-court.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1486361",
+      "auteur": "markusspiske",
+      "url": "https://pixabay.com/photos/code-programming-computer-data-1486361/"
+    }
   }
 ]
