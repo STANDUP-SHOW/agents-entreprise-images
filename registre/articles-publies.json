@@ -26437,5 +26437,26 @@
       "auteur": "kaboompics",
       "url": "https://pixabay.com/photos/working-female-work-desk-office-791849/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "kaon-leve-265-millions-dollars-implant-cerebral-ia-parole",
+    "title": "Kaon lève 265 millions de dollars pour ses implants cérébraux à IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Kaon – sortie de l'ombre avec 265 M$ cumulés (a16z, UC Investments) – 09/12/2026",
+    "sources": [
+      "https://mlq.ai/news/ucsf-neurosurgeons-kaon-raises-265-million-to-decode-brain-signals/",
+      "https://www.neurofounders.co/articles/eddie-changs-kaon-emerges-from-stealth-with-265-million-in-funding",
+      "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kaon-leve-265-millions-dollars-implant-cerebral-ia-parole.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1807541",
+      "auteur": "sasint",
+      "url": "https://pixabay.com/photos/surgery-hospital-1807541/"
+    }
   }
 ]
