@@ -26956,5 +26956,43 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cloud-confidentiel-ou-ia-locale-donnees-sensibles-pme.webp"
+  },
+  {
+    "slug": "cabinet-architecte-agent-ia-taches-responsabilite-secret-professionnel",
+    "title": "Architecte : quelles tâches confier à un agent IA sans risquer sa responsabilité ?",
+    "evenement": "Question PME : agent IA dans un cabinet d'architecte ou de maîtrise d'œuvre",
+    "question": "Quelles tâches un cabinet d'architecte peut-il confier à un agent IA sans mettre en jeu sa responsabilité ni le secret professionnel ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.architectes.org/sites/cnoa/files/2026-07/CNOA%20-%20Rapport%20IA%20-%20mai%202026.pdf",
+    "solutions_comparees": [
+      "Monograph",
+      "Claude Team",
+      "OOTI",
+      "Mistral AI Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.architectes.org/sites/cnoa/files/2026-07/CNOA%20-%20Rapport%20IA%20-%20mai%202026.pdf",
+      "https://www.linfodurable.fr/une-petite-apprehension-lia-sinvite-timidement-dans-les-cabinets-darchitecture-51307",
+      "https://monograph.com/pricing",
+      "https://claude.com/pricing",
+      "https://www.ooti.co/fr/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.archireport.com/fr/tarifs",
+      "https://zeydo.fr/agents/dessinateur-projeteur-batiment",
+      "https://zeydo.fr/agents/economiste-de-la-construction"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2717427",
+      "auteur": "whitesession",
+      "url": "https://pixabay.com/photos/business-contract-b-agreement-2717427/"
+    },
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-architecte-agent-ia-taches-responsabilite-secret-professionnel.webp"
   }
 ]
