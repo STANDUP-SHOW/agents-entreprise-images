@@ -4,15 +4,15 @@ Connecteur « BLOG Agents-Entreprise.fr » présent, rubrique `questions-pme-ia`
 
 ## Publiés
 
-1. **Cloud confidentiel ou IA locale : quelle solution pour les données sensibles d'une PME ?**
+1. **Cloud confidentiel ou IA locale : que choisir pour les données sensibles d'une PME ?**
    Thème : cloud-hybride-local. https://agents-entreprise.fr/article/cloud-confidentiel-ou-ia-locale-donnees-sensibles-pme
    ≈ 2 780 mots. Comparés : OpenAI Private Inference, Maple AI, Google Cloud Confidential VMs, Privatemode, OVHcloud Confidential computing, ZeyDo.
    Photo : LoboStudioHamburg, Pixabay 2760136.
-2. **Cabinet d'architecte : quelles tâches confier à un agent IA, et avec quelles précautions ?**
+2. **Architecte : quelles tâches confier à un agent IA sans risquer sa responsabilité ?**
    Thème : metiers-process. https://agents-entreprise.fr/article/cabinet-architecte-agent-ia-taches-responsabilite-secret-professionnel
    ≈ 2 520 mots. Comparés : Monograph, Claude Team, OOTI, Mistral AI Vibe, ZeyDo (AG-1323 dessinateur-projeteur, AG-1324 économiste) ; Archireport et JOOC cités. Preuve : rapport CNOA mai 2026.
    Photo : whitesession, Pixabay 2717427.
-3. **Auto-école : que confier à un agent IA, des inscriptions au planning des leçons ?**
+3. **Auto-école : quelles tâches confier à un agent IA, de l'inscription à l'examen ?**
    Thème : metiers-process. https://agents-entreprise.fr/article/auto-ecole-agent-ia-taches-inscription-examen-planning-lecons
    ≈ 2 280 mots. Comparés : Smith.ai, Intercom Fin, AInora, Crisp, ZeyDo (AG-1499 secrétaire d'auto-école, standard téléphonique). Contexte : question AN n° 11959 (places d'examen).
    Photo : roro93380, Pixabay 7614510.
