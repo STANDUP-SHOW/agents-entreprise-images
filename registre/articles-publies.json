@@ -26521,5 +26521,26 @@
       "auteur": "markusspiske",
       "url": "https://pixabay.com/photos/neourban-laptop-hardware-computer-1808082/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tracebit-agents-ia-piratage-pieges-jeux-video-tetris-nethack",
+    "title": "Agents IA pirates : Tracebit les piège avec Tetris et NetHack",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Étude Tracebit « Agents Play Games » : des jeux vidéo leurres ralentissent des agents IA offensifs (09/12/2026, couverture 11-13/12)",
+    "sources": [
+      "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+      "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "https://cryptobriefing.com/tracebit-video-games-distract-ai-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tracebit-agents-ia-piratage-pieges-jeux-video-tetris-nethack.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2974644",
+      "auteur": "igorovsyannykov",
+      "url": "https://pixabay.com/photos/ability-arcade-background-button-2974644/"
+    }
   }
 ]
