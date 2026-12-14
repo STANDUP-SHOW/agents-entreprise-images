@@ -26744,5 +26744,94 @@
       "auteur": "SilvanaGodoy",
       "url": "https://pixabay.com/photos/equipment-medicine-technology-3058436/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "verra-startup-americaine-memoire-cabinets-conseil",
+    "title": "Verra : la mémoire IA new-yorkaise des cabinets de conseil",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Verra",
+    "startups": [
+      {
+        "nom": "Verra",
+        "site": "verra.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://markets.businessinsider.com/news/stocks/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms-1036795745",
+      "https://www.unite.ai/verra-seed-institutional-memory-consulting/",
+      "https://siliconangle.com/2026/11/24/verra-raises-5m-to-help-consulting-firms-forget-their-institutional-amnesia/",
+      "https://pulse2.com/verra-raises-5-million-to-help-consultants-reuse-past-work-in-new-engagements/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/verra-startup-americaine-memoire-cabinets-conseil.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "170639",
+      "auteur": "DT",
+      "url": "https://pixabay.com/photos/office-furniture-colleagues-170639/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "optura-startup-americaine-rentabilite-ia-sante",
+    "title": "Optura : mesurer ce que rapporte l'IA aux hôpitaux et aux assureurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Optura",
+    "startups": [
+      {
+        "nom": "Optura",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/sectors/healthcare/articles/optura-secures-17-5-million-113000630.html",
+      "https://pulse2.com/optura-17-5-million-series-a-raised-to-scale-healthcare-roai-platform/",
+      "https://www.nashvillepost.com/business/optura-raises-17-5m-in-series-a-funding-round/article_488cc3f4-0dd5-4d51-be3b-98cafcbd06c3.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/optura-startup-americaine-rentabilite-ia-sante.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2785902",
+      "auteur": "Goumbik",
+      "url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2785902/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "alta-resource-technologies-startup-americaine-terres-rares",
+    "title": "Alta : la startup du Colorado qui trie les terres rares par protéines",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Alta Resource Technologies",
+    "startups": [
+      {
+        "nom": "Alta Resource Technologies",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/alta-technologies-demonstrates-protein-based-155000742.html",
+      "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "https://www.businesswire.com/news/home/20250806731436/en",
+      "https://finance.yahoo.com/energy/articles/mont-royal-alta-assess-pathway-080000804.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/alta-resource-technologies-startup-americaine-terres-rares.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "647489",
+      "auteur": "beear",
+      "url": "https://pixabay.com/photos/technical-circuit-boards-electronics-647489/"
+    }
   }
 ]
