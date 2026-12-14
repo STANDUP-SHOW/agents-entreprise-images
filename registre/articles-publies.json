@@ -26395,5 +26395,26 @@
       "auteur": "652234",
       "url": "https://pixabay.com/photos/airport-tourism-flying-air-traffic-1515431/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-filiale-shanghai-chine-chaine-approvisionnement-appareils-ia",
+    "title": "OpenAI ouvre une filiale à Shanghai pour fabriquer ses appareils IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "OpenAI – création d'Aolian (Shanghai) Supply Chain Management, première filiale en Chine continentale (immatriculée 12/10, révélée 11/12/2026)",
+    "sources": [
+      "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
+      "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/",
+      "https://qz.com/openai-first-mainland-china-subsidiary-supply-chain-121126"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-filiale-shanghai-chine-chaine-approvisionnement-appareils-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3459422",
+      "auteur": "Leslin_Liu",
+      "url": "https://pixabay.com/photos/shanghai-city-night-landscape-3459422/"
+    }
   }
 ]
