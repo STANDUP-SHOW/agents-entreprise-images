@@ -26416,5 +26416,26 @@
       "auteur": "Leslin_Liu",
       "url": "https://pixabay.com/photos/shanghai-city-night-landscape-3459422/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "factorial-rachete-kenjo-agyn-agents-ia-paie-logiciel-rh",
+    "title": "Factorial rachète Kenjo et Agyn pour confier la paie à des agents IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Factorial – accord de rachat de Kenjo (Berlin), acquisition d'Agyn et création du Factorial AI Lab – 10/12/2026",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/factorial-ubernimmt-den-berliner-hr-softwareanbieter-kenjo-und-baut-deutschlandgeschaft-aus-302962457.html",
+      "https://www.trendingtopics.eu/factorial-kenjo-acquisition-personio/",
+      "https://www.briefia.fr/article/factorial-attend-une-progression-de-25-en-allemagne"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/factorial-rachete-kenjo-agyn-agents-ia-paie-logiciel-rh.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "791849",
+      "auteur": "kaboompics",
+      "url": "https://pixabay.com/photos/working-female-work-desk-office-791849/"
+    }
   }
 ]
