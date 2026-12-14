@@ -26864,5 +26864,58 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/code-technology-monitor-computer-2588957/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-mur-materiel-ia-2026-12-14",
+    "title": "5 startups américaines qui repoussent le mur matériel de l'IA",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : le mur matériel de l'IA",
+    "startups": [
+      {
+        "nom": "Ceres",
+        "site": "Non communiqué"
+      },
+      {
+        "nom": "Lucidean",
+        "site": "lucidean-inc.com"
+      },
+      {
+        "nom": "Beacon Photonics",
+        "site": "beaconphotonics.com"
+      },
+      {
+        "nom": "Nuvacore",
+        "site": "Non communiqué"
+      },
+      {
+        "nom": "Hoid",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": "Startups américaines qui repoussent les limites matérielles de l'IA (calcul photonique, liaisons optiques, lasers sur puce, processeur central, optimisation des modèles)",
+    "sources": [
+      "https://pulse2.com/ceres-emerges-from-stealth-with-65-million-to-build-photonic-chips-for-ai-inference/",
+      "https://www.unite.ai/ceres-announces-65m-series-a-to-commercialize-photonic-ai-chips/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/",
+      "https://finance.yahoo.com/technology/ai/articles/lucidean-raises-44-million-break-110000012.html",
+      "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/",
+      "https://techfundingnews.com/beacon-photonics-20m-seed-playground-global/",
+      "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers",
+      "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26/",
+      "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-mur-materiel-ia-2026-12-14.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4743115",
+      "auteur": "danielkirsch",
+      "url": "https://pixabay.com/photos/communication-speed-data-internet-4743115/"
+    }
   }
 ]
