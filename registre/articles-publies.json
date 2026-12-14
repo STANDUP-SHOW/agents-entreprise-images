@@ -26458,5 +26458,26 @@
       "auteur": "sasint",
       "url": "https://pixabay.com/photos/surgery-hospital-1807541/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tacit-labs-leve-48-millions-dollars-donnees-ia-decouverte-medicaments",
+    "title": "Tacit Labs lève 48 millions de dollars pour former l'IA au médicament",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Tacit Labs – série A – 48 M$ (Sequoia, a16z) – 10/12/2026",
+    "sources": [
+      "https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+      "https://i10x.ai/news/tacit-labs-48-million-series-a-lifescibench-ai-drug-discovery-benchmark",
+      "https://www.thesaasnews.com/news/tacit-labs-raises-48m-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tacit-labs-leve-48-millions-dollars-donnees-ia-decouverte-medicaments.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3827740",
+      "auteur": "Belova59",
+      "url": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827740/"
+    }
   }
 ]
