@@ -26373,5 +26373,27 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-civil-engineer-4941168/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "apexx-fuite-donnees-ryanair-jet2-prestataire-paiement-575000-passagers",
+    "title": "Fuite de données chez Apexx : 575 000 passagers de Ryanair et Jet2",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Apexx Global – intrusion chez le prestataire de paiement, ~500 000 clients Ryanair + ~75 000 Jet2 + ~100 Virgin Atlantic – annonces 11-12/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit",
+      "https://www.aerotime.aero/articles/cyberattacks-put-airline-passenger-data-at-risk-across",
+      "https://www.jpost.com/international/article-917905",
+      "https://ceoeconomy.com/article/payment-processor-breach-hits-ryanair-jet2-and-wizz-air-exposing-data"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/apexx-fuite-donnees-ryanair-jet2-prestataire-paiement-575000-passagers.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1515431",
+      "auteur": "652234",
+      "url": "https://pixabay.com/photos/airport-tourism-flying-air-traffic-1515431/"
+    }
   }
 ]
