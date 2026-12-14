@@ -26564,5 +26564,65 @@
       "auteur": "markusspiske",
       "url": "https://pixabay.com/photos/code-programming-computer-data-1486361/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ceres-startup-americaine-puces-photoniques-ia",
+    "title": "Ceres : la startup de Berkeley qui fait calculer l'IA avec la lumière",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Ceres",
+    "startups": [
+      {
+        "nom": "Ceres",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/ceres-emerges-from-stealth-with-65-million-to-build-photonic-chips-for-ai-inference/",
+      "https://www.unite.ai/ceres-announces-65m-series-a-to-commercialize-photonic-ai-chips/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ceres-startup-americaine-puces-photoniques-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4747602",
+      "auteur": "danielkirsch",
+      "url": "https://pixabay.com/photos/fireworks-network-technology-4747602/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "lucidean-startup-americaine-optique-centres-de-donnees",
+    "title": "Lucidean : la startup de Santa Barbara qui accélère les fibres de l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Lucidean",
+    "startups": [
+      {
+        "nom": "Lucidean",
+        "site": "lucidean-inc.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/lucidean-raises-44-million-break-110000012.html",
+      "https://www.unite.ai/lucidean-raises-44m-series-a-to-commercialize-ai-data-center-optics/",
+      "https://www.pacbiztimes.com/2026/12/10/lucidean-announces-44-millon-series-a-round/",
+      "https://pulse2.com/lucidean-18-million-seed-funding/",
+      "https://tia.ucsb.edu/success-stories/lucidean/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lucidean-startup-americaine-optique-centres-de-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2749588",
+      "auteur": "chaitawat",
+      "url": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/"
+    }
   }
 ]
