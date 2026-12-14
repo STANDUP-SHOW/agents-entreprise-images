@@ -26994,5 +26994,42 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-architecte-agent-ia-taches-responsabilite-secret-professionnel.webp"
+  },
+  {
+    "slug": "auto-ecole-agent-ia-taches-inscription-examen-planning-lecons",
+    "title": "Auto-école : quelles tâches confier à un agent IA, de l'inscription à l'examen ?",
+    "evenement": "Question PME : agent IA dans une auto-école (accueil, dossiers ANTS, planning, examens)",
+    "question": "Quelles tâches une auto-école peut-elle confier à un agent IA, et lesquelles garder aux enseignants ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://ainora.lt/fr/accueil-telephonique-auto-ecoles",
+    "solutions_comparees": [
+      "Smith.ai",
+      "Intercom Fin",
+      "AInora",
+      "Crisp",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11959",
+      "https://ainora.lt/fr/accueil-telephonique-auto-ecoles",
+      "https://smith.ai/pricing/ai-receptionist",
+      "https://fin.ai/pricing",
+      "https://crisp.chat/fr/pricing/",
+      "https://zeydo.fr/agents/secretaire-auto-ecole",
+      "https://zeydo.fr/standard-telephonique",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7614510",
+      "auteur": "roro93380",
+      "url": "https://pixabay.com/photos/car-man-vehicle-automobile-driver-7614510/"
+    },
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/auto-ecole-agent-ia-taches-inscription-examen-planning-lecons.webp"
   }
 ]
