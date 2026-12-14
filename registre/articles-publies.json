@@ -26479,5 +26479,26 @@
       "auteur": "Belova59",
       "url": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827740/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-1",
+    "slug": "hestia-mobilise-100-millions-euros-leasing-immobilier-lifento",
+    "title": "Hestia mobilise 100 millions d'euros pour le leasing immobilier",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Hestia – mobilisation de 100 M€ (fonds propres + dette) via le fonds Access Club de Lifento (Xavier Niel) – 10/12/2026",
+    "sources": [
+      "https://www.mysweetimmo.com/2026/12/10/leasing-immobilier-hestia-mobilise-100-millions-deuros-pour-les-menages-solvables-temporairement-exclus-du-credit/",
+      "https://presseagence.fr/paris-immobilier-hestia-mobilise-100-millions-deuros-pour-developper-le-leasing-residentiel/",
+      "https://www.galivel.com/media/files/20260924___pdj_lifento_x_hestia.pdf"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hestia-mobilise-100-millions-euros-leasing-immobilier-lifento.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2323278",
+      "auteur": "mastersenaiper",
+      "url": "https://pixabay.com/photos/key-home-house-estate-business-2323278/"
+    }
   }
 ]
