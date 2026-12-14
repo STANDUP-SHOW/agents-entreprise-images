@@ -26624,5 +26624,64 @@
       "auteur": "chaitawat",
       "url": "https://pixabay.com/photos/fiber-optic-cable-blue-network-2749588/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "epana-startup-americaine-maladies-auto-immunes",
+    "title": "Epana : la biotech de San Francisco qui veut réinitialiser l'immunité",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Epana",
+    "startups": [
+      {
+        "nom": "Epana",
+        "site": "epana.bio"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://medcitynews.com/2026/12/autoimmune-disease-startup-epana-immunology-inflammation-immune-reset/",
+      "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases",
+      "https://pulse2.com/epana-raises-118-million-to-develop-precision-medicines-for-autoimmune-and-inflammatory-diseases/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/epana-startup-americaine-maladies-auto-immunes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3184432",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/microscope-investigation-scientific-3184432/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "hoid-startup-americaine-optimisation-modeles-ia",
+    "title": "Hoid : l'agent IA qui optimise les modèles pour toutes les puces",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Hoid",
+    "startups": [
+      {
+        "nom": "Hoid",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/hoid-startup-americaine-optimisation-modeles-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1076533",
+      "auteur": "jamesmarkosborne",
+      "url": "https://pixabay.com/photos/code-html-digital-coding-web-1076533/"
+    }
   }
 ]
