@@ -26683,5 +26683,66 @@
       "auteur": "jamesmarkosborne",
       "url": "https://pixabay.com/photos/code-html-digital-coding-web-1076533/"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "sealonix-startup-americaine-patch-hemostatique",
+    "title": "Sealonix : le patch de Boston qui veut stopper les saignements au bloc",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Sealonix",
+    "startups": [
+      {
+        "nom": "Sealonix",
+        "site": "sealonix.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/sealonix-secures-12-5-million-204500831.html",
+      "https://pulse2.com/sealonix-raises-12-5-million-to-bring-its-surgical-bleeding-patch-to-fda-review/",
+      "https://pulse2.com/sealonix-20-million-funding/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sealonix-startup-americaine-patch-hemostatique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3034133",
+      "auteur": "Engin_Akyurt",
+      "url": "https://pixabay.com/photos/surgery-hospital-doctor-operation-3034133/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "valkai-startup-americaine-agents-ia-pharmacie",
+    "title": "Valkai : les agents IA new-yorkais qui accélèrent le médicament",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Valkai",
+    "startups": [
+      {
+        "nom": "Valkai",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
+      "https://cryptobriefing.com/valkai-1-5b-valuation-series-b/",
+      "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "https://finance.yahoo.com/technology/ai/articles/abbvie-partners-valkai-apply-advanced-130000670.html",
+      "https://pulse2.com/valkai-raises-over-250-million-from-sequoia-capital-index-ventures-and-andreessen-horowitz-to-accelerate-drug-development-with-ai-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/valkai-startup-americaine-agents-ia-pharmacie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3058436",
+      "auteur": "SilvanaGodoy",
+      "url": "https://pixabay.com/photos/equipment-medicine-technology-3058436/"
+    }
   }
 ]
