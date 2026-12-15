@@ -27575,5 +27575,47 @@
       "auteur": "derwiki",
       "url": "https://pixabay.com/photos/sunrise-city-water-san-francisco-3495775/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "applications-bureau-chatgpt-claude-copilot-donnees-local-ou-cloud-pme",
+    "title": "ChatGPT, Claude ou Copilot sur le PC : vos données restent-elles en local ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : applications d'IA de bureau, traitement local ou cloud",
+    "question": "Quand on installe ChatGPT, Claude ou Copilot sur le PC, les données de l'entreprise restent-elles en local ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.lebigdata.fr/comment-telecharger-et-installer-chatgpt-work-sur-windows-et-macos",
+    "solutions_comparees": [
+      "ChatGPT (application de bureau, ChatGPT Work)",
+      "Claude Desktop",
+      "PC Copilot+",
+      "Ollama",
+      "Mistral Vibe",
+      "Nextcloud Assistant",
+      "Infomaniak Euria",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://support.claude.com/en/articles/10065433-installing-claude-desktop",
+      "https://help.openai.com/fr-fr/articles/9982051-utiliser-lapplication-chatgpt-pour-windows",
+      "https://www.lebigdata.fr/comment-telecharger-et-installer-chatgpt-work-sur-windows-et-macos",
+      "https://claude.com/pricing",
+      "https://ollama.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://nextcloud.com/assistant/",
+      "https://www.infomaniak.com/fr/euria",
+      "https://zeydo.fr/local-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/applications-bureau-chatgpt-claude-copilot-donnees-local-ou-cloud-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2557466",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/laptop-code-programming-computer-2557466/"
+    }
   }
 ]
