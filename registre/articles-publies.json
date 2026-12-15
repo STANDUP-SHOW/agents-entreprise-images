@@ -27369,5 +27369,36 @@
       "auteur": "whitfieldink",
       "url": "https://pixabay.com/photos/aging-elderly-senior-aged-person-2379003/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "antares-startup-americaine-microreacteurs-nucleaires",
+    "title": "Antares : des microréacteurs nucléaires fabriqués en série",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Antares",
+    "startups": [
+      {
+        "nom": "Antares",
+        "site": "antaresindustries.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.tmcnet.com/usubmit/2026/12/14/10495551.htm",
+      "https://techcrunch.com/2026/07/27/antares-raises-470m-to-build-nuclear-reactors-for-the-u-s-military/",
+      "https://thenextweb.com/news/antares-470m-series-c-nuclear-microreactors-military",
+      "https://finance.yahoo.com/energy/articles/antares-nuclear-announces-multi-triso-130000374.html",
+      "https://www.maddyness.com/2026/03/10/nucleaire-jimmy-energy-securise-80-millions-deuros-pour-ses-micro-reacteurs/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/antares-startup-americaine-microreacteurs-nucleaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6798207",
+      "auteur": "JamesQube",
+      "url": "https://pixabay.com/photos/nuclear-power-plant-nuclear-power-6798207/"
+    }
   }
 ]
