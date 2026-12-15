@@ -27267,5 +27267,27 @@
       "auteur_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
       "url": "https://pixabay.com/photos/laptop-work-hands-computer-6516513/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "agents-ia-plus-moitie-commandes-postes-travail-entreprise-rapport-bloom",
+    "title": "Agents IA : plus de la moitié des commandes sur les PC d'entreprise",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "evenement": "Bloom Security – rapport « Bloom's Atlas » sur les agents IA sur 10 000 postes de travail (14/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+      "https://thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints",
+      "https://hackernoon.com/blooms-atlas-report-shows-ai-agents-now-issue-most-shell-commands-on-corporate-laptops"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agents-ia-plus-moitie-commandes-postes-travail-entreprise-rapport-bloom.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1280538",
+      "auteur": "freephotocc",
+      "auteur_url": "https://pixabay.com/users/freephotocc-2275370/",
+      "url": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/"
+    }
   }
 ]
