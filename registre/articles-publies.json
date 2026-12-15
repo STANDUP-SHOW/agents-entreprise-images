@@ -27734,5 +27734,41 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/dentist-dental-chair-clinic-medical-2589771/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agence-evenementielle-agent-ia-taches-devis-planning-budget",
+    "title": "Agence événementielle : quelles tâches confier à un agent IA, du devis au jour J ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans une agence événementielle (devis, conducteur, budget, FAQ participants)",
+    "question": "Quelles tâches une agence événementielle peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.deplacementspros.com/mice/evenementiel-l-ia-s-impose-la-france-doit-consolider-sa-dynamique",
+    "solutions_comparees": [
+      "Cvent (CventIQ)",
+      "Eventbrite",
+      "Swapcard",
+      "Mistral AI (Vibe)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.deplacementspros.com/mice/evenementiel-l-ia-s-impose-la-france-doit-consolider-sa-dynamique",
+      "https://www.cvent.com/en/cventiq",
+      "https://www.eventbrite.com/organizer/pricing/",
+      "https://www.swapcard.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.weezevent.com/fr/",
+      "https://zeydo.fr/agents/agent-devis-evenement"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agence-evenementielle-agent-ia-taches-devis-planning-budget.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9419524",
+      "auteur": "u_8fkpeigjkp",
+      "url": "https://pixabay.com/photos/top-event-management-event-management-9419524/"
+    }
   }
 ]
