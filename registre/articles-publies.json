@@ -27340,5 +27340,34 @@
       "auteur": "gyansingh13",
       "url": "https://pixabay.com/photos/hospital-beds-medical-equipment-6398578/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "solace-startup-americaine-accompagnement-patients",
+    "title": "Solace : la startup qui guide les patients dans le système de santé",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Solace",
+    "startups": [
+      {
+        "nom": "Solace",
+        "site": "solace.health"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://hitconsultant.net/?p=94545",
+      "https://hlth.com/insights/news/solace-health-raises-130m-in-series-c-led-by-ivp-surpasses-1b-valuation-2026-02-11",
+      "https://www.solace.health/faq"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/solace-startup-americaine-accompagnement-patients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2379003",
+      "auteur": "whitfieldink",
+      "url": "https://pixabay.com/photos/aging-elderly-senior-aged-person-2379003/"
+    }
   }
 ]
