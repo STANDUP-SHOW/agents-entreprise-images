@@ -27459,5 +27459,34 @@
       "auteur": "AhmadArdity",
       "url": "https://pixabay.com/photos/credit-card-payment-credit-card-1730085/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "genspark-startup-americaine-espace-travail-ia",
+    "title": "Genspark : l'espace de travail IA passé à 250 M$ de revenus en un an",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Genspark",
+    "startups": [
+      {
+        "nom": "Genspark",
+        "site": "genspark.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techintelpro.com/AI/Agentic-AI/gensparkai-extends-series-b-to-485m-at-26b-valuation-appoints-cro",
+      "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+      "https://siliconangle.com/2026/05/18/multiplayer-ai-startup-dust-swipes-40m-funding-help-enterprises-move-beyond-isolated-ai-assistants/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/genspark-startup-americaine-espace-travail-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2578008",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-woman-eyeglasses-laptop-2578008/"
+    }
   }
 ]
