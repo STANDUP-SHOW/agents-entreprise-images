@@ -27400,5 +27400,35 @@
       "auteur": "JamesQube",
       "url": "https://pixabay.com/photos/nuclear-power-plant-nuclear-power-6798207/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "curium-startup-americaine-visibilite-marques-ia",
+    "title": "Curium : la startup qui fait recommander les marques par les IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Curium",
+    "startups": [
+      {
+        "nom": "Curium",
+        "site": "curium.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/curium-raises-9-million-seed-funding-led-by-general-catalyst-to-help-brands-win-ai-search-recommendations/",
+      "https://www.unite.ai/curium-9-million-seed-ai-search-optimization/",
+      "https://www.pymnts.com/startups/2026/curium-raises-9-million-to-help-brands-get-recommended-by-ai/",
+      "https://www.journaldunet.com/seo/1555503-geo-comment-suivre-et-optimiser-sa-visibilite-ia/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/curium-startup-americaine-visibilite-marques-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "441010",
+      "auteur": "Nappiness",
+      "url": "https://pixabay.com/photos/brainstorming-business-professional-441010/"
+    }
   }
 ]
