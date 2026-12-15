@@ -27154,5 +27154,27 @@
       "auteur_url": "https://pixabay.com/users/jarmoluk-143740/",
       "url": "https://pixabay.com/photos/document-agreement-documents-sign-428335/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "bereal-oriane-mainard-directrice-generale-voodoo-alexandre-yazdi",
+    "title": "BeReal : Oriane Mainard prend la tête de l'appli rachetée par Voodoo",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "BeReal (Voodoo) – nomination d'Oriane Mainard directrice générale, succède à Alexandre Yazdi (14/12/2026)",
+    "sources": [
+      "https://www.maddyness.com/2026/12/14/oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal/",
+      "https://viuz.com/annonce/bereal-annonce-la-nomination-doriane-mainard-en-tant-que-directrice-generale/",
+      "https://www.cbnews.fr/mouvements/oriane-mainard-nouvelle-pdg-bereal"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bereal-oriane-mainard-directrice-generale-voodoo-alexandre-yazdi.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2557410",
+      "auteur": "StockSnap",
+      "auteur_url": "https://pixabay.com/users/StockSnap-894430/",
+      "url": "https://pixabay.com/photos/people-friends-happy-men-boys-2557410/"
+    }
   }
 ]
