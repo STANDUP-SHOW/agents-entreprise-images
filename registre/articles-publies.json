@@ -27311,5 +27311,34 @@
       "auteur_url": "https://pixabay.com/users/ildelinares-21887562/",
       "url": "https://pixabay.com/photos/laptop-keyboard-typing-computer-6306286/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "opmed-startup-americaine-planification-hopitaux-ia",
+    "title": "Opmed : la startup de Boston qui replanifie les blocs opératoires",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Opmed",
+    "startups": [
+      {
+        "nom": "Opmed",
+        "site": "opmed.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents",
+      "https://www.unite.ai/opmed-30-million-series-b-hospital-scheduling/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/opmed-startup-americaine-planification-hopitaux-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6398578",
+      "auteur": "gyansingh13",
+      "url": "https://pixabay.com/photos/hospital-beds-medical-equipment-6398578/"
+    }
   }
 ]
