@@ -27430,5 +27430,34 @@
       "auteur": "Nappiness",
       "url": "https://pixabay.com/photos/brainstorming-business-professional-441010/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "impact-card-startup-americaine-carte-credit-universites",
+    "title": "Impact Card : la carte de crédit qui finance les universités",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Impact Card",
+    "startups": [
+      {
+        "nom": "Impact Card",
+        "site": "myimpactcard.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/small-business/articles/impact-card-raises-6-5-130000030.html",
+      "https://pulse2.com/impact-card-raises-more-than-6-5-million-to-launch-university-credit-card-platform-in-2027/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/impact-card-startup-americaine-carte-credit-universites.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1730085",
+      "auteur": "AhmadArdity",
+      "url": "https://pixabay.com/photos/credit-card-payment-credit-card-1730085/"
+    }
   }
 ]
