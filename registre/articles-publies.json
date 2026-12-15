@@ -27106,5 +27106,29 @@
     "category_slug": "questions-pme-ia",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ceder-transmettre-pme-agents-ia-abonnements-donnees-repreneur.webp"
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cma-oblige-meta-garder-agents-ia-rivaux-whatsapp-muse-royaume-uni",
+    "title": "WhatsApp : Londres oblige Meta à garder les agents IA rivaux de Muse",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "CMA – mesures provisoires imposant à Meta l'accès des agents IA rivaux à WhatsApp (14/12/2026)",
+    "sources": [
+      "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+      "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "https://cryptobriefing.com/cma-orders-meta-whatsapp-rival-ai-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cma-oblige-meta-garder-agents-ia-rivaux-whatsapp-muse-royaume-uni.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4246954",
+      "auteur": "Averyanovphoto",
+      "auteur_url": "https://pixabay.com/users/Averyanovphoto-12664159/",
+      "url": "https://pixabay.com/photos/woman-coffee-phone-portrait-lady-4246954/"
+    }
   }
 ]
