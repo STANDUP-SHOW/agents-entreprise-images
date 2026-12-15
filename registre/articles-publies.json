@@ -27289,5 +27289,27 @@
       "auteur_url": "https://pixabay.com/users/freephotocc-2275370/",
       "url": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inesia-agents-ia-cyberattaques-prix-modiques-anssi-premiers-rapports",
+    "title": "INESIA : des agents IA capables d'attaquer pour quelques dollars",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "INESIA – premiers rapports techniques sur les capacités cyberoffensives des agents IA (ANSSI, PEReN, Inria ; publiés 14/12/2026)",
+    "sources": [
+      "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/",
+      "https://www.silicon.fr/cybersecurite-1371/cybersecurite-agents-armes-linesia-livre-son-premier-diagnostic-des-risques-de-lia-231140",
+      "https://www.sgdsn.gouv.fr/publications/evaluation-des-competences-cyber-dagents-ia-bases-sur-des-modeles-frontiere-travers"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inesia-agents-ia-cyberattaques-prix-modiques-anssi-premiers-rapports.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6306286",
+      "auteur": "ildelinares",
+      "auteur_url": "https://pixabay.com/users/ildelinares-21887562/",
+      "url": "https://pixabay.com/photos/laptop-keyboard-typing-computer-6306286/"
+    }
   }
 ]
