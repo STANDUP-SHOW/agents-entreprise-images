@@ -27130,5 +27130,29 @@
       "auteur_url": "https://pixabay.com/users/Averyanovphoto-12664159/",
       "url": "https://pixabay.com/photos/woman-coffee-phone-portrait-lady-4246954/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cloudflare-contrat-8-6-milliards-dollars-calcul-cpu-agents-ia",
+    "title": "Cloudflare décroche 8,6 milliards de dollars de calcul CPU pour l'IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Cloudflare – accord de 8,6 Md$ sur 7 ans (7,9 Md$ CPU + 750 M$ cloud) avec une entreprise d'IA américaine non nommée (14/12/2026)",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+      "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company",
+      "https://www.securities.io/cloudflares-seven-year-ai-compute-pact-tops-8-6-billion/",
+      "https://finance.yahoo.com/technology/ai/articles/cloudflare-stock-rises-4-8-220135890.html",
+      "https://cryptobriefing.com/cloudflare-signs-86b-computing-deal-with-major-us-ai-lab/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cloudflare-contrat-8-6-milliards-dollars-calcul-cpu-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "428335",
+      "auteur": "jarmoluk",
+      "auteur_url": "https://pixabay.com/users/jarmoluk-143740/",
+      "url": "https://pixabay.com/photos/document-agreement-documents-sign-428335/"
+    }
   }
 ]
