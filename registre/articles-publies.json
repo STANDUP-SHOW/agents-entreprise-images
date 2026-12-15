@@ -27222,5 +27222,28 @@
       "auteur_url": "https://pixabay.com/users/techvaran-19017565/",
       "url": "https://pixabay.com/photos/manager-man-explaining-speak-talk-6466712/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "monzo-leve-500-millions-dollars-valorisation-9-4-milliards-expansion-europe",
+    "title": "Monzo lève 500 millions de dollars et vise l'Europe continentale",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Monzo – levée d'environ 500 M$ (487 M$ selon Bloomberg) menée par D. E. Shaw Ventures, valorisation 9,4 Md$ (14/12/2026)",
+    "sources": [
+      "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/",
+      "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/",
+      "https://thepaypers.com/fintech/news/monzo-secures-eur-453-million-at-eur-86-billion-valuation-to-expand-in-europe",
+      "https://cryptobriefing.com/monzo-raises-487-million-9-4-billion-valuation/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/monzo-leve-500-millions-dollars-valorisation-9-4-milliards-expansion-europe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7064493",
+      "auteur": "fietzfotos",
+      "auteur_url": "https://pixabay.com/users/fietzfotos-6795508/",
+      "url": "https://pixabay.com/photos/road-morning-light-reflection-7064493/"
+    }
   }
 ]
