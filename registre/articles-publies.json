@@ -27519,5 +27519,61 @@
       "auteur": "analogicus",
       "url": "https://pixabay.com/photos/graphics-card-computer-parts-6995934/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-licornes-2026-2026-12-15",
+    "title": "5 startups américaines valorisées au moins 1 Md$ en 2026 à suivre",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups valorisées au moins 1 Md$ en 2026",
+    "startups": [
+      {
+        "nom": "Genspark",
+        "site": "genspark.ai"
+      },
+      {
+        "nom": "Solace",
+        "site": "solace.health"
+      },
+      {
+        "nom": "Omni",
+        "site": "omni.co"
+      },
+      {
+        "nom": "Positron",
+        "site": "positron.ai"
+      },
+      {
+        "nom": "Antares",
+        "site": "antaresindustries.com"
+      }
+    ],
+    "theme": "Startups américaines fondées après 2020 valorisées au moins 1 Md$ en 2026 (bureautique IA, santé, analyse de données, puces, nucléaire)",
+    "sources": [
+      "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+      "https://techintelpro.com/AI/Agentic-AI/gensparkai-extends-series-b-to-485m-at-26b-valuation-appoints-cro",
+      "https://hitconsultant.net/?p=94545",
+      "https://hlth.com/insights/news/solace-health-raises-130m-in-series-c-led-by-ivp-surpasses-1b-valuation-2026-02-11",
+      "https://omni.co/blog/press-release-omni-series-c-funding",
+      "https://siliconangle.com/?p=741793",
+      "https://techcrunch.com/?p=3089440",
+      "https://www.eweek.com/news/positron-230m-ai-funding/",
+      "https://pulse2.com/positron-ai-raises-875-million-series-c-at-5-billion-valuation-to-scale-memory-first-ai-inference-chips/",
+      "https://www.alleywatch.com/2026/09/the-weekly-notable-startup-funding-report-9-14-26/",
+      "https://techcrunch.com/2026/07/27/antares-raises-470m-to-build-nuclear-reactors-for-the-u-s-military/",
+      "https://www.tmcnet.com/usubmit/2026/12/14/10495551.htm",
+      "https://siliconangle.com/2026/05/18/multiplayer-ai-startup-dust-swipes-40m-funding-help-enterprises-move-beyond-isolated-ai-assistants/",
+      "https://www.maddyness.com/2026/03/10/nucleaire-jimmy-energy-securise-80-millions-deuros-pour-ses-micro-reacteurs/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-licornes-2026-2026-12-15.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3495775",
+      "auteur": "derwiki",
+      "url": "https://pixabay.com/photos/sunrise-city-water-san-francisco-3495775/"
+    }
   }
 ]
