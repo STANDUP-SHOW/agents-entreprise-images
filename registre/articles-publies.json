@@ -27488,5 +27488,36 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-woman-eyeglasses-laptop-2578008/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-modal-calcul-ia-facture-seconde",
+    "title": "Business model de Modal : le calcul IA facturé à la seconde",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Modal",
+    "startups": [
+      {
+        "nom": "Modal",
+        "site": "modal.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
+      "https://runtimewire.com/article/modal-750m-series-d-1b-run-rate",
+      "https://siliconangle.com/2026/05/21/serverless-ai-infrastructure-startup-modal-labs-seals-355m-funding-round/",
+      "https://modal.com/pricing",
+      "https://pulse2.com/mistral-ai-acquiring-koyeb-to-advance-buildout-of-ai-infrastructure/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-modal-calcul-ia-facture-seconde.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6995934",
+      "auteur": "analogicus",
+      "url": "https://pixabay.com/photos/graphics-card-computer-parts-6995934/"
+    }
   }
 ]
