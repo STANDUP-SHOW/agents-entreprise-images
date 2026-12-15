@@ -27696,5 +27696,43 @@
       "auteur": "TheDigitalWay",
       "url": "https://pixabay.com/photos/office-contract-computer-phone-1575874/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cabinet-dentaire-agent-ia-taches-devis-rendez-vous-secretariat",
+    "title": "Cabinet dentaire : quelles tâches confier à un agent IA, de l'accueil aux devis ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA dans un cabinet dentaire (accueil, devis, ententes préalables, laboratoire)",
+    "question": "Quelles tâches un cabinet dentaire peut-il confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.eesel.ai/fr/blog/receptionniste-ia-pour-dentistes",
+    "solutions_comparees": [
+      "Weave",
+      "Smith.ai",
+      "Doctolib (assistant téléphonique)",
+      "AINORA",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.clubic.com/actualite-589885-fini-les-appels-sans-reponse-chez-le-medecin-grace-a-l-assistant-intelligent-de-doctolib.html",
+      "https://en-contact.com/in-france-doctolib-launches-its-ai-telephone-assistant-priced-at-euro99-per-month-including-vat",
+      "https://www.eesel.ai/fr/blog/receptionniste-ia-pour-dentistes",
+      "https://telquel.ma/2026/05/07/lintelligence-artificielle-va-t-elle-transformer-le-cabinet-dentaire_1988356",
+      "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/dentiste",
+      "https://www.getweave.com/plans/",
+      "https://smith.ai/pricing/ai-receptionist",
+      "https://ainora.lt/fr/accueil-telephonique-cabinets-dentaires",
+      "https://zeydo.fr/agents/assistant-cabinet-dentaire"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-dentaire-agent-ia-taches-devis-rendez-vous-secretariat.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2589771",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/dentist-dental-chair-clinic-medical-2589771/"
+    }
   }
 ]
