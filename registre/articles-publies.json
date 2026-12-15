@@ -27176,5 +27176,28 @@
       "auteur_url": "https://pixabay.com/users/StockSnap-894430/",
       "url": "https://pixabay.com/photos/people-friends-happy-men-boys-2557410/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "clickhouse-leve-500-millions-dollars-valorisation-25-milliards-donnees-agents-ia",
+    "title": "ClickHouse lève 500 millions de dollars et vaut 25 milliards",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "ClickHouse – série E de 500 M$ menée par Goldman Sachs Alternatives, valorisation 25 Md$ (14/12/2026)",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/clickhouse-raises-500-million-series-140000999.html",
+      "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+      "https://www.crn.com/news/ai/2026/cloud-database-star-clickhouse-boosts-its-valuation-to-25b-with-latest-funding-round",
+      "https://finance.yahoo.com/technology/articles/clickhouse-raises-500-million-ceo-153200621.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/clickhouse-leve-500-millions-dollars-valorisation-25-milliards-donnees-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5837248",
+      "auteur": "Tumisu",
+      "auteur_url": "https://pixabay.com/users/Tumisu-148124/",
+      "url": "https://pixabay.com/photos/computer-statistics-traffic-5837248/"
+    }
   }
 ]
