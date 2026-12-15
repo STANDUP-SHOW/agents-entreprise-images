@@ -27199,5 +27199,28 @@
       "auteur_url": "https://pixabay.com/users/Tumisu-148124/",
       "url": "https://pixabay.com/photos/computer-statistics-traffic-5837248/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "perplexity-valorisation-35-milliards-dollars-nvidia-agents-ia-entreprises",
+    "title": "Perplexity vaut 35 milliards de dollars avec le soutien de Nvidia",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Perplexity – tour à 35 Md$ de valorisation avec Nvidia, bilan 2026 d'Aravind Srinivas (14/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+      "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/",
+      "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/perplexity-valorisation-35-milliards-dollars-nvidia-agents-ia-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6466712",
+      "auteur": "techvaran",
+      "auteur_url": "https://pixabay.com/users/techvaran-19017565/",
+      "url": "https://pixabay.com/photos/manager-man-explaining-speak-talk-6466712/"
+    }
   }
 ]
