@@ -27658,5 +27658,43 @@
       "auteur": "ua_Bob_Dmyt_ua",
       "url": "https://pixabay.com/photos/team-friendship-group-hands-4529717/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-signer-documents-signature-electronique-nom-entreprise-pme",
+    "title": "Peut-on laisser un agent IA signer des documents au nom de l'entreprise ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : signature électronique par un agent IA (eIDAS, délégation, cachet)",
+    "question": "Peut-on laisser un agent IA signer des documents au nom de l'entreprise ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://wavect.io/es/blog/ai-agent-eidas-signature-integration.md",
+    "solutions_comparees": [
+      "Docusign (eSignature, IAM, MCP)",
+      "Claude (Anthropic)",
+      "Youtrust (ex-Yousign)",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://kpmg.com/av/fr/avocats/eclairages/2023/01/valeur-juridique-de-la-signature-numerisee.html",
+      "https://www.lexisnexis.com/blogs/fr-juridique/b/droit-des-affaires/posts/signature-qualifiee-definition-fonctionnement",
+      "https://wavect.io/es/blog/ai-agent-eidas-signature-integration.md",
+      "https://youtrust.com/fr-fr/blog/mcp-et-signature-electronique",
+      "https://yousign.com/pricing",
+      "https://www.docusign.com/fr-fr/blog/docusign-mcp-ia-agentique",
+      "https://www.docusign.com/fr-fr/produits-et-tarifs",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-signer-documents-signature-electronique-nom-entreprise-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1575874",
+      "auteur": "TheDigitalWay",
+      "url": "https://pixabay.com/photos/office-contract-computer-phone-1575874/"
+    }
   }
 ]
