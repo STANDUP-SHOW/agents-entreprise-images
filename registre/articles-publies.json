@@ -27617,5 +27617,46 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/laptop-code-programming-computer-2557466/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "association-employeuse-agents-ia-tarifs-associatifs-donnees-adherents",
+    "title": "Association employeuse : quels agents IA, à quel prix et avec quelles règles ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agents IA dans une association employeuse (tarifs associatifs, TVA, données)",
+    "question": "Une association employeuse peut-elle utiliser des agents IA, à quel prix et avec quelles précautions ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.carenews.com/solidatech/evenements/l-ia-dans-les-associations-ce-que-revele-l-etude-france-generosites",
+    "solutions_comparees": [
+      "Google Workspace for Nonprofits",
+      "ChatGPT Business (tarif associatif)",
+      "Claude for Nonprofits",
+      "AssoConnect",
+      "Mistral Vibe",
+      "Solidatech",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.carenews.com/solidatech/evenements/l-ia-dans-les-associations-ce-que-revele-l-etude-france-generosites",
+      "https://support.google.com/nonprofits/answer/15873832",
+      "https://help.openai.com/en/articles/9359041-chatgpt-for-nonprofits",
+      "https://claude.com/blog/expanding-claude-for-nonprofits",
+      "https://www.assoconnect.com/tarifs/",
+      "https://mistral.ai/pricing",
+      "https://stripe.com/fr/resources/more/vat-for-french-associations",
+      "https://www.cnil.fr/fr/la-cnil-publie-un-nouveau-guide-pour-accompagner-les-associations",
+      "https://zeydo.fr/agents/association-operations-specialist",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/association-employeuse-agents-ia-tarifs-associatifs-donnees-adherents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4529717",
+      "auteur": "ua_Bob_Dmyt_ua",
+      "url": "https://pixabay.com/photos/team-friendship-group-hands-4529717/"
+    }
   }
 ]
