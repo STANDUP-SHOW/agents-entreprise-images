@@ -27245,5 +27245,27 @@
       "auteur_url": "https://pixabay.com/users/fietzfotos-6795508/",
       "url": "https://pixabay.com/photos/road-morning-light-reflection-7064493/"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-skydive-chatgpt-pilote-mac-temps-reel-agent-ia-voix",
+    "title": "Skydive : ChatGPT pilote un Mac en temps réel, dix fois plus vite",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – lancement de Skydive (ChatGPT pilote un Mac en temps réel, GPT-6.1 Terra) (14/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+      "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-skydive-chatgpt-pilote-mac-temps-reel-agent-ia-voix.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6516513",
+      "auteur": "Engin_Akyurt",
+      "auteur_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+      "url": "https://pixabay.com/photos/laptop-work-hands-computer-6516513/"
+    }
   }
 ]
