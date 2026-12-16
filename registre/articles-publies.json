@@ -27994,5 +27994,35 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/chairs-conference-room-empty-2181919/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ora-startup-americaine-sites-web-agents-ia",
+    "title": "Ora : la startup qui prépare les sites web à la visite des agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Ora",
+    "startups": [
+      {
+        "nom": "Ora",
+        "site": "ora.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "https://www.rttnews.com/3720362/ora-raises-75-mln-at-435mln-valuation-to-boost-agent-friendly-websites.aspx",
+      "https://www.unite.ai/ora-raises-75m-across-seed-and-series-a-to-build-an-agent-ready-web/",
+      "https://ora.ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ora-startup-americaine-sites-web-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2181977",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/chairs-table-empty-interior-design-2181977/"
+    }
   }
 ]
