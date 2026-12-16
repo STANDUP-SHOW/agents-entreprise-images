@@ -28329,5 +28329,42 @@
       "auteur": "Lehoo88",
       "url": "https://pixabay.com/photos/tissue-factory-manufacture-6537455/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "exposant-salon-professionnel-agent-ia-contacts-relance-avant-apres",
+    "title": "Exposant sur un salon professionnel : que confier à un agent IA avant, pendant et après ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : exposant sur un salon, capture et relance des contacts par un agent IA",
+    "question": "Que peut confier une PME exposante à un agent IA avant, pendant et après un salon professionnel ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://wavecnct.com/fr/blog/comment-capturer-des-leads-lors-d-un-salon-professionnel-2026",
+    "solutions_comparees": [
+      "Popl",
+      "HubSpot Sales Hub",
+      "lemlist",
+      "Brevo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://wavecnct.com/fr/blog/comment-capturer-des-leads-lors-d-un-salon-professionnel-2026",
+      "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+      "https://www.popl.co/pricing",
+      "https://www.hubspot.fr/pricing/sales",
+      "https://www.lemlist.com/pricing",
+      "https://www.brevo.com/fr/pricing/",
+      "https://zeydo.fr/agents/lead-qualifier",
+      "https://zeydo.fr/agents/agent-relance-prospects"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/exposant-salon-professionnel-agent-ia-contacts-relance-avant-apres.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3518465",
+      "auteur": "SNCR_GROUP",
+      "url": "https://pixabay.com/photos/conference-people-mass-business-3518465/"
+    }
   }
 ]
