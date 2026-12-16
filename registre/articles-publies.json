@@ -27899,5 +27899,26 @@
       "auteur": "freestocks-photos",
       "url": "https://pixabay.com/photos/car-driving-driver-steering-wheel-2942982/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gemini-mac-computer-use-gratuit-agent-ia-hors-europe",
+    "title": "Gemini pilote gratuitement le Mac, mais l'Europe reste exclue",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google – computer use de Gemini pour Mac gratuit (US, Inde, Japon, Corée ; hors Europe) + intégrations Apple – 15/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+      "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gemini-mac-computer-use-gratuit-agent-ia-hors-europe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7671984",
+      "auteur": "spharma",
+      "url": "https://pixabay.com/photos/woman-laptop-desk-office-work-7671984/"
+    }
   }
 ]
