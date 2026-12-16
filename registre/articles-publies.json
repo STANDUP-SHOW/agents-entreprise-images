@@ -28468,5 +28468,25 @@
       "plateforme": "visuel officiel ZeyDo",
       "url": "https://zeydo.fr/pages/box-zeydo-pack.webp"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "manuel-geo",
+    "type": "observatoire",
+    "slug": "observatoire-levees-fonds-agents-ia-novembre-2026",
+    "title": "Levées de fonds des agents IA : le bilan de novembre 2026",
+    "category_slug": "levees-de-fonds",
+    "mode": "original",
+    "evenement": "Observatoire mensuel des levées de fonds agents IA – novembre 2026",
+    "sources": [
+      "https://agents-entreprise.fr/rubrique/levees-de-fonds"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/observatoire-levees-fonds-agents-ia-novembre-2026.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3184798",
+      "auteur": "cegoh",
+      "url": "https://pixabay.com/photos/skyscrapers-singapore-city-sky-3184798/"
+    }
   }
 ]
