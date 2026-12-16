@@ -27770,5 +27770,27 @@
       "auteur": "u_8fkpeigjkp",
       "url": "https://pixabay.com/photos/top-event-management-event-management-9419524/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mistral-ai-emprunte-229-millions-euros-garantie-etat-calcul-les-ulis",
+    "title": "Mistral AI emprunte 229 millions d'euros avec la garantie de l'État",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Mistral AI – dette bancaire 229 M€ garantie par l'État (GPS Bpifrance) – cluster des Ulis – 15/12/2026",
+    "sources": [
+      "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+      "https://www.lefigaro.fr/flash-eco/mistral-annonce-un-financement-de-229-millions-d-euros-pour-une-de-ses-infrastructures-de-calcul-20261215",
+      "https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/",
+      "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mistral-ai-emprunte-229-millions-euros-garantie-etat-calcul-les-ulis.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1868003",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/adult-blur-close-up-focus-hands-1868003/"
+    }
   }
 ]
