@@ -28082,5 +28082,34 @@
       "auteur": "johnNaturePhotos",
       "url": "https://pixabay.com/photos/sea-ship-water-sunset-sky-blue-4257204/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "rapidflare-startup-americaine-agents-ia-electronique",
+    "title": "Rapidflare : des agents IA pour vendre les composants électroniques",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Rapidflare",
+    "startups": [
+      {
+        "nom": "Rapidflare",
+        "site": "rapidflare.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/rapidflare-raises-5-7m-seed-to-expand-ai-agents-in-electronics/",
+      "https://www.streetinsider.com/Press+Releases/Rapidflare+Launches+Rapidbench%2C+a+Benchmark+for+AI+Agents+Answering+Electronics+Product+Queries/27337422.html",
+      "https://br.advfn.com/noticias/PRNUS/2026/artigo/98330794"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rapidflare-startup-americaine-agents-ia-electronique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "316051",
+      "auteur": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/production-floor-manufacturing-316051/"
+    }
   }
 ]
