@@ -27835,5 +27835,27 @@
       "auteur": "652234",
       "url": "https://pixabay.com/photos/architecture-power-plant-factory-1719529/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "360learning-rachete-simbel-formation-presentiel-agents-ia-rh",
+    "title": "360Learning rachète Simbel pour confier la formation aux agents IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "360Learning – acquisition de Simbel (TMS formation présentielle) – 15/12/2026",
+    "sources": [
+      "https://tech.eu/2026/12/15/360learning-acquires-simbel-to-bring-in-person-training-into-its-learning-platform/",
+      "https://thenextweb.com/news/360learning-acquires-simbel-training-management",
+      "https://www.lemondeinformatique.fr/it-direction/360learning-rachete-simbel-pour-unifier-la-gestion-de-la-formation-en-entreprise",
+      "https://www.maddyness.com/2026/12/15/apres-les-rachats-de-looop-et-delamp-360learning-met-la-main-sur-simbel/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/360learning-rachete-simbel-formation-presentiel-agents-ia-rh.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3986809",
+      "auteur": "LeeJeongSoo",
+      "url": "https://pixabay.com/photos/lecture-instructor-lecture-room-3986809/"
+    }
   }
 ]
