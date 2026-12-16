@@ -27857,5 +27857,26 @@
       "auteur": "LeeJeongSoo",
       "url": "https://pixabay.com/photos/lecture-instructor-lecture-room-3986809/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "meta-amende-275-millions-euros-adloox-verification-publicitaire-france",
+    "title": "Meta écope de 275 millions d'euros d'amende pour avoir écarté Adloox",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Autorité de la concurrence – amende de 275 M€ contre Meta (vérification publicitaire, Adloox/P39 France) – 15/12/2026",
+    "sources": [
+      "https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives/",
+      "https://thenextweb.com/news/meta-275m-fine-france-ad-verification",
+      "https://www.securities.io/meta-fined-275-million-in-france-over-ad-verification-access/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/meta-amende-275-millions-euros-adloox-verification-publicitaire-france.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7499911",
+      "auteur": "sergeitokmakov",
+      "url": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/"
+    }
   }
 ]
