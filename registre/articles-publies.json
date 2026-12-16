@@ -28366,5 +28366,42 @@
       "auteur": "SNCR_GROUP",
       "url": "https://pixabay.com/photos/conference-people-mass-business-3518465/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "secretariat-externalise-ou-agent-ia-cout-tpe",
+    "title": "Secrétariat externalisé ou agent IA : lequel coûte le moins cher à une TPE ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : coût comparé d'un secrétariat externalisé et d'un agent IA pour une TPE",
+    "question": "Pour une TPE, un secrétariat externalisé ou un agent IA coûte-t-il le moins cher ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.plateya.fr/blog/detail/secretariat-externalise-loption-ideale-pour-les-tpe-et-pme",
+    "solutions_comparees": [
+      "Ruby",
+      "Smith.ai",
+      "Plateya",
+      "CloudTalk",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.plateya.fr/blog/detail/secretariat-externalise-loption-ideale-pour-les-tpe-et-pme",
+      "https://www.plateya.fr/",
+      "https://www.cloudtalk.io/fr/blog/combien-coute-un-service-de-secretariat-telephonique-ia/",
+      "https://www.ruby.com/pricing/",
+      "https://smith.ai/pricing",
+      "https://zeydo.fr/standard-telephonique",
+      "https://zeydo.fr/agents/assistant-administratif",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/secretariat-externalise-ou-agent-ia-cout-tpe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3594206",
+      "auteur": "Alexas_Fotos",
+      "url": "https://pixabay.com/photos/telephone-vintage-monochrome-phone-3594206/"
+    }
   }
 ]
