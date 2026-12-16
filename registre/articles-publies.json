@@ -27878,5 +27878,26 @@
       "auteur": "sergeitokmakov",
       "url": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "qualcomm-rachete-aimotive-stellantis-conduite-autonome-snapdragon-ride",
+    "title": "Qualcomm rachète aiMotive : Stellantis délègue sa conduite autonome",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Qualcomm – finalisation du rachat d'aiMotive auprès de Stellantis – 15/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis",
+      "https://www.unite.ai/qualcomm-closes-aimotive-deal-to-add-driving-ai-and-simulation/",
+      "https://www.autocarpro.in/news/qualcomm-completes-acquisition-of-aimotive-from-stellantis-136593"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/qualcomm-rachete-aimotive-stellantis-conduite-autonome-snapdragon-ride.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2942982",
+      "auteur": "freestocks-photos",
+      "url": "https://pixabay.com/photos/car-driving-driver-steering-wheel-2942982/"
+    }
   }
 ]
