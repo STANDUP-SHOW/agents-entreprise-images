@@ -28219,5 +28219,42 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/transamerica-pyramid-skyline-city-1633204/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "clinique-veterinaire-agent-ia-taches-accueil-rappels-devis-comptes-rendus",
+    "title": "Clinique vétérinaire : quelles tâches confier à un agent IA sans toucher au soin ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'une clinique vétérinaire confiées à un agent IA",
+    "question": "Quelles tâches une clinique vétérinaire peut-elle confier à un agent IA, et lesquelles restent au vétérinaire ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.economiematin.fr/?p=212499",
+    "solutions_comparees": [
+      "ScribbleVet",
+      "VetRec",
+      "Vetup (Lia)",
+      "Mistral Le Chat Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.economiematin.fr/?p=212499",
+      "https://qualif.avf.educagri.fr/fileadmin/user_upload/EspaceMembres/Annexe_9_Secret.pdf",
+      "https://instinct.vet/products/scribblevet/",
+      "https://www.vetrec.io/pricing",
+      "https://www.vetup.fr/",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/auxiliaire-specialise-veterinaire",
+      "https://zeydo.fr/agents/auxiliaire-veterinaire-devis-soins-chirurgie"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/clinique-veterinaire-agent-ia-taches-accueil-rappels-devis-comptes-rendus.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1912874",
+      "auteur": "jaminriverside",
+      "url": "https://pixabay.com/photos/dog-veterinary-pet-animal-clinic-1912874/"
+    }
   }
 ]
