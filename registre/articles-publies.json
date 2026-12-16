@@ -27942,5 +27942,27 @@
       "auteur": "Myominthutourleader",
       "url": "https://pixabay.com/photos/adult-man-woman-people-indoors-3037982/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-economic-index-ia-productivite-20-pourcent-emploi-salaires",
+    "title": "Anthropic : l'IA dope la productivité, sans effet visible sur l'emploi",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – Economic Index « Undercurrents » (productivité +0,3 à 1 pt/an, pas d'effet emploi/salaires, indice mensuel) – 15/12/2026",
+    "sources": [
+      "https://www.unite.ai/anthropic-links-ai-to-productivity-growth-not-pay-or-unemployment/",
+      "https://www.unite.ai/anthropic-moves-its-economic-index-to-monthly-data-releases/",
+      "https://cryptobriefing.com/ai-boosts-productivity-over-20-in-exposed-us-industries-since-late-2022/",
+      "https://blockchain.news/news/anthropic-ai-productivity-growth-2026"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-economic-index-ia-productivite-20-pourcent-emploi-salaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4940829",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-civil-engineer-4940829/"
+    }
   }
 ]
