@@ -27964,5 +27964,35 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-civil-engineer-4940829/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "converge-startup-americaine-cyberassurance",
+    "title": "Converge : l'assureur new-yorkais qui tarifie le risque cyber par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Converge",
+    "startups": [
+      {
+        "nom": "Converge",
+        "site": "convergeins.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.insurancejournal.com/news/east/2026/12/15/895906.htm",
+      "https://www.insurancejournal.com/news/national/2026/12/15/895898.htm",
+      "https://www.unite.ai/converge-raises-25m-series-b-to-expand-ai-cyber-risk-models/",
+      "https://venturebeat.com/business/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/converge-startup-americaine-cyberassurance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2181919",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/chairs-conference-room-empty-2181919/"
+    }
   }
 ]
