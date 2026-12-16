@@ -28403,5 +28403,70 @@
       "auteur": "Alexas_Fotos",
       "url": "https://pixabay.com/photos/telephone-vintage-monochrome-phone-3594206/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "demande-max",
+    "type": "article-zeydo",
+    "slug": "quadri-zeydo-fr-collaborateurs-ia-imprimerie-arts-graphiques",
+    "title": "ZeyDo lance Quadri : 56 collaborateurs IA pour les imprimeries et les professionnels des arts graphiques",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "theme": "lancement-quadri",
+    "sources": [
+      "https://quadri.zeydo.fr/",
+      "https://quadri.zeydo.fr/desktop-commander",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/telephonie",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/quadri-zeydo-fr-collaborateurs-ia-imprimerie-arts-graphiques.webp",
+    "photo": {
+      "plateforme": "visuel officiel ZeyDo",
+      "url": "https://quadri.zeydo.fr/assets/heros-atelier.webp"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "demande-max",
+    "type": "article-zeydo",
+    "slug": "zphone-zeydo-forfaits-telephoniques-entreprise-appels-illimites",
+    "title": "Nouveauté ZeyDo : zPhone, deux forfaits téléphoniques à appels illimités pour les entreprises dès 14,90 € HT par mois",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "theme": "lancement-zphone",
+    "sources": [
+      "https://zeydo.fr/telephonie",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/pricing",
+      "https://quadri.zeydo.fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zphone-zeydo-forfaits-telephoniques-entreprise-appels-illimites.webp",
+    "photo": {
+      "plateforme": "visuel officiel ZeyDo",
+      "url": "https://zeydo.fr/pages/decor-call-center.webp"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "demande-max",
+    "type": "article-zeydo",
+    "slug": "zeydo-box-entreprise-16-32-64-128-go-ia-locale",
+    "title": "ZeyDo Box en entreprise : 16, 32, 64 ou 128 Go, quelle puissance pour installer vos collaborateurs IA ?",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "theme": "zeydo-box-gamme",
+    "sources": [
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security",
+      "https://quadri.zeydo.fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zeydo-box-entreprise-16-32-64-128-go-ia-locale.webp",
+    "photo": {
+      "plateforme": "visuel officiel ZeyDo",
+      "url": "https://zeydo.fr/pages/box-zeydo-pack.webp"
+    }
   }
 ]
