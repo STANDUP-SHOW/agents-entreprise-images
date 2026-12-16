@@ -28111,5 +28111,35 @@
       "auteur": "PublicDomainPictures",
       "url": "https://pixabay.com/photos/production-floor-manufacturing-316051/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "freebuff-startup-americaine-ia-gratuite-publicite",
+    "title": "Freebuff : l'IA gratuite pour tous, financée par la publicité",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Freebuff (ex-Codebuff)",
+    "startups": [
+      {
+        "nom": "Freebuff",
+        "site": "freebuff.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/freebuff-raises-13-3m-series-a-to-accelerate-hiring-and-marketing/",
+      "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/",
+      "https://freebuff.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/freebuff-startup-americaine-ia-gratuite-publicite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1807505",
+      "auteur": "sasint",
+      "url": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/"
+    }
   }
 ]
