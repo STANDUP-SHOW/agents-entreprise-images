@@ -27920,5 +27920,27 @@
       "auteur": "spharma",
       "url": "https://pixabay.com/photos/woman-laptop-desk-office-work-7671984/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-enterprise-signals-ecart-entreprises-agents-ia-76-pourcent",
+    "title": "OpenAI : les agents IA creusent l'écart entre les entreprises",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – rapport Enterprise Signals (écart frontier/typical 8,1x, agents 76 % des jetons) – 15/12/2026",
+    "sources": [
+      "https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/",
+      "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "https://cryptobriefing.com/openai-ai-usage-gap-frontier-firms/",
+      "https://www.nbcnews.com/tech/tech-news/divide-growing-businesses-use-ai-openai-finds-rcna614567"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-enterprise-signals-ecart-entreprises-agents-ia-76-pourcent.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3037982",
+      "auteur": "Myominthutourleader",
+      "url": "https://pixabay.com/photos/adult-man-woman-people-indoors-3037982/"
+    }
   }
 ]
