@@ -28053,5 +28053,34 @@
       "auteur": "WikimediaImages",
       "url": "https://pixabay.com/photos/integrated-circuit-device-chip-876099/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "atomarine-startup-americaine-data-centers-flottants",
+    "title": "Atomarine : des centres de données flottants alimentés par l'atome",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Atomarine",
+    "startups": [
+      {
+        "nom": "Atomarine",
+        "site": "atomarine.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/atomarine-raises-19m-for-nuclear-powered-floating-data-centers/",
+      "https://www.ycombinator.com/companies/atomarine",
+      "https://www.ycombinator.com/launches/Rwg-atomarine-floating-nuclear-data-centers"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/atomarine-startup-americaine-data-centers-flottants.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4257204",
+      "auteur": "johnNaturePhotos",
+      "url": "https://pixabay.com/photos/sea-ship-water-sunset-sky-blue-4257204/"
+    }
   }
 ]
