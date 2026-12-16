@@ -28256,5 +28256,42 @@
       "auteur": "jaminriverside",
       "url": "https://pixabay.com/photos/dog-veterinary-pet-animal-clinic-1912874/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "office-notarial-agent-ia-secret-professionnel-taches-donnees-clients",
+    "title": "Office notarial : que confier à un agent IA sans risquer le secret professionnel ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : office notarial, agent IA et secret professionnel (guide CSN, prêt NumerIA)",
+    "question": "Que peut confier un office notarial à un agent IA sans risquer le secret professionnel ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.banquedesterritoires.fr/blog-des-territoires/ia-notaires-profession-acte",
+    "solutions_comparees": [
+      "Harvey",
+      "Claude Team",
+      "Genapi (Septeo)",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.banquedesterritoires.fr/blog-des-territoires/ia-notaires-profession-acte",
+      "https://flandres-lys.notaires.fr/wp-content/uploads/2026/05/Actu-IA.pdf",
+      "https://www.fiducial.fr/Notariat/Logiciel-Notaire/Actualites-Signature/IA-notaire-menace-ou-opportunite-pour-les-etudes-notariales",
+      "https://www.harvey.ai/security",
+      "https://claude.com/pricing",
+      "https://www.genapi.fr/",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/clerc-de-notaire"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/office-notarial-agent-ia-secret-professionnel-taches-donnees-clients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6598540",
+      "auteur": "naor4040",
+      "url": "https://pixabay.com/photos/signing-paper-document-stamp-deal-6598540/"
+    }
   }
 ]
