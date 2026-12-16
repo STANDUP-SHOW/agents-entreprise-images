@@ -28293,5 +28293,41 @@
       "auteur": "naor4040",
       "url": "https://pixabay.com/photos/signing-paper-document-stamp-deal-6598540/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "controle-qualite-camera-ia-atelier-pme-local-ou-cloud",
+    "title": "Contrôle qualité par caméra : l'IA doit-elle tourner en local ou dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : inspection visuelle par IA en atelier, local ou cloud",
+    "question": "Pour un contrôle qualité par caméra et IA dans un atelier de PME, faut-il analyser les images en local ou dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://tensoria.fr/blog/detection-anomalies-qualite-vision-ia-industrie",
+    "solutions_comparees": [
+      "Cognex In-Sight 2800",
+      "LandingAI LandingLens",
+      "Scortex Spark",
+      "Maddox AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://tensoria.fr/blog/detection-anomalies-qualite-vision-ia-industrie",
+      "https://docs.aws.amazon.com/lookout-for-vision/latest/developer-guide/su-set-up.html",
+      "https://www.cognex.com/company/press-releases/2022/cognex-in-sight-2800-combines-deep-learning-and-traditional-vision-in-an-easy-to-use-package",
+      "https://landinglens.docs.landing.ai/deployment-options",
+      "https://www.scortex.io/",
+      "https://www.maddox.ai/en",
+      "https://zeydo.fr/agents/technicien-qualite-industrie"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/controle-qualite-camera-ia-atelier-pme-local-ou-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6537455",
+      "auteur": "Lehoo88",
+      "url": "https://pixabay.com/photos/tissue-factory-manufacture-6537455/"
+    }
   }
 ]
