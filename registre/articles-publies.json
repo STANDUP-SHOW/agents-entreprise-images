@@ -27792,5 +27792,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/adult-blur-close-up-focus-hands-1868003/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-1",
+    "slug": "goodfire-leve-200-millions-dollars-interpretabilite-modeles-ia",
+    "title": "Goodfire lève 200 millions de dollars pour décrypter les modèles d'IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Goodfire – série C – 200 M$ – valorisation 2,1 Md$ (NEA) – 15/12/2026 (+ Irregular série B 200 M$ en contexte)",
+    "sources": [
+      "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+      "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+      "https://www.securities.io/goodfire-raises-200-million-series-c-to-advance-ai-interpretability/",
+      "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/goodfire-leve-200-millions-dollars-interpretabilite-modeles-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4941162",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-office-4941162/"
+    }
   }
 ]
