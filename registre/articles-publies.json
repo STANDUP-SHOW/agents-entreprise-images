@@ -28024,5 +28024,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/chairs-table-empty-interior-design-2181977/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kara-startup-americaine-diamant-refroidissement-puces-ia",
+    "title": "Kara : la startup qui refroidit les puces d'IA avec du diamant",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kara",
+    "startups": [
+      {
+        "nom": "Kara",
+        "site": "karalabs.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/",
+      "https://www.newsbytesapp.com/news/science/kara-raises-82-million-for-lab-grown-diamond-ai-chip-cooling/tldr",
+      "https://www.ycombinator.com/companies/kara"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kara-startup-americaine-diamant-refroidissement-puces-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "876099",
+      "auteur": "WikimediaImages",
+      "url": "https://pixabay.com/photos/integrated-circuit-device-chip-876099/"
+    }
   }
 ]
