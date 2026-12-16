@@ -28171,5 +28171,53 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-woman-call-shop-coffee-2588594/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-levees-debut-decembre-2026-12-16",
+    "title": "5 startups américaines financées en décembre 2026 à suivre de près",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration : 5 startups américaines financées début décembre 2026",
+    "startups": [
+      {
+        "nom": "Converge",
+        "site": "convergeins.com"
+      },
+      {
+        "nom": "Ora",
+        "site": "ora.ai"
+      },
+      {
+        "nom": "Kara",
+        "site": "karalabs.ai"
+      },
+      {
+        "nom": "Rapidflare",
+        "site": "rapidflare.ai"
+      },
+      {
+        "nom": "Freebuff",
+        "site": "freebuff.com"
+      }
+    ],
+    "theme": "Startups américaines financées entre le 2 et le 15 décembre 2026 (assurance cyber, web pour agents, refroidissement des puces, vente technique, IA gratuite)",
+    "sources": [
+      "https://www.msn.com/en-us/money/economy/nyc-startup-funding-series-a-deals-fall-to-44-from-82-as-16-mega-rounds-take-61-of-q3-cash/ar-AA2hQnP3",
+      "https://www.insurancejournal.com/news/east/2026/12/15/895906.htm",
+      "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/",
+      "https://www.unite.ai/rapidflare-raises-5-7m-seed-to-expand-ai-agents-in-electronics/",
+      "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-levees-debut-decembre-2026-12-16.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1633204",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/transamerica-pyramid-skyline-city-1633204/"
+    }
   }
 ]
