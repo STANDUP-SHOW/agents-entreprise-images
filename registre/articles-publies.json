@@ -28141,5 +28141,35 @@
       "auteur": "sasint",
       "url": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-freebuff-ia-gratuite-publicite",
+    "title": "Business model de Freebuff : l'IA gratuite payée par les annonceurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Freebuff (publicité 92 % des revenus)",
+    "startups": [
+      {
+        "nom": "Freebuff",
+        "site": "freebuff.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/freebuff-raises-13-3m-series-a-to-accelerate-hiring-and-marketing/",
+      "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/",
+      "https://freebuff.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-freebuff-ia-gratuite-publicite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2588594",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-woman-call-shop-coffee-2588594/"
+    }
   }
 ]
