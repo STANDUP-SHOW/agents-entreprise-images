@@ -28762,5 +28762,34 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/working-lab-tech-8499918/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ajax-startup-americaine-saisie-temps-avocats",
+    "title": "Ajax : l'IA new-yorkaise qui remplit les feuilles de temps des avocats",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Ajax (levée 13 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Ajax",
+        "site": "joinajax.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/ajax-raises-13-million-led-160000542.html",
+      "https://www.unite.ai/ajax-raises-13m-to-expand-ai-timekeeping-and-firm-intelligence/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ajax-startup-americaine-saisie-temps-avocats.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762638",
+      "auteur": "BunteAufnahmen",
+      "url": "https://pixabay.com/photos/act-attorney-justice-lawyer-note-2762638/"
+    }
   }
 ]
