@@ -28878,5 +28878,34 @@
       "auteur": "Pixies",
       "url": "https://pixabay.com/photos/technology-keyboard-computing-785742/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "spectral-labs-startup-americaine-agents-ia-cao",
+    "title": "Spectral Labs : des agents d'IA qui dessinent les pièces industrielles",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Spectral Labs (27 M$ dont série A Khosla, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Spectral Labs",
+        "site": "spectrallabs.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/spectral-labs-raises-27-million/",
+      "https://www.webwire.com/ViewPressRel.asp?aId=365461",
+      "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/spectral-labs-startup-americaine-agents-ia-cao.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4915801",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineering-mechanical-4915801/"
+    }
   }
 ]
