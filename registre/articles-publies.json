@@ -29201,5 +29201,42 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-girls-women-students-2557399/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-compte-adresse-email-licence-identite-pme",
+    "title": "Faut-il créer un compte, une adresse e-mail et une licence pour chaque agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : identité, adresse e-mail et licence des agents IA (Microsoft Agent 365, licences d'agents)",
+    "question": "Faut-il créer un compte, une adresse e-mail et une licence pour chaque agent IA d'une PME ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-bientot-une-licence-dediee-aux-agents-ia-dans-microsoft-365-98476.html",
+    "solutions_comparees": [
+      "Microsoft Agent 365",
+      "Zendesk",
+      "Crisp",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://techcommunity.microsoft.com/discussions/agent-365-discussions/agent-365-will-be-generally-available-on-may-1-2026/4500380",
+      "https://www.lemondeinformatique.fr/actualites/lire-bientot-une-licence-dediee-aux-agents-ia-dans-microsoft-365-98476.html",
+      "https://support.zendesk.com/hc/fr/articles/9985221852954",
+      "https://crisp.chat/fr/pricing/",
+      "https://dust.tt/home/pricing",
+      "https://clusif.fr/wp-content/uploads/2016/10/4-clusif-conference_tf1_20161019_vf.pdf",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-compte-adresse-email-licence-identite-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4312250",
+      "auteur": "u_h0yvbj97",
+      "url": "https://pixabay.com/photos/arbeitszeiterfassung-zeiterfassung-4312250/"
+    }
   }
 ]
