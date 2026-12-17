@@ -28820,5 +28820,34 @@
       "auteur": "KC_Woon",
       "url": "https://pixabay.com/photos/scientific-researches-4273068/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "scaledown-startup-americaine-petits-modeles-ia",
+    "title": "ScaleDown : la start-up new-yorkaise des petits modèles d'IA à prix cassé",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup ScaleDown (pré-amorçage 5 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "ScaleDown",
+        "site": "scaledown.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/scaledown-raises-5-million-pre-seed-to-cut-ai-inference-costs-with-task-specific-models/",
+      "https://uk.finance.yahoo.com/news/scaledown-raises-5m-pre-seed-130000487.html",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/scaledown-startup-americaine-petits-modeles-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8499930",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/computer-working-engineer-8499930/"
+    }
   }
 ]
