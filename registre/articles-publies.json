@@ -28555,5 +28555,44 @@
       "auteur": "WOKANDAPIX",
       "url": "https://pixabay.com/photos/classroom-school-education-learning-2093744/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "databricks-leve-4-milliards-dollars-valorisation-236-milliards-agents-ia-ontologie",
+    "title": "Databricks lève 4 milliards de dollars à 236 milliards de valorisation",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Databricks – financement stratégique 4 Md$ à 236 Md$ – décembre 2026",
+    "sources": [
+      "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "https://dealroom.co/news/182428-databricks-raises-4b-at-236b-valuation-led-by-tpg/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/databricks-leve-4-milliards-dollars-valorisation-236-milliards-agents-ia-ontologie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2673328",
+      "auteur": "websubs",
+      "url": "https://pixabay.com/photos/iocenters-conference-room-2673328/"
+    },
+    "levee": {
+      "entreprise": "Databricks",
+      "pays": "États-Unis",
+      "secteur": "Données et IA pour entreprises",
+      "agents_ia": true,
+      "montant": 4000000000,
+      "devise": "USD",
+      "tour": "Financement stratégique (tour tardif)",
+      "investisseurs": [
+        "TPG",
+        "Clearlake",
+        "J.P. Morgan Asset Management",
+        "T. Rowe Price",
+        "Andreessen Horowitz"
+      ],
+      "date_annonce": "2026-12-16",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    }
   }
 ]
