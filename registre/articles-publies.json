@@ -28732,5 +28732,35 @@
       "auteur": "Campaign_Creators",
       "url": "https://pixabay.com/photos/marketing-business-whiteboard-3582974/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "netbox-labs-startup-americaine-gestion-infrastructures-reseau",
+    "title": "NetBox Labs : la start-up new-yorkaise qui cartographie les réseaux",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup NetBox Labs (série C 85 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "NetBox Labs",
+        "site": "netboxlabs.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/netbox-labs-raises-over-85-million-in-series-c-funding-led-by-lead-edge-capital-to-expand-ai-infrastructure-automation/",
+      "https://markets.businessinsider.com/news-release/2026/12/14/3420670/0/en/netbox-labs-raises-85-million-series-c-to-help-enterprises-manage-networks-strained-by-ai-attracting-investment-from-lead-edge-capital-and-deep-bench-of-strategic-investors-54whni",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/",
+      "https://techcrunch.com/2023/04/11/after-spinning-out-of-ibm-acquisition-ns1-open-source-startup-netbox-labs-raises-20m"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/netbox-labs-startup-americaine-gestion-infrastructures-reseau.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8499918",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/working-lab-tech-8499918/"
+    }
   }
 ]
