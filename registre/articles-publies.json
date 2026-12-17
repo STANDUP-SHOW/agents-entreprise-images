@@ -28936,5 +28936,35 @@
       "auteur": "kumarsu6745_",
       "url": "https://pixabay.com/photos/cardiology-md-diagnostic-arrhythmia-10217198/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "coinflow-startup-americaine-paiements-mondiaux",
+    "title": "Coinflow : la fintech de Chicago qui règle les marchands en 5 secondes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Coinflow (tour stratégique 42 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Coinflow",
+        "site": "coinflow.cash"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/coinflow-raises-42m-strategic-round-to-expand-payments-infrastructure/",
+      "https://www.pymnts.com/startups/2026/coinflow-raises-42-million-dollars-give-businesses-single-access-point-global-payment-rails/",
+      "https://dealroom.co/companies/coinflow",
+      "https://fortune.com/crypto/2025/10/08/stablecoin-coinflow-startup-funding-round-pantera-stripe-payments/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coinflow-startup-americaine-paiements-mondiaux.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4439375",
+      "auteur": "tomekwalecki",
+      "url": "https://pixabay.com/photos/terminal-payment-slot-device-4439375/"
+    }
   }
 ]
