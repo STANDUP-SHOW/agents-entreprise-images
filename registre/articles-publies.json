@@ -29123,5 +29123,43 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/whiteboard-man-presentation-write-849809/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "traiteur-agent-ia-taches-devis-allergenes-commandes",
+    "title": "Traiteur : quelles tâches confier à un agent IA, du devis à la livraison ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un traiteur confiables à un agent IA (devis, allergènes, commandes)",
+    "question": "Quelles tâches un traiteur peut-il confier à un agent IA, du devis à la livraison ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.tiime.fr/blog/top-10-meilleurs-logiciels-de-devis-pour-traiteurs-en-2026",
+    "solutions_comparees": [
+      "Tripleseat Intelligence",
+      "Total Party Planner",
+      "Melba",
+      "Mistral Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.tiime.fr/blog/top-10-meilleurs-logiciels-de-devis-pour-traiteurs-en-2026",
+      "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE75805",
+      "https://digital-release.wboy.com/business/press-releases/cision/20260518NY61303/tripleseat-unveils-ai-suite-to-transform-event-management",
+      "https://www.totalpartyplanner.com/pricing/",
+      "https://www.melba.io/tarifs",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/chef-laboratoire-boucherie-charcuterie-traiteur",
+      "https://zeydo.fr/agents/agent-devis-evenement",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/traiteur-agent-ia-taches-devis-allergenes-commandes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3447292",
+      "auteur": "Sigueme",
+      "url": "https://pixabay.com/photos/dishes-of-food-rich-food-plates-3447292/"
+    }
   }
 ]
