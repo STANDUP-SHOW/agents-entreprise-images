@@ -28512,5 +28512,27 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/job-interview-hiring-hand-shake-3790033/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "apple-micron-8-5-milliards-memoire-americaine-penurie-puces",
+    "title": "Apple signe 8,5 milliards de dollars avec Micron pour sa mémoire 5G",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Apple – accords Micron 8,5 Md$ mémoire LPDDR5X Manassas",
+    "sources": [
+      "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+      "https://www.lemondeinformatique.fr/infrastructure-cloud/apple-securise-la-memoire-de-ses-modems-avec-un-accord-de-8-5-md-avec-micron",
+      "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/",
+      "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/apple-micron-8-5-milliards-memoire-americaine-penurie-puces.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "424813",
+      "auteur": "TobiasD",
+      "url": "https://pixabay.com/photos/ram-ram-module-memory-computer-424813/"
+    }
   }
 ]
