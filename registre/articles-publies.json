@@ -29045,5 +29045,43 @@
       "auteur": "TobiasBrunner",
       "url": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-hybride-pme-savoir-quelles-donnees-partent-dans-le-cloud",
+    "title": "IA hybride : comment savoir quelles données de la PME partent dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : contrôler et tracer les données envoyées au cloud par une IA hybride",
+    "question": "Avec une IA hybride, comment savoir et contrôler quelles données de l'entreprise partent dans le cloud ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Gemini pour Google Workspace",
+      "Mistral Vibe Enterprise",
+      "LightOn Paradigm",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://messervices.cyber.gouv.fr/guides/recommandations-de-securite-pour-un-systeme-dia-generative",
+      "https://learn.microsoft.com/en-us/purview/audit-copilot",
+      "https://knowledge.workspace.google.com/admin/reports/gemini-for-workspace-log-events",
+      "https://workspaceupdates.googleblog.com/2026/08/introducing-comprehensive-audit-logs-for-Gemini-Notebook-in-the-Workspace-Admin-console.html",
+      "https://mistral.ai/pricing",
+      "https://www.tradingsat.com/lighton-FR0013230950/actualites/lighton-lighton-rend-l-ia-privee-accessible-aux-pme-le-titre-avance-1151424.html",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-hybride-pme-savoir-quelles-donnees-partent-dans-le-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5802098",
+      "auteur": "user1505195587",
+      "url": "https://pixabay.com/photos/women-chatting-business-discussion-5802098/"
+    }
   }
 ]
