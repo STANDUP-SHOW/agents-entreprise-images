@@ -28488,5 +28488,29 @@
       "auteur": "cegoh",
       "url": "https://pixabay.com/photos/skyscrapers-singapore-city-sky-3184798/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "applovin-rachete-criteo-1-5-milliard-dollars-offre-ferme-publicite",
+    "title": "AppLovin veut racheter Criteo pour 1,5 milliard de dollars",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "AppLovin – offre ferme de rachat de Criteo – 27,50 $/action, ≈ 1,5 Md$",
+    "sources": [
+      "https://www.businesswire.com/news/home/20261216900641/en/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-$27.50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business",
+      "https://criteo.investorroom.com/2026-12-16-AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business",
+      "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm",
+      "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliard-de-dollars/",
+      "https://www.journaldunet.com/adtech/1560549-applovin-propose-d-acquerir-criteo-pour-27-50-dollars-par-action/",
+      "https://www.journaldunet.com/adtech/1560571-avec-criteo-applovin-veut-convaincre-les-e-commercants-et-les-marques/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/applovin-rachete-criteo-1-5-milliard-dollars-offre-ferme-publicite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3790033",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/job-interview-hiring-hand-shake-3790033/"
+    }
   }
 ]
