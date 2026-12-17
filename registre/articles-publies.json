@@ -28668,5 +28668,26 @@
       "date_annonce": "2026-12-16",
       "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "adobe-commerce-business-agent-agents-ia-achat-sites-marchands-personal-agent-protocol",
+    "title": "Adobe lance un agent pour vendre aux assistants IA des consommateurs",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Adobe – Commerce Business Agent + Personal Agent Optimization (agents d'achat)",
+    "sources": [
+      "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+      "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+      "https://diginomica.com/adobe-wants-make-brand-websites-more-accessible-personal-ai-agents-heres-why-it-matters"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/adobe-commerce-business-agent-agents-ia-achat-sites-marchands-personal-agent-protocol.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7289426",
+      "auteur": "Haider1259",
+      "url": "https://pixabay.com/photos/workstation-laptop-desk-office-7289426/"
+    }
   }
 ]
