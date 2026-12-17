@@ -28966,5 +28966,35 @@
       "auteur": "tomekwalecki",
       "url": "https://pixabay.com/photos/terminal-payment-slot-device-4439375/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-shipday-livraison-commerces-locaux",
+    "title": "Business model de Shipday : la livraison sans plateforme, au forfait",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Shipday (tarifs publics consultés le 17/12/2026)",
+    "startups": [
+      {
+        "nom": "Shipday",
+        "site": "shipday.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/shipday-7-million-series-a-closed-to-expand-ai-delivery-platform-for-small-businesses/amp/",
+      "https://foodondemand.com/11252025/shipday-deepens-investments-after-7m-funding-round/",
+      "https://www.shipday.com/pricing",
+      "https://www.lemondeinformatique.fr/applications-developpement/2020-06-02-un-plug-in-de-livraison-stuart-pour-le-cms-e-commerce-shopify"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-shipday-livraison-commerces-locaux.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4886839",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/courier-driver-meal-delivery-service-4886839/"
+    }
   }
 ]
