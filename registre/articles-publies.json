@@ -28849,5 +28849,34 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/computer-working-engineer-8499930/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "aurascape-startup-americaine-securite-ia",
+    "title": "Aurascape : la start-up californienne qui surveille l'IA des salariés",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Aurascape (série B 55 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Aurascape",
+        "site": "aurascape.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "https://pulse2.com/aurascape-raises-55-million-series-b-to-expand-zero-bypass-ai-security-platform/",
+      "https://www.msn.com/en-us/news/other/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-can-t/ar-AA2jBdXx"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aurascape-startup-americaine-securite-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "785742",
+      "auteur": "Pixies",
+      "url": "https://pixabay.com/photos/technology-keyboard-computing-785742/"
+    }
   }
 ]
