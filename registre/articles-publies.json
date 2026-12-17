@@ -28689,5 +28689,27 @@
       "auteur": "Haider1259",
       "url": "https://pixabay.com/photos/workstation-laptop-desk-office-7289426/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-43000-agents-ia-huit-par-salarie-rapport-equipes-agents",
+    "title": "Anthropic fait travailler 43 000 agents IA, huit par salarié",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic Institute – rapport Scaling agents (43 000 agents, 15/12/2026)",
+    "sources": [
+      "https://www.anthropic.com/institute/scaling-agents",
+      "https://dealroom.co/news/182241-anthropic-s-43-000-ai-agents-now-outnumber-its-staff-8-to-1/",
+      "https://www.therundown.ai/news/anthropic-claude-agents-outnumber-staff",
+      "https://stockanalysis.com/news/anthropic-agents-outnumber-employees/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-43000-agents-ia-huit-par-salarie-rapport-equipes-agents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2605129",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/girl-people-study-laptop-computer-2605129/"
+    }
   }
 ]
