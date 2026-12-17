@@ -28594,5 +28594,43 @@
       "date_annonce": "2026-12-16",
       "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ramp-leve-3-milliards-dollars-valorisation-78-milliards-fintech-outils-ia",
+    "title": "Ramp lève 3 milliards de dollars et vaut désormais 78 milliards",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Ramp – financement primaire 3 Md$ à 78 Md$ – décembre 2026",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+      "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools",
+      "https://fintechnews.sg/144147/funding/ramp-3-billion-funding-78-billion-valuation"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ramp-leve-3-milliards-dollars-valorisation-78-milliards-fintech-outils-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "453792",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/calculator-pay-receipt-bills-debts-453792/"
+    },
+    "levee": {
+      "entreprise": "Ramp",
+      "pays": "États-Unis",
+      "secteur": "Fintech, gestion des dépenses",
+      "agents_ia": false,
+      "montant": 3000000000,
+      "devise": "USD",
+      "tour": "Financement primaire (tour tardif)",
+      "investisseurs": [
+        "Coatue",
+        "Thrive Capital",
+        "Founders Fund",
+        "TPG"
+      ],
+      "date_annonce": "2026-12-16",
+      "source": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+    }
   }
 ]
