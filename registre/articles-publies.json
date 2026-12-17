@@ -28791,5 +28791,34 @@
       "auteur": "BunteAufnahmen",
       "url": "https://pixabay.com/photos/act-attorney-justice-lawyer-note-2762638/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "neion-bio-startup-americaine-medicaments-oeufs",
+    "title": "Neion Bio : la biotech new-yorkaise qui fabrique des médicaments dans l'œuf",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Neion Bio (levée 25 M$, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Neion Bio",
+        "site": "neion.bio"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://markets.businessinsider.com/news-release/2026/12/11/3419865/0/en/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development-df7j6v",
+      "https://finance.yahoo.com/sectors/healthcare/articles/neion-bio-raises-oversubscribed-23-110000534.html",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/neion-bio-startup-americaine-medicaments-oeufs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4273068",
+      "auteur": "KC_Woon",
+      "url": "https://pixabay.com/photos/scientific-researches-4273068/"
+    }
   }
 ]
