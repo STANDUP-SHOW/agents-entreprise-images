@@ -28632,5 +28632,41 @@
       "date_annonce": "2026-12-16",
       "source": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "physical-intelligence-leve-1-5-milliard-dollars-cerveau-ia-robots-pi1",
+    "title": "Physical Intelligence lève 1,5 milliard de dollars pour ses robots IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Physical Intelligence – levée 1,5 Md$ à 20,6 Md$ + modèle π1",
+    "sources": [
+      "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "https://www.timesofstartupindia.com/post/physical-intelligence-raises-1-5-billion-funding-20-billion-valuation",
+      "https://www.tokenpost.com/news/technology/76954"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/physical-intelligence-leve-1-5-milliard-dollars-cerveau-ia-robots-pi1.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4359090",
+      "auteur": "wqh364330634",
+      "url": "https://pixabay.com/photos/machining-process-working-machine-4359090/"
+    },
+    "levee": {
+      "entreprise": "Physical Intelligence",
+      "pays": "États-Unis",
+      "secteur": "IA pour la robotique",
+      "agents_ia": false,
+      "montant": 1500000000,
+      "devise": "USD",
+      "tour": null,
+      "investisseurs": [
+        "Avenir",
+        "Lux Capital"
+      ],
+      "date_annonce": "2026-12-16",
+      "source": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+    }
   }
 ]
