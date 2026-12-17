@@ -28711,5 +28711,26 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/girl-people-study-laptop-computer-2605129/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "salesforce-marketing-cloud-agents-ia-palmata-reputation-ia-marques",
+    "title": "Salesforce refond Marketing Cloud avec des agents IA pour les marques",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Salesforce – nouvelle génération Marketing Cloud (Palmata, Listen Labs, Qualified, Cimulate)",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+      "https://www.cmswire.com/digital-marketing/salesforce-marketing-cloud-gains-ai-discovery-agentic-tools/",
+      "https://diginomica.com/re-marketing-marketing-cloud-how-salesforce-plans-breathe-ai-enabled-life-its-marketing-play"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salesforce-marketing-cloud-agents-ia-palmata-reputation-ia-marques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3582974",
+      "auteur": "Campaign_Creators",
+      "url": "https://pixabay.com/photos/marketing-business-whiteboard-3582974/"
+    }
   }
 ]
