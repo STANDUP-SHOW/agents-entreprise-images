@@ -28534,5 +28534,26 @@
       "auteur": "TobiasD",
       "url": "https://pixabay.com/photos/ram-ram-module-memory-computer-424813/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-ftc-1-milliard-dollars-gemini-enfants-ecoles-recherche-sans-ia",
+    "title": "Google paie 1 milliard de dollars à la FTC pour Gemini et les enfants",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Google – accord FTC 1 Md$ COPPA Gemini enfants",
+    "sources": [
+      "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
+      "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini",
+      "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-ftc-1-milliard-dollars-gemini-enfants-ecoles-recherche-sans-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2093744",
+      "auteur": "WOKANDAPIX",
+      "url": "https://pixabay.com/photos/classroom-school-education-learning-2093744/"
+    }
   }
 ]
