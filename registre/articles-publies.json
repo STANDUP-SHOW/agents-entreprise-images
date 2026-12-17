@@ -28996,5 +28996,54 @@
       "auteur": "wal_172619",
       "url": "https://pixabay.com/photos/courier-driver-meal-delivery-service-4886839/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-hors-silicon-valley-2026-12-17",
+    "title": "5 startups américaines à suivre qui réussissent loin de la Silicon Valley",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups hors Silicon Valley (New York, Cambridge, Chicago)",
+    "startups": [
+      {
+        "nom": "NetBox Labs",
+        "site": "netboxlabs.com"
+      },
+      {
+        "nom": "Ajax",
+        "site": "joinajax.com"
+      },
+      {
+        "nom": "Neion Bio",
+        "site": "neion.bio"
+      },
+      {
+        "nom": "Liza Health",
+        "site": "liza.health"
+      },
+      {
+        "nom": "Coinflow",
+        "site": "coinflow.cash"
+      }
+    ],
+    "theme": "Startups américaines qui réussissent loin de la Silicon Valley (New York, Boston, Chicago : réseaux, droit, biomédicaments, médecine générale, paiements)",
+    "sources": [
+      "https://www.msn.com/en-us/money/economy/nyc-startup-funding-series-a-deals-fall-to-44-from-82-as-16-mega-rounds-take-61-of-q3-cash/ar-AA2hQnP3",
+      "https://www.msn.com/en-us/news/other/fundraising-for-budding-greater-boston-startups-shrinks-except-for-ai/ar-AA2iIEoz",
+      "https://pulse2.com/netbox-labs-raises-over-85-million-in-series-c-funding-led-by-lead-edge-capital-to-expand-ai-infrastructure-automation/",
+      "https://finance.yahoo.com/technology/ai/articles/ajax-raises-13-million-led-160000542.html",
+      "https://markets.businessinsider.com/news-release/2026/12/11/3419865/0/en/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development-df7j6v",
+      "https://finance.yahoo.com/healthcare/articles/cambridge-startup-just-raised-27m-103352271.html",
+      "https://www.unite.ai/coinflow-raises-42m-strategic-round-to-expand-payments-infrastructure/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-hors-silicon-valley-2026-12-17.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6175173",
+      "auteur": "TobiasBrunner",
+      "url": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/"
+    }
   }
 ]
