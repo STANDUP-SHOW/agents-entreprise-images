@@ -29161,5 +29161,45 @@
       "auteur": "Sigueme",
       "url": "https://pixabay.com/photos/dishes-of-food-rich-food-plates-3447292/"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agence-communication-agent-ia-taches-devis-droits-clients",
+    "title": "Agence de communication : quelles tâches confier à un agent IA en protégeant les droits ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'une agence de communication confiables à un agent IA et protection des droits (manifeste IA de l'AACC)",
+    "question": "Quelles tâches une agence de communication peut-elle confier à un agent IA sans fragiliser les droits ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://fr.themedialeader.com/?p=219503",
+    "solutions_comparees": [
+      "Adobe Firefly",
+      "Jasper",
+      "Mistral Vibe",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://fr.themedialeader.com/?p=219503",
+      "https://www.baumann-avocats.com/CPI/article-l131-3-du-code-de-la-propriete-intellectuelle.php",
+      "https://www.adobe.com/fr/products/firefly/plans.html",
+      "https://www.jasper.ai/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/chef-projet-agence-communication-devis",
+      "https://zeydo.fr/agents/community-manager-communication",
+      "https://zeydo.fr/agents/redacteur-communique",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agence-communication-agent-ia-taches-devis-droits-clients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2557399",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-girls-women-students-2557399/"
+    }
   }
 ]
