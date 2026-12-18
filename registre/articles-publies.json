@@ -29665,5 +29665,35 @@
       "auteur": "madartzgraphics",
       "url": "https://pixabay.com/photos/cyber-security-cybersecurity-3480163/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kira-startup-americaine-ia-education",
+    "title": "Kira : la startup californienne qui veut faire tourner l'école à l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kira (Kira Learning)",
+    "startups": [
+      {
+        "nom": "Kira",
+        "site": "kira-learning.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/kira-raises-35-million-series-b-funding/",
+      "https://techstartups.com/2026/12/17/kira-raises-35m-to-scale-its-ai-operating-system-for-education-as-arr-grows-5x-in-eight-months/",
+      "https://venturebeat.com/business/kira-learning-announces-6-million-seed-round-financing-led-by-nea-and-dr-andrew-ngs-ai-fund",
+      "https://www.kira-learning.com/about"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kira-startup-americaine-ia-education.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1093758",
+      "auteur": "klimkin",
+      "url": "https://pixabay.com/photos/merry-christmas-kids-girls-writing-1093758/"
+    }
   }
 ]
