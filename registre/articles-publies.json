@@ -29260,5 +29260,26 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/laptop-macbook-computer-technology-926775/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "replit-rachete-cline-agent-code-open-source-entreprises",
+    "title": "Replit rachète Cline : l'agent de code open source passe en entreprise",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Replit – rachat de Cline (agent de code open source, paiement en actions, ~110 M$ selon The Information) – 16/12/2026",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+      "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+      "https://runtimewire.com/article/replit-buys-cline-in-a-stock-deal-reported-to-be-near-110-million"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/replit-rachete-cline-agent-code-open-source-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "599475",
+      "auteur": "markusspiske",
+      "url": "https://pixabay.com/photos/home-office-laptop-notebook-startup-599475/"
+    }
   }
 ]
