@@ -29576,5 +29576,35 @@
       "auteur": "dcannon23",
       "url": "https://pixabay.com/photos/solar-farm-solar-energy-4443338/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "launchpoint-startup-americaine-marketing-createurs",
+    "title": "Launchpoint : la plateforme new-yorkaise du marketing de créateurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Launchpoint",
+    "startups": [
+      {
+        "nom": "Launchpoint",
+        "site": "launchpointhq.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+      "https://www.launchpointhq.com/fundraise-announcement",
+      "https://www.netinfluencer.com/from-manual-campaigns-to-creator-infrastructure-how-launchpoint-is-automating-the-work-behind-creator-marketing/",
+      "https://www.prnewswire.com/news-releases/launchpoint-acquires-kashieai-an-ai-music-content-platform-302671418.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/launchpoint-startup-americaine-marketing-createurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "407108",
+      "auteur": "SplitShire",
+      "url": "https://pixabay.com/photos/smartphone-hands-screen-407108/"
+    }
   }
 ]
