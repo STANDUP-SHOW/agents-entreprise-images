@@ -29281,5 +29281,27 @@
       "auteur": "markusspiske",
       "url": "https://pixabay.com/photos/home-office-laptop-notebook-startup-599475/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tiktok-amende-1-91-milliard-euros-dsa-conception-addictive-startups",
+    "title": "TikTok écope de 1,91 milliard d'euros d'amende pour design addictif",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Commission européenne – amende DSA de 1,91 Md€ contre TikTok (conception addictive, art. 34-35) – 17/12/2026",
+    "sources": [
+      "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
+      "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
+      "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+      "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tiktok-amende-1-91-milliard-euros-dsa-conception-addictive-startups.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1565402",
+      "auteur": "LUM3N",
+      "url": "https://pixabay.com/photos/pocket-leather-goods-purse-notebook-1565402/"
+    }
   }
 ]
