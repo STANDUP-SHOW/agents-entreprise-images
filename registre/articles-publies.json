@@ -29725,5 +29725,37 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/coffee-cafe-wood-hot-mug-cup-2589761/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-exa-recherche-web-agents-ia",
+    "title": "Business model d'Exa : vendre la recherche web aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Exa",
+    "startups": [
+      {
+        "nom": "Exa",
+        "site": "exa.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+      "https://exa.ai/blog/announcing-series-d",
+      "https://exa.ai/pricing",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/",
+      "https://www.maddyness.com/2026/02/03/des-anciens-de-spotify-lyft-et-carrefour-levent-10-millions-de-dollars-pour-batir-le-google-search-de-lia/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-exa-recherche-web-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1009134",
+      "auteur": "publicarray",
+      "url": "https://pixabay.com/photos/programming-html-code-coding-1009134/"
+    }
   }
 ]
