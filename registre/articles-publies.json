@@ -29303,5 +29303,47 @@
       "auteur": "LUM3N",
       "url": "https://pixabay.com/photos/pocket-leather-goods-purse-notebook-1565402/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cyera-leve-1-milliard-dollars-valorisation-20-milliards-securite-agents-ia",
+    "title": "Cyera lève 1 milliard de dollars pour sécuriser les agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Cyera – série H – 1 Md$ – valorisation 20 Md$ (Cyberstarts) – 16/12/2026",
+    "sources": [
+      "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+      "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/",
+      "https://dealroom.co/news/182471-cyera-raises-1b-at-20b-valuation-now-israel-s-no-2-startup/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cyera-leve-1-milliard-dollars-valorisation-20-milliards-securite-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1238964",
+      "auteur": "Shutterbug26",
+      "url": "https://pixabay.com/photos/agree-agreement-asian-black-1238964/"
+    },
+    "levee": {
+      "entreprise": "Cyera",
+      "pays": "États-Unis / Israël",
+      "secteur": "Cybersécurité (données et agents IA)",
+      "agents_ia": false,
+      "montant": 1000000000,
+      "devise": "USD",
+      "tour": "Série H",
+      "investisseurs": [
+        "Cyberstarts",
+        "Accel",
+        "Blackstone",
+        "Coatue",
+        "Goldman Sachs Alternatives",
+        "Morgan Stanley Investment Management",
+        "Sequoia",
+        "Temasek"
+      ],
+      "date_annonce": "2026-12-16",
+      "source": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+    }
   }
 ]
