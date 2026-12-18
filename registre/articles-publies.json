@@ -29488,5 +29488,34 @@
       "auteur": "closa",
       "url": "https://pixabay.com/photos/industrial-material-logistic-fires-612297/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "bean-startup-americaine-obesite-infantile-virtuelle",
+    "title": "Bean : la clinique virtuelle new-yorkaise de l'obésité infantile",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Bean",
+    "startups": [
+      {
+        "nom": "Bean",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.alleywatch.com/2026/12/bean-pediatric-obesity-care-childhood-treatment-virtual-insurance-weight-management-franca-ziervogel-anna-trepekli/",
+      "https://pulse2.com/bean-raises-15-million-seed-round/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bean-startup-americaine-obesite-infantile-virtuelle.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "775949",
+      "auteur": "JillWellington",
+      "url": "https://pixabay.com/photos/salad-greens-veggies-lettuce-775949/"
+    }
   }
 ]
