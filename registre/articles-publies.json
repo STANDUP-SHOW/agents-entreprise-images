@@ -29961,5 +29961,42 @@
       "auteur": "stevenadams01",
       "url": "https://pixabay.com/photos/busy-office-computer-nice-8174743/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-pas-connectee-logiciels-entreprise-copier-coller-chatgpt-brancher-pme",
+    "title": "IA utilisée en copier-coller, hors de nos logiciels : comment la brancher dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : passer d'une IA utilisée en copier-coller à une IA connectée aux logiciels de l'entreprise",
+    "question": "Nos salariés utilisent l'IA en copier-coller, sans lien avec nos logiciels : comment la brancher sur nos outils dans une PME ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://cdn.jaimelesstartups.fr/wp-content/uploads/2026/04/Barometre-maturite-IA-des-PME-francaises.pdf",
+    "solutions_comparees": [
+      "Anthropic Claude",
+      "Microsoft 365 Copilot",
+      "Mistral AI",
+      "Odoo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://cdn.jaimelesstartups.fr/wp-content/uploads/2026/04/Barometre-maturite-IA-des-PME-francaises.pdf",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+      "https://www.anthropic.com/pricing",
+      "https://learn.microsoft.com/fr-fr/microsoft-365-copilot/extensibility/overview-copilot-connector",
+      "https://mistral.ai/pricing",
+      "https://www.odoo.com/fr_FR/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-pas-connectee-logiciels-entreprise-copier-coller-chatgpt-brancher-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4784912",
+      "auteur": "14995841",
+      "url": "https://pixabay.com/photos/notes-clerking-writing-4784912/"
+    }
   }
 ]
