@@ -29888,5 +29888,41 @@
       "auteur": "xenostral",
       "url": "https://pixabay.com/photos/hairdresser-haircut-hair-salon-1555599/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cloture-comptes-fin-annee-agent-ia-preparer-bilan-expert-comptable-pme",
+    "title": "Clôture des comptes : un agent IA peut-il préparer le bilan avec l'expert-comptable ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : préparer la clôture des comptes de fin d'année avec un agent IA",
+    "question": "Un agent IA peut-il préparer la clôture des comptes et le dossier de l'expert-comptable, et que doit-il laisser aux humains ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.orsys.fr/ContentV11/doc/pdf/pdc/bel_fr_ICC.pdf",
+    "solutions_comparees": [
+      "Numeric",
+      "FloQast",
+      "Pennylane",
+      "Tiime",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.orsys.fr/ContentV11/doc/pdf/pdc/bel_fr_ICC.pdf",
+      "https://formation.lefebvre-dalloz.fr/formations/conference-arrete-des-comptes-et-loi-de-finances-pme-et-experts-comptables_3230",
+      "https://www.numeric.io/pricing",
+      "https://www.floqast.com/press-releases/floqast-launches-auditable-ai-agents-to-bridge-the-talent-gap-and-elevate-accountants-from-preparers-to-strategic-reviewers",
+      "https://www.pennylane.com/fr/tarifs",
+      "https://www.tiime.fr/tarifs",
+      "https://zeydo.fr/agents/preparateur-de-cloture"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cloture-comptes-fin-annee-agent-ia-preparer-bilan-expert-comptable-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6874913",
+      "auteur": "aathif_aarifeen",
+      "url": "https://pixabay.com/photos/man-businessman-workplace-6874913/"
+    }
   }
 ]
