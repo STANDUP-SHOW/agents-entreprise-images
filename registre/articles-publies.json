@@ -29345,5 +29345,43 @@
       "date_annonce": "2026-12-16",
       "source": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "kime-leve-5-8-millions-euros-visibilite-marques-assistants-ia-agents",
+    "title": "KIME lève 5,8 millions d'euros pour placer les marques dans les IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "KIME – amorçage – 5,8 M€ (Seed Capital) – visibilité des marques dans les assistants IA – 17/12/2026",
+    "sources": [
+      "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+      "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/",
+      "https://oresundstartups.com/copenhagen-and-stockholms-kime-raises-e5-8-million-to-scale-its-agentic-operating-system-for-ai-search/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kime-leve-5-8-millions-euros-visibilite-marques-assistants-ia-agents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8499932",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/woman-desk-working-team-teamwork-8499932/"
+    },
+    "levee": {
+      "entreprise": "KIME",
+      "pays": "Danemark / Suède",
+      "secteur": "Marketing – visibilité des marques dans les assistants IA",
+      "agents_ia": true,
+      "montant": 5800000,
+      "devise": "EUR",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Seed Capital",
+        "PSV Tech",
+        "Nordic Makers",
+        "Riccardo Zacconi"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
+    }
   }
 ]
