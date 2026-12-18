@@ -29849,5 +29849,44 @@
       "auteur": "Surprising_Media",
       "url": "https://pixabay.com/photos/office-employees-young-6804328/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "salon-coiffure-institut-beaute-agent-ia-taches-rendez-vous-fiches-clients-stock",
+    "title": "Salon de coiffure ou institut de beauté : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour salon de coiffure et institut de beauté (rendez-vous, fiches techniques, stock, fidélité)",
+    "question": "Quelles tâches un salon de coiffure ou un institut de beauté peut-il confier à un agent IA, et comment protéger les fiches clients ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.assurup.com/blog/articles/coiffeur-ia",
+    "solutions_comparees": [
+      "Vagaro",
+      "Square Appointments",
+      "Zenoti",
+      "Planity",
+      "Fresha",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.assurup.com/blog/articles/coiffeur-ia",
+      "https://www.frenchweb.fr/planity-treatwell-ou-fresha-quelle-plateforme-choisir-pour-son-salon-de-coiffure-ou-de-soins-esthetiques/463489",
+      "https://www.cnil.fr/fr/quest-ce-ce-quune-donnee-de-sante",
+      "https://www.vagaro.com/pro/pricing",
+      "https://squareup.com/us/en/appointments/pricing",
+      "https://www.zenoti.com/pricing",
+      "https://www.appvizer.fr/services/salon/planity-pro",
+      "https://www.fresha.com/fr/pricing",
+      "https://zeydo.fr/agents/responsable-salon-coiffure-institut-beaute"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salon-coiffure-institut-beaute-agent-ia-taches-rendez-vous-fiches-clients-stock.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1555599",
+      "auteur": "xenostral",
+      "url": "https://pixabay.com/photos/hairdresser-haircut-hair-salon-1555599/"
+    }
   }
 ]
