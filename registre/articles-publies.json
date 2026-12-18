@@ -29757,5 +29757,57 @@
       "auteur": "publicarray",
       "url": "https://pixabay.com/photos/programming-html-code-coding-1009134/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-enfants-familles-2026-12-18",
+    "title": "5 startups américaines qui misent sur les enfants et les familles",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : enfants et familles",
+    "startups": [
+      {
+        "nom": "Bean",
+        "site": null
+      },
+      {
+        "nom": "Freckle",
+        "site": null
+      },
+      {
+        "nom": "Kira",
+        "site": "kira-learning.com"
+      },
+      {
+        "nom": "Tiny Health",
+        "site": "tinyhealth.com"
+      },
+      {
+        "nom": "Abby Care",
+        "site": "abbycare.com"
+      }
+    ],
+    "theme": "Startups américaines qui misent sur les enfants et les familles (obésité infantile, premier téléphone, école, microbiome, aidants familiaux)",
+    "sources": [
+      "https://www.alleywatch.com/2026/12/bean-pediatric-obesity-care-childhood-treatment-virtual-insurance-weight-management-franca-ziervogel-anna-trepekli/",
+      "https://pulse2.com/bean-raises-15-million-seed-round/",
+      "https://www.alleywatch.com/2026/12/freckle-first-phone-for-kids-clayos-sam-terris/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+      "https://pulse2.com/kira-raises-35-million-series-b-funding/",
+      "https://techstartups.com/2026/12/17/kira-raises-35m-to-scale-its-ai-operating-system-for-education-as-arr-grows-5x-in-eight-months/",
+      "https://news.crunchbase.com/venture/tiny-health-33m-microbiome-tests-sew-hoy/",
+      "https://hitconsultant.net/2026/10/01/tiny-health-raises-33m-series-b-b-capital-microbiome-intelligence-platform/",
+      "https://dnyuz.com/2026/10/15/startup-abby-care-raises-82-million-to-turn-family-members-into-paid-caregivers/",
+      "https://hitconsultant.net/2026/10/19/abby-care-paid-family-caregiving/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-enfants-familles-2026-12-18.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3602245",
+      "auteur": "MabelAmber",
+      "url": "https://pixabay.com/photos/family-love-outdoors-woman-man-3602245/"
+    }
   }
 ]
