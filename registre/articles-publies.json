@@ -29636,5 +29636,34 @@
       "auteur": "tstokes",
       "url": "https://pixabay.com/photos/computers-information-technology-2653041/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "doppel-startup-americaine-defense-ingenierie-sociale",
+    "title": "Doppel : la startup qui protège les entreprises de l'usurpation",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Doppel",
+    "startups": [
+      {
+        "nom": "Doppel",
+        "site": "doppel.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation",
+      "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "https://fortune.com/2025/11/19/exclusive-doppel-raises-70-million-series-c-at-more-than-600-million-valuation-to-fight-ai-powered-social-engineering-attacks"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/doppel-startup-americaine-defense-ingenierie-sociale.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3480163",
+      "auteur": "madartzgraphics",
+      "url": "https://pixabay.com/photos/cyber-security-cybersecurity-3480163/"
+    }
   }
 ]
