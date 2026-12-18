@@ -29425,5 +29425,26 @@
       "date_annonce": "2026-12-17",
       "source": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cohere-north-code-agents-ia-programmation-entreprise-gouvernance",
+    "title": "Cohere North Code : des agents de code IA sous contrôle des DSI",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Cohere – lancement de North Code (plateforme d'agents de code gouvernée) – 17/12/2026",
+    "sources": [
+      "https://cohere.com/blog/introducing-north-code",
+      "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+      "https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cohere-north-code-agents-ia-programmation-entreprise-gouvernance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4570799",
+      "auteur": "yatsusimnetcojp",
+      "url": "https://pixabay.com/photos/coding-programming-css-html-php-4570799/"
+    }
   }
 ]
