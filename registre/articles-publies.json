@@ -29924,5 +29924,42 @@
       "auteur": "aathif_aarifeen",
       "url": "https://pixabay.com/photos/man-businessman-workplace-6874913/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "reutiliser-donnees-clients-entrainer-personnaliser-agent-ia-rgpd-pme",
+    "title": "Peut-on utiliser les données de ses clients pour entraîner ou personnaliser un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : réutiliser les données clients pour entraîner ou personnaliser un agent IA (RGPD, CNIL)",
+    "question": "Une PME peut-elle utiliser les données de ses clients pour entraîner ou personnaliser un agent IA, et à quelles conditions ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.cnil.fr/fr/assurer-que-le-traitement-est-licite-reutilisation-des-donnees",
+    "solutions_comparees": [
+      "Salesforce Agentforce",
+      "Anthropic Claude Team",
+      "Mistral AI",
+      "LightOn",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/assurer-que-le-traitement-est-licite-reutilisation-des-donnees",
+      "https://cnil.fr/fr/recommandations-developpement-ia-interet-legitime",
+      "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
+      "https://www.salesforce.com/fr/agentforce/pricing/",
+      "https://www.anthropic.com/pricing",
+      "https://www.lighton.ai/fr",
+      "https://zeydo.fr/ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/reutiliser-donnees-clients-entrainer-personnaliser-agent-ia-rgpd-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8174743",
+      "auteur": "stevenadams01",
+      "url": "https://pixabay.com/photos/busy-office-computer-nice-8174743/"
+    }
   }
 ]
