@@ -29467,5 +29467,26 @@
       "auteur": "Hans",
       "url": "https://pixabay.com/photos/shredder-crushed-paper-flakes-779853/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "kyndryl-sap-autonomous-enterprise-agents-ia-erp-valeur-metier",
+    "title": "Kyndryl teste les agents IA de SAP avant de les proposer à ses clients",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Kyndryl – adoption de SAP Autonomous Enterprise pour évaluer des agents IA intégrés – 17/12/2026",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise-302971006.html",
+      "https://www.unite.ai/kyndryl-adopts-sap-autonomous-enterprise-to-test-in-app-ai-agents/",
+      "https://finance.yahoo.com/technology/ai/articles/kyndryl-accelerates-agentic-ai-innovation-170000284.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kyndryl-sap-autonomous-enterprise-agents-ia-erp-valeur-metier.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "612297",
+      "auteur": "closa",
+      "url": "https://pixabay.com/photos/industrial-material-logistic-fires-612297/"
+    }
   }
 ]
