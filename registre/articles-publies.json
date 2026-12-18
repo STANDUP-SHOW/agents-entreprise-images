@@ -29383,5 +29383,47 @@
       "date_annonce": "2026-12-17",
       "source": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ellipsis-health-leve-70-millions-dollars-agent-ia-vocal-suivi-patients",
+    "title": "Ellipsis Health lève 70 millions de dollars pour son agent IA soignant",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Ellipsis Health – série B – 70 M$ (CVS Health Ventures, Salesforce) – agent IA Sage – 17/12/2026",
+    "sources": [
+      "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/",
+      "https://pulse2.com/ellipsis-health-raises-70-million-series-b-to-build-ai-clinical-operating-system/",
+      "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ellipsis-health-leve-70-millions-dollars-agent-ia-vocal-suivi-patients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3188744",
+      "auteur": "sabinevanerp",
+      "url": "https://pixabay.com/photos/woman-grandmother-elderly-3188744/"
+    },
+    "levee": {
+      "entreprise": "Ellipsis Health",
+      "pays": "États-Unis",
+      "secteur": "Santé – IA de suivi des patients",
+      "agents_ia": true,
+      "montant": 70000000,
+      "devise": "USD",
+      "tour": "Série B",
+      "investisseurs": [
+        "CVS Health Ventures",
+        "Salesforce",
+        "Khosla Ventures",
+        "Greensands Equity",
+        "AME Cloud Ventures",
+        "E12",
+        "Mitsui",
+        "Nemours Children's Hospital"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/"
+    }
   }
 ]
