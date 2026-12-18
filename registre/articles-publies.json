@@ -29606,5 +29606,35 @@
       "auteur": "SplitShire",
       "url": "https://pixabay.com/photos/smartphone-hands-screen-407108/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "datologyai-startup-americaine-curation-donnees-ia",
+    "title": "DatologyAI : la startup qui trie les données d'entraînement de l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup DatologyAI",
+    "startups": [
+      {
+        "nom": "DatologyAI",
+        "site": "datologyai.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+      "https://pulse2.com/datologyai-raises-100-million-in-series-b-funding-at-a-1-billion-valuation/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/datologyai-startup-americaine-curation-donnees-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2653041",
+      "auteur": "tstokes",
+      "url": "https://pixabay.com/photos/computers-information-technology-2653041/"
+    }
   }
 ]
