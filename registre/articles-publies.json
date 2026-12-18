@@ -29446,5 +29446,26 @@
       "auteur": "yatsusimnetcojp",
       "url": "https://pixabay.com/photos/coding-programming-css-html-php-4570799/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-retention-zero-donnees-claude-applications-clients-efs",
+    "title": "Anthropic étend la rétention zéro des données aux applications Claude",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – bêta publique EFS rétention zéro pour clients finaux des applications Claude – 17/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products",
+      "https://www.unite.ai/anthropic-extends-zero-data-retention-beta-to-eligible-end-customers/",
+      "https://www.anthropic.com/news/enterprise-frontier-safeguards"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-retention-zero-donnees-claude-applications-clients-efs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "779853",
+      "auteur": "Hans",
+      "url": "https://pixabay.com/photos/shredder-crushed-paper-flakes-779853/"
+    }
   }
 ]
