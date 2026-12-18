@@ -29809,5 +29809,45 @@
       "auteur": "MabelAmber",
       "url": "https://pixabay.com/photos/family-love-outdoors-woman-man-3602245/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-travailler-nuit-week-end-local-ou-cloud-droit-deconnexion-pme",
+    "title": "Un agent IA peut-il travailler la nuit et le week-end : au bureau ou dans le cloud ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA la nuit et le week-end, local ou cloud, droit à la déconnexion",
+    "question": "Un agent IA peut-il travailler la nuit et le week-end, faut-il une machine allumée au bureau ou le cloud, et comment respecter le droit à la déconnexion ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.pixie.lu/corpus/rh/94-0173/l-utilisation-de-l-ia-remet-elle-en-cause-le-droit-a-la-deconnexion-au-luxembourg/",
+    "solutions_comparees": [
+      "Microsoft Copilot Studio",
+      "Google Gemini",
+      "Lindy",
+      "Mistral AI",
+      "n8n",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.lemondeinformatique.fr/actualites/lire-le-droit-a-la-deconnexion-en-vigueur-depuis-le-1er-janvier-66962.html",
+      "https://www.matmut.fr/pro/protection-salaries/conseils/droit-deconnexion-salarie-definition",
+      "https://learn.microsoft.com/fr-fr/microsoft-copilot-studio/authoring-triggers-about",
+      "https://support.google.com/gemini/answer/16316416?hl=fr",
+      "https://www.lindy.ai/pricing",
+      "https://mistral.ai/pricing",
+      "https://n8n.io/pricing/",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/zeydo-api"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-travailler-nuit-week-end-local-ou-cloud-droit-deconnexion-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6804328",
+      "auteur": "Surprising_Media",
+      "url": "https://pixabay.com/photos/office-employees-young-6804328/"
+    }
   }
 ]
