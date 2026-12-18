@@ -29695,5 +29695,35 @@
       "auteur": "klimkin",
       "url": "https://pixabay.com/photos/merry-christmas-kids-girls-writing-1093758/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "artly-startup-americaine-robots-baristas",
+    "title": "Artly : la startup de Seattle qui forme des robots baristas",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Artly",
+    "startups": [
+      {
+        "nom": "Artly",
+        "site": "artly.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/artly-raises-8-8-million-to-scale-physical-ai-platform-and-robotic-barista-business/",
+      "https://www.geekwire.com/2022/robotic-coffee-barista-maker-led-by-ex-aws-engineer-raises-8-3m-to-open-more-retail-locations/",
+      "https://en.wikipedia.org/wiki/Artly_Coffee",
+      "https://preqin.com/data/profile/asset/artly-coffee/509754"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/artly-startup-americaine-robots-baristas.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2589761",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/coffee-cafe-wood-hot-mug-cup-2589761/"
+    }
   }
 ]
