@@ -29238,5 +29238,27 @@
       "auteur": "u_h0yvbj97",
       "url": "https://pixabay.com/photos/arbeitszeiterfassung-zeiterfassung-4312250/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mistral-5-nano-flash-modeles-ouverts-nvidia-prix-entreprises",
+    "title": "Mistral 5 Nano et Flash : Mistral AI défie DeepSeek avec Nvidia",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Mistral AI – préversion Mistral 5 Nano et Flash avec Nvidia – 17/12/2026",
+    "sources": [
+      "https://mistral.ai/news/mistral-5/",
+      "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+      "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+      "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mistral-5-nano-flash-modeles-ouverts-nvidia-prix-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "926775",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/laptop-macbook-computer-technology-926775/"
+    }
   }
 ]
