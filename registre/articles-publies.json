@@ -29547,5 +29547,34 @@
       "auteur": "Surprising_Media",
       "url": "https://pixabay.com/photos/child-little-girlie-outdoors-tree-7474699/"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "crux-startup-americaine-financement-energie-propre",
+    "title": "Crux : la fintech new-yorkaise qui finance l'énergie propre",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Crux",
+    "startups": [
+      {
+        "nom": "Crux",
+        "site": "crux.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/",
+      "https://technical.ly/entrepreneurship/crux-series-b-alfred-johnson/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/crux-startup-americaine-financement-energie-propre.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4443338",
+      "auteur": "dcannon23",
+      "url": "https://pixabay.com/photos/solar-farm-solar-energy-4443338/"
+    }
   }
 ]
