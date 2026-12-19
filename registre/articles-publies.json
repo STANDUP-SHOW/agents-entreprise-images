@@ -30499,5 +30499,44 @@
       "auteur": "Anilsharma26",
       "url": "https://pixabay.com/photos/family-living-room-internet-6956174/"
     }
+  },
+  {
+    "slug": "pompes-funebres-agent-ia-taches-devis-obseques-formalites-familles",
+    "title": "Pompes funèbres : quelles tâches confier à un agent IA sans brusquer les familles ?",
+    "evenement": "Question PME : agent IA dans une entreprise de pompes funèbres (devis, formalités, planning)",
+    "question": "Quelles tâches une entreprise de pompes funèbres peut-elle confier à un agent IA sans brusquer les familles ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-2",
+    "solutions_comparees": [
+      "Passare",
+      "Gather",
+      "Simplifia",
+      "Mistral AI Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-2",
+      "https://bpifrance-creation.fr/activites-reglementees/services-funeraires",
+      "https://www.inc-conso.fr/content/devis-obseques-bientot-un-nouveau-modele-pour-mieux-choisir-avec-la-cnafc",
+      "https://www.service-public.gouv.fr/particuliers/actualites/A19081",
+      "https://www.passare.com/ai-features",
+      "https://gather.app/ai-obituary-builder/",
+      "https://simplifiaforbusiness.com/",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/agents/conseiller-funeraire",
+      "https://zeydo.fr/agents/assistant-funeraire"
+    ],
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pompes-funebres-agent-ia-taches-devis-obseques-formalites-familles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4839339",
+      "auteur": "keesluising",
+      "url": "https://pixabay.com/photos/flowers-funeral-memorial-goodbye-4839339/"
+    }
   }
 ]
