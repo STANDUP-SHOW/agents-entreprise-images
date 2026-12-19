@@ -29998,5 +29998,27 @@
       "auteur": "14995841",
       "url": "https://pixabay.com/photos/notes-clerking-writing-4784912/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "renesas-rachete-aras-2-25-milliards-dollars-plm-industrie",
+    "title": "Renesas rachète Aras pour 2,25 milliards de dollars et mise sur le PLM",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Renesas Electronics – rachat d'Aras (PLM) – 2,25 Md$",
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/renesas-acquire-aras-connect-product-030000933.html",
+      "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
+      "https://beyondplm.com/2026/12/18/renesas-aras-acquisition-plm-data-platform-ai/",
+      "https://www.cimdata.com/de/news/item/24010-renesas-acquires-altium-limited-highlight"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/renesas-rachete-aras-2-25-milliards-dollars-plm-industrie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4395768",
+      "auteur": "jotoler",
+      "url": "https://pixabay.com/photos/worker-metal-steel-manufacturing-4395768/"
+    }
   }
 ]
