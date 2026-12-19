@@ -30362,5 +30362,34 @@
       "auteur": "nattanan23",
       "url": "https://pixabay.com/photos/money-profit-finance-business-2696228/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "neuralwatt-startup-americaine-energie-ia-data-centers",
+    "title": "Neuralwatt : la startup de Seattle qui facture l'IA au kilowattheure",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Neuralwatt",
+    "startups": [
+      {
+        "nom": "Neuralwatt",
+        "site": "neuralwatt.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+      "https://pulse2.com/neuralwatt-raises-7-million-seed-to-cut-energy-waste-in-ai-data-centers/",
+      "https://neuralwatt.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/neuralwatt-startup-americaine-energie-ia-data-centers.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2653024",
+      "auteur": "tstokes",
+      "url": "https://pixabay.com/photos/computers-information-technology-2653024/"
+    }
   }
 ]
