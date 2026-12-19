@@ -30076,5 +30076,47 @@
       "auteur": "geralt",
       "url": "https://pixabay.com/photos/woman-program-programming-glasses-3597095/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "vertical-leve-15-millions-dollars-agent-ia-ingenieur-autonome",
+    "title": "Vertical lève 15 millions de dollars pour son ingénieur IA autonome",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Vertical – amorçage – 15 M$ (Founders Fund, Creandum)",
+    "sources": [
+      "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+      "https://siliconangle.com/2026/12/17/vertical-launches-with-15m-to-build-tireless-autonomous-hardware-engineer/",
+      "https://thenextweb.com/news/vertical-15m-seed-autonomous-engineer",
+      "https://buildvertical.ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vertical-leve-15-millions-dollars-agent-ia-ingenieur-autonome.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8499917",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/computer-working-teamwork-8499917/"
+    },
+    "levee": {
+      "entreprise": "Vertical",
+      "pays": "Royaume-Uni",
+      "secteur": "Agents IA pour l'ingénierie et la simulation",
+      "agents_ia": true,
+      "montant": 15000000,
+      "devise": "USD",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Founders Fund",
+        "Creandum",
+        "Gigascale Capital",
+        "Hedosophia",
+        "House Capital",
+        "Liquid 2 Ventures",
+        "Seven Stars"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+    }
   }
 ]
