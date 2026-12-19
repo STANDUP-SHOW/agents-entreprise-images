@@ -30274,5 +30274,34 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/conference-table-meeting-startup-593355/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "plastic-labs-startup-americaine-memoire-agents-ia",
+    "title": "Plastic Labs : la mémoire new-yorkaise qui fait apprendre les agents",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Plastic Labs",
+    "startups": [
+      {
+        "nom": "Plastic Labs",
+        "site": "plasticlabs.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/plastic-labs-raises-10-million-140000344.html",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/",
+      "https://honcho.dev"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/plastic-labs-startup-americaine-memoire-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2558224",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/code-coding-programming-html-2558224/"
+    }
   }
 ]
