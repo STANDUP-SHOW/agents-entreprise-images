@@ -30391,5 +30391,35 @@
       "auteur": "tstokes",
       "url": "https://pixabay.com/photos/computers-information-technology-2653024/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "august-ai-startup-americaine-assistant-sante-ia",
+    "title": "August AI : l'assistant santé gratuit qui vend la télémédecine à 39 $",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup August AI",
+    "startups": [
+      {
+        "nom": "August AI",
+        "site": "meetaugust.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.fiercehealthcare.com/digital-health/august-ai-chatbot-answering-health-questions-rolls-out-us-telehealth-services",
+      "https://www.alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-23-26/",
+      "https://www.morningstar.com/news/business-wire/20261005563056/august-ai-approved-to-pilot-ai-assisted-prescription-renewals-for-patients-with-chronic-conditions-in-utah",
+      "https://www.meetaugust.ai/privacy"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/august-ai-startup-americaine-assistant-sante-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2617700",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/stethoscope-medical-health-doctor-2617700/"
+    }
   }
 ]
