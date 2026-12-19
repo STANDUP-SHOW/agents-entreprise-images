@@ -30162,5 +30162,46 @@
       "auteur": "GustavoWandalen",
       "url": "https://pixabay.com/photos/cellular-man-person-technology-4599956/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "orca-computing-leve-32-millions-livres-quantique-photonique-data-centers",
+    "title": "ORCA Computing lève 32 millions de livres pour le quantique photonique",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "ORCA Computing – série B – 32 M£ (Quantonation)",
+    "sources": [
+      "https://www.quantonation.com/news/quantonation-co-leads-ps32-million-series-b-in-orca-computing",
+      "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+      "https://dealroom.co/news/182756-orca-computing-lands-32m-series-b-to-put-quantum-in-data-centres/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/orca-computing-leve-32-millions-livres-quantique-photonique-data-centers.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7014602",
+      "auteur": "Tho-Ge",
+      "url": "https://pixabay.com/photos/server-technology-computer-cable-7014602/"
+    },
+    "levee": {
+      "entreprise": "ORCA Computing",
+      "pays": "Royaume-Uni",
+      "secteur": "Informatique quantique photonique",
+      "agents_ia": false,
+      "montant": 32000000,
+      "devise": "GBP",
+      "tour": "Série B",
+      "investisseurs": [
+        "Quantonation",
+        "Moulton Goodies Limited",
+        "Perscitus",
+        "NSSIF",
+        "Verve Ventures",
+        "Paeonia",
+        "TISI"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://www.quantonation.com/news/quantonation-co-leads-ps32-million-series-b-in-orca-computing"
+    }
   }
 ]
