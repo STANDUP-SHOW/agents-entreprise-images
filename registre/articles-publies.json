@@ -30203,5 +30203,26 @@
       "date_annonce": "2026-12-17",
       "source": "https://www.quantonation.com/news/quantonation-co-leads-ps32-million-series-b-in-orca-computing"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "meta-muse-for-enterprise-agent-ia-grandes-entreprises-2027",
+    "title": "Meta prépare Muse for Enterprise, un agent IA pour les grands comptes",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Meta – projet Muse for Enterprise (note Chris Cox, The Information/Reuters)",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+      "https://finance.yahoo.com/technology/ai/articles/meta-2027-ai-plan-leaks-140703749.html",
+      "https://en.oninvest.com/article/meta-will-launch-a-business-version-of-its-ai-assistant-muse-in-2027-the-information"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/meta-muse-for-enterprise-agent-ia-grandes-entreprises-2027.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2673327",
+      "auteur": "websubs",
+      "url": "https://pixabay.com/photos/iocenters-conference-room-2673327/"
+    }
   }
 ]
