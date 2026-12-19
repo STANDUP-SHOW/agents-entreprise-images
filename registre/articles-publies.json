@@ -30332,5 +30332,35 @@
       "auteur": "Buffik",
       "url": "https://pixabay.com/photos/business-chart-graph-graphic-5475664/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "starlight-startup-americaine-aides-publiques-banques",
+    "title": "Starlight : la fintech new-yorkaise qui débloque les aides publiques",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Starlight",
+    "startups": [
+      {
+        "nom": "Starlight",
+        "site": "get-starlight.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/starlight-raises-5-3-million-to-help-banks-connect-customers-with-government-benefits/",
+      "https://finance.yahoo.com/small-business/articles/starlight-raises-5-3-million-131500822.html",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+      "https://get-starlight.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/starlight-startup-americaine-aides-publiques-banques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2696228",
+      "auteur": "nattanan23",
+      "url": "https://pixabay.com/photos/money-profit-finance-business-2696228/"
+    }
   }
 ]
