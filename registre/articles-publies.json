@@ -30055,5 +30055,26 @@
       "date_annonce": "2026-12-17",
       "source": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-gemini-helium-modele-agents-ia-cout-entreprises",
+    "title": "Gemini Helium : Google mise sur des agents IA moins chers par tâche",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google – lancement de Gemini Helium (modèle pour sous-agents)",
+    "sources": [
+      "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+      "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-gemini-helium-modele-agents-ia-cout-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3597095",
+      "auteur": "geralt",
+      "url": "https://pixabay.com/photos/woman-program-programming-glasses-3597095/"
+    }
   }
 ]
