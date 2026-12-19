@@ -30141,5 +30141,26 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/audio-microphone-1844798/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "psi-bench-scale-labs-agents-ia-personnels-taches-non-faites",
+    "title": "PSI Bench : les agents IA personnels ratent une tâche sur deux",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Scale Labs – publication du test PSI Bench (agents personnels)",
+    "sources": [
+      "https://labs.scale.com/blog/psi-bench",
+      "https://labs.scale.com/leaderboard/psi-bench",
+      "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/psi-bench-scale-labs-agents-ia-personnels-taches-non-faites.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4599956",
+      "auteur": "GustavoWandalen",
+      "url": "https://pixabay.com/photos/cellular-man-person-technology-4599956/"
+    }
   }
 ]
