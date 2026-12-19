@@ -30303,5 +30303,34 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/code-coding-programming-html-2558224/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "supertake-startup-americaine-portefeuilles-pilotes-par-ia",
+    "title": "Supertake : la startup qui change vos idées de marché en portefeuille",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Supertake",
+    "startups": [
+      {
+        "nom": "Supertake",
+        "site": "supertake.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "https://www.unite.ai/supertake-raises-20m-seed-adds-ex-coinbase-ai-leaders-as-ceo-and-cto/",
+      "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/supertake-startup-americaine-portefeuilles-pilotes-par-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5475664",
+      "auteur": "Buffik",
+      "url": "https://pixabay.com/photos/business-chart-graph-graphic-5475664/"
+    }
   }
 ]
