@@ -30020,5 +30020,40 @@
       "auteur": "jotoler",
       "url": "https://pixabay.com/photos/worker-metal-steel-manufacturing-4395768/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "lionsbot-leve-84-millions-dollars-robots-nettoyage-ia-physique",
+    "title": "LionsBot lève 84,4 millions de dollars pour ses robots de nettoyage",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "LionsBot – série B2 – 84,4 M$ (Freudenberg)",
+    "sources": [
+      "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+      "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots",
+      "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lionsbot-leve-84-millions-dollars-robots-nettoyage-ia-physique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1807610",
+      "auteur": "chrisisapilot",
+      "url": "https://pixabay.com/photos/airport-terminal-gate-passenger-1807610/"
+    },
+    "levee": {
+      "entreprise": "LionsBot International",
+      "pays": "Singapour",
+      "secteur": "Robotique de nettoyage autonome / IA physique",
+      "agents_ia": false,
+      "montant": 84400000,
+      "devise": "USD",
+      "tour": "Série B2",
+      "investisseurs": [
+        "Freudenberg Group"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/"
+    }
   }
 ]
