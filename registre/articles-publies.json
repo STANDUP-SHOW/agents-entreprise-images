@@ -30244,5 +30244,35 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/circuit-board-computer-chip-564815/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "brain-co-startup-americaine-agents-ia-grandes-institutions",
+    "title": "Brain Co. : les agents d'IA de San Francisco pour assureurs et États",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Brain Co.",
+    "startups": [
+      {
+        "nom": "Brain Co.",
+        "site": "brain.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://brain.co/blog/brain-co-raises-150-million-series-b",
+      "https://techstartups.com/2026/12/09/startup-funding-news-today-december-9-2026-overland-ai-brain-co-ceres-inco-ai-mecka-mottu-more/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/",
+      "https://www.benzinga.com/news/topics/25/09/47702095/trumps-son-in-law-jared-kushner-co-founds-brain-co-a-30m-ai-startup-partnered-with-openai-and-backed-"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/brain-co-startup-americaine-agents-ia-grandes-institutions.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "593355",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/conference-table-meeting-startup-593355/"
+    }
   }
 ]
