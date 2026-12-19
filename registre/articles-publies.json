@@ -30651,5 +30651,44 @@
       "auteur": "FernandoZ",
       "url": "https://pixabay.com/photos/business-meeting-discussion-10409754/"
     }
+  },
+  {
+    "slug": "iso-iec-42001-exiger-certification-fournisseur-ia-pme",
+    "title": "Faut-il exiger la norme ISO/IEC 42001 d'un fournisseur d'IA ?",
+    "evenement": "Question PME : exiger ou non la certification ISO/IEC 42001 d'un fournisseur d'IA (questionnaires fournisseurs, AI Act)",
+    "question": "Une PME doit-elle exiger la certification ISO/IEC 42001 de ses fournisseurs d'IA ?",
+    "theme": "choisir-une-solution",
+    "preuve_question": "https://tensoria.fr/blog/iso-42001-entreprise",
+    "solutions_comparees": [
+      "Claude Team",
+      "Microsoft Copilot",
+      "Mistral AI",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://tensoria.fr/blog/iso-42001-entreprise",
+      "https://www.anthropic.com/news/anthropic-achieves-iso-42001-certification-for-responsible-ai",
+      "https://support.claude.com/fr/articles/10015870-quelles-certifications-anthropic-a-t-elle-obtenues",
+      "https://learn.microsoft.com/en-us/compliance/regulatory/offering-iso-42001",
+      "https://help.mistral.ai/en/articles/323772-do-you-have-soc2-or-iso27001-certification",
+      "https://dust.tt/home/security",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/iso-iec-42001-exiger-certification-fournisseur-ia-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4490044",
+      "auteur": "kaosnoff",
+      "url": "https://pixabay.com/photos/magnifying-glass-journal-detail-job-4490044/"
+    }
   }
 ]
