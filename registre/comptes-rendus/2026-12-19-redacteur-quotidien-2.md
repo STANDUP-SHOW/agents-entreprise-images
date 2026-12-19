@@ -30,18 +30,20 @@ Mots comptés hors section Sources. Inspiration : August AI, Alloy Health, Starl
 
 ## Réserve
 
-| Startup | Ville | Signal | Source | Manque |
-|---|---|---|---|---|
-| Stag | Orlando (Floride) | 10,2 M$ menés par Costanoa | techstartups.com, décembre 2026 | année de création |
-| Copley | Boston | 5 M$ menés par Flybridge (9,8 M$ au total) | Bing News, décembre 2026 | année |
-| CoFlo Medical | Massachusetts | 6 M$ menés par J2 Ventures | techstartups.com | année |
-| Polarity Surgical | Menlo Park | 10,5 M$, Founders Fund | techstartups.com | année |
-| Inco AI | Palo Alto | 45 M$ en amorçage | techstartups.com | année |
-| Solid | San Francisco | 6 M$ (Glasswing, Runa) | siliconangle | année |
-| Delightful AI | San Francisco | 12,5 M$ menés par Nava | techstartups.com | année |
-| Airfield Bio | Cambridge (Massachusetts) | 285 M$ | AlleyWatch hebdomadaire | année |
-| AgentPhone | San Francisco (2026) | 5 M$, Y Combinator | techstartups.com | traction |
-| Meadowport | New York (2026) | 3,5 M$ | AlleyWatch | montant faible |
+Repérées le 19/12 dans les récapitulatifs de levées (techstartups.com, AlleyWatch, SiliconANGLE, Pulse 2.0, Bing News).
+
+| Startup | Ville | Signal | Manque |
+|---|---|---|---|
+| Stag | Orlando (Floride) | 10,2 M$ menés par Costanoa | année de création |
+| Copley | Boston | 5 M$ menés par Flybridge (9,8 M$ au total) | année |
+| CoFlo Medical | Massachusetts | 6 M$ menés par J2 Ventures | année |
+| Polarity Surgical | Menlo Park | 10,5 M$, Founders Fund | année |
+| Inco AI | Palo Alto | 45 M$ en amorçage | année |
+| Solid | San Francisco | 6 M$ (Glasswing, Runa) | année |
+| Delightful AI | San Francisco | 12,5 M$ menés par Nava | année |
+| Airfield Bio | Cambridge (Massachusetts) | 285 M$ | année |
+| AgentPhone | San Francisco (2026) | 5 M$, Y Combinator | traction |
+| Meadowport | New York (2026) | 3,5 M$ | montant faible |
 
 ## Incidents
 
