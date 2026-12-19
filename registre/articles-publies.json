@@ -30538,5 +30538,42 @@
       "auteur": "keesluising",
       "url": "https://pixabay.com/photos/flowers-funeral-memorial-goodbye-4839339/"
     }
+  },
+  {
+    "slug": "exploitation-agricole-agent-ia-taches-pac-telepac-comptabilite-vente-directe",
+    "title": "Exploitation agricole : un agent IA peut-il gérer PAC, comptabilité et vente directe ?",
+    "evenement": "Question PME : agent IA dans une exploitation agricole (PAC, comptabilité, MSA, vente directe)",
+    "question": "Un agent IA peut-il gérer le bureau d'une exploitation agricole : PAC, comptabilité, MSA et vente directe ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://pays-de-la-loire.chambres-agriculture.fr/terralto/actualites/detail-actualite-terralto/lintelligence-artificielle-un-levier-davenir-pour-lagriculture-regionale",
+    "solutions_comparees": [
+      "FBN Norm",
+      "Claude Team",
+      "ISAGRI AMICOMPTA",
+      "MesParcelles",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.terre-net.fr/numerique/article/879264/ia-en-agriculture-faire-en-sorte-que-d-ici-2030-tous-les-agriculteurs-utilisent-",
+      "https://pays-de-la-loire.chambres-agriculture.fr/terralto/actualites/detail-actualite-terralto/lintelligence-artificielle-un-levier-davenir-pour-lagriculture-regionale",
+      "https://www.isagri.fr/logiciels/amicompta",
+      "https://www.mesparcelles.fr/nos-formules-dabonnement",
+      "https://www.fbn.com/norm",
+      "https://claude.com/pricing",
+      "https://zeydo.fr/agents/secretaire-comptable-exploitation-agricole",
+      "https://zeydo.fr/agents/responsable-vente-directe-exploitation-agricole"
+    ],
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/exploitation-agricole-agent-ia-taches-pac-telepac-comptabilite-vente-directe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8503934",
+      "auteur": "aszak",
+      "url": "https://pixabay.com/photos/field-traces-meadow-valley-trees-8503934/"
+    }
   }
 ]
