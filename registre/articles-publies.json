@@ -30224,5 +30224,25 @@
       "auteur": "websubs",
       "url": "https://pixabay.com/photos/iocenters-conference-room-2673327/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "vsora-jotunn8-puce-ia-francaise-inference-nvidia-ovhcloud",
+    "title": "Vsora : la puce française Jotunn8 veut défier Nvidia sur l'inférence",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Vsora – puce d'inférence Jotunn8, évaluation OVHcloud (10/12/2026)",
+    "sources": [
+      "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
+      "https://itsocial.fr/contenus/actualites/ovhcloud-evalue-ses-modeles-dia-sur-la-puce-du-francais-vsora-avec-lambition-de-sy-appuyer-a-terme/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vsora-jotunn8-puce-ia-francaise-inference-nvidia-ovhcloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "564815",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/circuit-board-computer-chip-564815/"
+    }
   }
 ]
