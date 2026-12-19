@@ -30452,5 +30452,52 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/pylon-cables-sunrise-sunlight-sun-503935/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-ia-grand-public-sante-argent-2026-12-19",
+    "title": "5 startups américaines qui mettent l'IA au service des particuliers",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups d'IA pour les particuliers",
+    "startups": [
+      {
+        "nom": "August AI",
+        "site": "meetaugust.ai"
+      },
+      {
+        "nom": "Alloy Health",
+        "site": "myalloy.com"
+      },
+      {
+        "nom": "Starlight",
+        "site": "get-starlight.com"
+      },
+      {
+        "nom": "Supertake",
+        "site": "supertake.com"
+      },
+      {
+        "nom": "Plastic Labs",
+        "site": "plasticlabs.ai"
+      }
+    ],
+    "theme": "IA au service des particuliers : santé, argent, aides, mémoire",
+    "sources": [
+      "https://www.fiercehealthcare.com/digital-health/august-ai-chatbot-answering-health-questions-rolls-out-us-telehealth-services",
+      "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
+      "https://pulse2.com/starlight-raises-5-3-million-to-help-banks-connect-customers-with-government-benefits/",
+      "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "https://finance.yahoo.com/technology/ai/articles/plastic-labs-raises-10-million-140000344.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-ia-grand-public-sante-argent-2026-12-19.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6956174",
+      "auteur": "Anilsharma26",
+      "url": "https://pixabay.com/photos/family-living-room-internet-6956174/"
+    }
   }
 ]
