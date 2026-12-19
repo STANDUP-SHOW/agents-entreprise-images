@@ -30575,5 +30575,44 @@
       "auteur": "aszak",
       "url": "https://pixabay.com/photos/field-traces-meadow-valley-trees-8503934/"
     }
+  },
+  {
+    "slug": "data-privacy-framework-menace-pme-ia-cloud-americaine-europe-local",
+    "title": "Data Privacy Framework menacé : une PME doit-elle quitter ses IA cloud américaines ?",
+    "evenement": "Question PME : Data Privacy Framework contesté (pourvoi C-703/25 P, Trump v. Slaughter) et choix cloud américain, européen ou local",
+    "question": "Si le Data Privacy Framework tombe, une PME doit-elle quitter ses IA cloud américaines pour une IA européenne ou locale ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://secureprivacy.ai/blog/is-the-eu-us-data-privacy-framework-at-risk-the-ftc-ruling-explained-2026",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Claude Team",
+      "Mistral AI Vibe",
+      "LightOn",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-09/cp250106fr.pdf",
+      "https://noyb.eu/sites/default/files/2026-06/Letter_noyb_EU-US_data_transfers.pdf",
+      "https://www.law360.com/mlex/artificial-intelligence/articles/2552122",
+      "https://secureprivacy.ai/blog/is-the-eu-us-data-privacy-framework-at-risk-the-ftc-ruling-explained-2026",
+      "https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn",
+      "https://www.anthropic.com/legal/privacy",
+      "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+      "https://www.lighton.ai/",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/ai"
+    ],
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/data-privacy-framework-menace-pme-ia-cloud-americaine-europe-local.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5584206",
+      "auteur": "ttomus90",
+      "url": "https://pixabay.com/photos/flags-parliament-building-structure-5584206/"
+    }
   }
 ]
