@@ -30118,5 +30118,28 @@
       "date_annonce": "2026-12-17",
       "source": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-1",
+    "slug": "thinking-machines-inkling-interaction-ia-temps-reel-voix-video",
+    "title": "Thinking Machines lance Inkling Interaction, IA vocale en temps réel",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Thinking Machines Lab – aperçu d'Inkling Interaction (modèle temps réel)",
+    "sources": [
+      "https://thinkingmachines.ai/news/inkling-interaction/",
+      "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
+      "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/",
+      "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+      "https://en.wikipedia.org/wiki/Thinking_Machines_Lab"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/thinking-machines-inkling-interaction-ia-temps-reel-voix-video.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1844798",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/audio-microphone-1844798/"
+    }
   }
 ]
