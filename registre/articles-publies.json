@@ -30614,5 +30614,42 @@
       "auteur": "ttomus90",
       "url": "https://pixabay.com/photos/flags-parliament-building-structure-5584206/"
     }
+  },
+  {
+    "slug": "salarie-refuser-travailler-avec-agent-ia-droit-du-travail-pme",
+    "title": "Un salarié peut-il refuser de travailler avec l'IA ?",
+    "evenement": "Question PME : droit du salarié de refuser un outil d'IA, obligations de l'employeur (CSE, formation, règles d'usage)",
+    "question": "Un salarié peut-il refuser de travailler avec l'IA ou un agent IA imposé par son employeur ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://staffmatch.com/blog/fr/ia-travail/",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot",
+      "Claude Team",
+      "Mistral AI Vibe",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://staffmatch.com/blog/fr/ia-travail/",
+      "https://cms.law/fr/fra/news-information/intelligence-artificielle-et-droit-du-travail",
+      "https://consultation.avocat.fr/blog/kristell-compain-lecroisey/article-2968532-intelligence-artificielle-chatgpt-droits-et-obligations-des-salaries-et-des-employeurs.html",
+      "https://www.fr.adp.com/a-propos-adp/communiques-de-presse/seul-1-salarie-francais-sur-10-craint-d-etre-remplace-par-l-ia.aspx",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "date": "2026-12-19",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salarie-refuser-travailler-avec-agent-ia-droit-du-travail-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "10409754",
+      "auteur": "FernandoZ",
+      "url": "https://pixabay.com/photos/business-meeting-discussion-10409754/"
+    }
   }
 ]
