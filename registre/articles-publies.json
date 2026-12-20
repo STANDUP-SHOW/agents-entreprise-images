@@ -30726,5 +30726,42 @@
       "date_annonce": "2026-12-18",
       "source": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-secures-us-400-120000055.html"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "enmacc-leve-75-millions-euros-serie-c-trading-energie-agents-ia",
+    "title": "enmacc lève 75 millions d’euros pour le trading d’énergie par agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "enmacc – série C – 75 M€ (Sixth Street, Illuminate Financial) – 17/12/2026",
+    "sources": [
+      "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street",
+      "https://www.thesaasnews.com/news/enmacc-raises-75m-series-c",
+      "https://www.startup-news.it/enmacc-round-75-milioni-trading-energia/",
+      "https://capital-riesgo.es/en/articles/enmacc-secures-eight-figure-sum-in-a-series-b-financing-round-led-by-klima-energy-transition-fund/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/enmacc-leve-75-millions-euros-serie-c-trading-energie-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "532720",
+      "auteur": "Nikiko",
+      "url": "https://pixabay.com/photos/power-lines-fields-sunset-twilight-532720/"
+    },
+    "levee": {
+      "entreprise": "enmacc",
+      "pays": "Allemagne",
+      "secteur": "Place de marché OTC de l’énergie",
+      "agents_ia": false,
+      "montant": 75000000,
+      "devise": "EUR",
+      "tour": "Série C",
+      "investisseurs": [
+        "Sixth Street",
+        "Illuminate Financial"
+      ],
+      "date_annonce": "2026-12-17",
+      "source": "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street"
+    }
   }
 ]
