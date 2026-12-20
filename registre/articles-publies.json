@@ -30763,5 +30763,44 @@
       "date_annonce": "2026-12-17",
       "source": "https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sablefell-leve-7-millions-dollars-ia-cyberdefense-souveraine-europe",
+    "title": "Sablefell lève 7 millions de dollars pour une IA de cyberdéfense",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Sablefell – pré-amorçage – 7 M$ (Balderton) – 18/12/2026",
+    "sources": [
+      "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+      "https://www.thesaasnews.com/news/sablefell-raises-7m-pre-seed",
+      "https://techfundingnews.com/sablefell-7m-pre-seed-balderton-ai-cyber-defence/",
+      "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sablefell-leve-7-millions-dollars-ia-cyberdefense-souveraine-europe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2964100",
+      "auteur": "methodshop",
+      "url": "https://pixabay.com/photos/hacking-cyber-hacker-crime-2964100/"
+    },
+    "levee": {
+      "entreprise": "Sablefell",
+      "pays": "Royaume-Uni",
+      "secteur": "Cybersécurité (IA défensive)",
+      "agents_ia": true,
+      "montant": 7000000,
+      "devise": "USD",
+      "tour": "Pré-amorçage",
+      "investisseurs": [
+        "Balderton",
+        "Revent",
+        "Seedcamp",
+        "Entrepreneurs First"
+      ],
+      "date_annonce": "2026-12-18",
+      "source": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/"
+    }
   }
 ]
