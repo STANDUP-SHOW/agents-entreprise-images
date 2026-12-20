@@ -30690,5 +30690,41 @@
       "auteur": "kaosnoff",
       "url": "https://pixabay.com/photos/magnifying-glass-journal-detail-job-4490044/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sharon-ai-emprunte-400-millions-dollars-brookfield-gpu-neocloud",
+    "title": "Sharon AI emprunte 400 millions de dollars à Brookfield sur ses GPU",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Sharon AI – dette senior garantie par GPU – 400 M$ à 12,67 % (Brookfield) – 18/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/sharon-ai-secures-us-400-120000055.html",
+      "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+      "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+      "https://www.briefs.co/news/sharon-ai-lands-400m-brookfield-backed-gpu-loan-flips-on-8k/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sharon-ai-emprunte-400-millions-dollars-brookfield-gpu-neocloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "327342",
+      "auteur": "79997",
+      "url": "https://pixabay.com/photos/sydney-skyline-sydney-outlook-327342/"
+    },
+    "levee": {
+      "entreprise": "Sharon AI",
+      "pays": "Australie",
+      "secteur": "Cloud d'IA (neocloud)",
+      "agents_ia": false,
+      "montant": 400000000,
+      "devise": "USD",
+      "tour": "Dette senior garantie par GPU",
+      "investisseurs": [
+        "Brookfield"
+      ],
+      "date_annonce": "2026-12-18",
+      "source": "https://finance.yahoo.com/technology/ai/articles/sharon-ai-secures-us-400-120000055.html"
+    }
   }
 ]
