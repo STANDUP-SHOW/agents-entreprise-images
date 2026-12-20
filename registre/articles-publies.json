@@ -31278,5 +31278,44 @@
       "auteur": "ProdbyDaan",
       "url": "https://pixabay.com/photos/music-producer-studio-actor-audio-4507817/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "centre-equestre-taches-agent-ia-reprises-pensions-facturation",
+    "title": "Centre équestre : quelles tâches confier à un agent IA, des reprises aux pensions ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans un centre équestre ou poney-club (planning des reprises, cavalerie, devis, facturation des pensions)",
+    "question": "Dans un centre équestre, quelles tâches confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://cde77.ffe.com/File/AG_CDE_77_INTERVENTION_MSA.pdf",
+    "solutions_comparees": [
+      "Equimondo",
+      "Equionline",
+      "BarnManager",
+      "Square Rendez-vous",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://cde77.ffe.com/File/AG_CDE_77_INTERVENTION_MSA.pdf",
+      "https://zeydo.fr/agents/directeur-centre-equestre",
+      "https://zeydo.fr/agents/charge-accueil-devis-centre-equestre",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/box",
+      "https://www.equimondo.fr/",
+      "https://www.equionline.fr/tarifs",
+      "https://www.barnmanager.com/pricing",
+      "https://www.capterra.co.uk/reviews/164823/barnmanager",
+      "https://squareup.com/fr/fr/appointments/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/centre-equestre-taches-agent-ia-reprises-pensions-facturation.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2697579",
+      "auteur": "cn912794272",
+      "url": "https://pixabay.com/photos/horse-riding-equestrian-2697579/"
+    }
   }
 ]
