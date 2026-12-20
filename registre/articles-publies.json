@@ -30965,5 +30965,35 @@
       "auteur": "felixioncool",
       "url": "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "inco-ai-startup-americaine-inference-ia",
+    "title": "Inco AI : la startup de Palo Alto qui accélère l'inférence de l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Inco AI",
+    "startups": [
+      {
+        "nom": "Inco AI",
+        "site": "inco.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+      "https://finance.yahoo.com/technology/ai/articles/inco-ai-emerges-stealth-45-140000841.html",
+      "https://thenextweb.com/news/mistral-ai-buys-cloud-startup-koyeb"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inco-ai-startup-americaine-inference-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1515964",
+      "auteur": "JKimsey",
+      "url": "https://pixabay.com/photos/fibre-fiber-optics-blender-1515964/"
+    }
   }
 ]
