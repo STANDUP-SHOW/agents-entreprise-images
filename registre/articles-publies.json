@@ -30802,5 +30802,27 @@
       "date_annonce": "2026-12-18",
       "source": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "amazon-zipline-livraison-drones-amazon-now-2027",
+    "title": "Amazon confie des livraisons par drone à Zipline à partir de 2027",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Amazon – accord avec Zipline pour livraisons par drone (Amazon Now) à partir de 2027 – 18/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+      "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/",
+      "https://startupfortune.com/amazon-hires-rival-zipline-to-fly-its-drone-deliveries-from-2027/",
+      "https://www.zipline.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amazon-zipline-livraison-drones-amazon-now-2027.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2211335",
+      "auteur": "PublicCo",
+      "url": "https://pixabay.com/photos/suburbs-homes-neighbors-2211335/"
+    }
   }
 ]
