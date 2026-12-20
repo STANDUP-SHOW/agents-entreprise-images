@@ -31317,5 +31317,47 @@
       "auteur": "cn912794272",
       "url": "https://pixabay.com/photos/horse-riding-equestrian-2697579/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-chinoises-deepseek-qwen-kimi-pme-risque-donnees",
+    "title": "IA chinoises (DeepSeek, Qwen, Kimi) : une PME peut-elle les utiliser sans risque pour ses données ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : utiliser des modèles d'IA chinois (DeepSeek, Qwen, Kimi) sans risque pour ses données (RGPD, hébergement, local)",
+    "question": "Une PME peut-elle utiliser DeepSeek, Qwen ou Kimi sans risque pour ses données ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.insurancejournal.com/news/international/2026/01/07/853376.htm",
+    "solutions_comparees": [
+      "DeepSeek",
+      "Amazon Bedrock",
+      "Microsoft Foundry",
+      "OVHcloud AI Endpoints",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      "https://www.insurancejournal.com/news/international/2026/01/07/853376.htm",
+      "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
+      "https://aws.amazon.com/bedrock/deepseek/",
+      "https://aws.amazon.com/bedrock/qwen/",
+      "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog/",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-chinoises-deepseek-qwen-kimi-pme-risque-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1143485",
+      "auteur": "jackmac34",
+      "url": "https://pixabay.com/photos/buffer-passport-travel-borders-1143485/"
+    }
   }
 ]
