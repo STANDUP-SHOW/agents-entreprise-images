@@ -31026,5 +31026,36 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/guy-man-texting-smartphone-mobile-2609815/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "airfield-bio-startup-americaine-bpco-anticorps",
+    "title": "Airfield Bio : la biotech du Massachusetts qui s'attaque à la BPCO",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Airfield Bio",
+    "startups": [
+      {
+        "nom": "Airfield Bio",
+        "site": "airfieldbio.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
+      "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "https://pulse2.com/airfield-bio-raises-285-million-series-a-to-advance-copd-bispecific-antibody/",
+      "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more/",
+      "https://airfieldbio.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/airfield-bio-startup-americaine-bpco-anticorps.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6497490",
+      "auteur": "orzalaga",
+      "url": "https://pixabay.com/photos/stethoscope-doctor-nurse-hospital-6497490/"
+    }
   }
 ]
