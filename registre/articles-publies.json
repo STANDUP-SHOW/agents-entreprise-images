@@ -31144,5 +31144,51 @@
       "auteur": "Vector8DIY",
       "url": "https://pixabay.com/photos/scope-microscope-camera-experiment-4256715/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "boulangerie-patisserie-taches-agent-ia-production-commandes",
+    "title": "Boulangerie-pâtisserie : quelles tâches confier à un agent IA, du fournil à la boutique ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA en boulangerie-pâtisserie (prévision, commandes, allergènes, coûts de revient)",
+    "question": "Quelles tâches une boulangerie-pâtisserie artisanale peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.assurup.com/blog/articles/boulanger-ia",
+    "solutions_comparees": [
+      "Toast",
+      "BakeSmart",
+      "Square IA",
+      "Inpulse",
+      "Foodforecast",
+      "Koust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://squareup.com/fr/fr/townsquare/boulangerie-en-france",
+      "https://www.assurup.com/blog/articles/boulanger-ia",
+      "https://lexpress-franchise.com/articles/de-lia-dans-vos-baguettes-les-boulangeries-ange-innovent/",
+      "https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=fr",
+      "https://pos.toasttab.com/pricing",
+      "https://www.bakesmart.com/pricing",
+      "https://squareup.com/fr/fr/ai",
+      "https://www.inpulse.ai/",
+      "https://ecbf.vc/foodforecast-raises-8me-series-a-to-scale-ai-forone-of-the-most-impactful-climate-solutionsreducing-food-waste-in-ultra-fresh-category/",
+      "https://www.koust.net/tarifs",
+      "https://zeydo.fr/agents/chef-fabrication-boulangerie-patisserie",
+      "https://zeydo.fr/secteurs/metiers-de-bouche",
+      "https://zeydo.fr/standard-telephonique",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/boulangerie-patisserie-taches-agent-ia-production-commandes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8503298",
+      "auteur": "Storme22k",
+      "url": "https://pixabay.com/photos/bread-loaf-chef-cook-food-bakery-8503298/"
+    }
   }
 ]
