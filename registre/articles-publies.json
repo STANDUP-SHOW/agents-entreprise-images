@@ -30891,5 +30891,28 @@
       "auteur": "422737",
       "url": "https://pixabay.com/photos/magnifying-glass-quality-paper-633057/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "microsoft-aws-anssi-cryptographie-post-quantique-2027-menace-ia",
+    "title": "Post-quantique : Microsoft, AWS et l'Anssi accélèrent face à l'IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Microsoft avance sa migration post-quantique à fin 2027, AWS fin mars, avis Anssi RSA/ECC (18/12/2026)",
+    "sources": [
+      "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+      "https://www.thehindu.com/business/Industry/microsoft-advances-post-quantum-security-deadline-to-2027-citing-ai-risks/article71832671.ece",
+      "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+      "https://startupfortune.com/microsoft-moves-its-post-quantum-encryption-deadline-up-two-years-to-end-of-2027/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-aws-anssi-cryptographie-post-quantique-2027-menace-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1587863",
+      "auteur": "haalkab",
+      "url": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/"
+    }
   }
 ]
