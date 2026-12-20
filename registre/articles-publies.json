@@ -31089,5 +31089,60 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/hand-macro-mobile-phone-person-1839105/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-du-laboratoire-au-marche-2026-12-20",
+    "title": "Du labo au marché : 5 startups américaines issues de la recherche",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups issues de la recherche",
+    "startups": [
+      {
+        "nom": "Discovery Loop",
+        "site": "discoveryloop.com"
+      },
+      {
+        "nom": "Inco AI",
+        "site": "inco.ai"
+      },
+      {
+        "nom": "DatologyAI",
+        "site": "datologyai.com"
+      },
+      {
+        "nom": "Epana",
+        "site": "epana.bio"
+      },
+      {
+        "nom": "Airfield Bio",
+        "site": "airfieldbio.com"
+      }
+    ],
+    "theme": "Du laboratoire au marché : startups américaines issues de la recherche (automatisation de la science, inférence, données d'entraînement, immunologie, BPCO)",
+    "sources": [
+      "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+      "https://pulse2.com/discovery-loop-raises-1-2-billion-seed-round-to-build-ai-for-science-and-engineering/",
+      "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+      "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+      "https://finance.yahoo.com/technology/ai/articles/inco-ai-emerges-stealth-45-140000841.html",
+      "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+      "https://medcitynews.com/2026/12/autoimmune-disease-startup-epana-immunology-inflammation-immune-reset/",
+      "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases",
+      "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
+      "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-du-laboratoire-au-marche-2026-12-20.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4256715",
+      "auteur": "Vector8DIY",
+      "url": "https://pixabay.com/photos/scope-microscope-camera-experiment-4256715/"
+    }
   }
 ]
