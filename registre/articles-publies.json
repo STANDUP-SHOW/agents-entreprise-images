@@ -30869,5 +30869,27 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/pins-cpu-processor-macro-pen-564775/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-etude-codex-decisions-recherche-supervision-humaine-agents-ia",
+    "title": "OpenAI : ses chercheurs suivent mal les décisions de l'agent Codex",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Étude OpenAI sur la supervision humaine des décisions de Codex en recherche (18/12/2026)",
+    "sources": [
+      "https://openai.com/index/human-oversight-of-ai-research",
+      "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "https://www.aa.com.tr/en/artificial-intelligence/openai-says-its-researchers-struggle-to-understand-decisions-made-by-ai-agents/4164661",
+      "https://www.digitaltrends.com/computing/openai-ai-agents-keep-researchers-in-the-dark/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-etude-codex-decisions-recherche-supervision-humaine-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "633057",
+      "auteur": "422737",
+      "url": "https://pixabay.com/photos/magnifying-glass-quality-paper-633057/"
+    }
   }
 ]
