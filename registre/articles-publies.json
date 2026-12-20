@@ -30846,5 +30846,28 @@
       "auteur": "greennut09",
       "url": "https://pixabay.com/photos/math-calculus-board-formula-4482257/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "huawei-vise-2-millions-puces-ia-ascend-2027-penurie-memoire-hbm",
+    "title": "Huawei vise 2 millions de puces d'IA en 2027 malgré la pénurie de HBM",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Huawei vise plus de 2 millions de puces Ascend en 2027, pénurie de HBM (Reuters, 18/12/2026)",
+    "sources": [
+      "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+      "https://www.tekedia.com/huawei-targets-more-than-2m-ai-chip-shipments-in-2027-as-nvidias-china-business-faces-new-setbacks/",
+      "https://superpowerdaily.com/posts/huawei-reportedly-asks-some-ai-chip-customers-to-find-their-own-scarce-memory",
+      "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+      "https://www.clubic.com/actualite-645085-huawei-se-fixe-l-objectif-ambitieux-de-2-millions-de-puces-ia-en-2027.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/huawei-vise-2-millions-puces-ia-ascend-2027-penurie-memoire-hbm.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "564775",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/pins-cpu-processor-macro-pen-564775/"
+    }
   }
 ]
