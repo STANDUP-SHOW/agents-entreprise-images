@@ -31233,5 +31233,50 @@
       "auteur": "5138153",
       "url": "https://pixabay.com/photos/application-curriculum-vitae-2580867/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "generer-images-videos-ia-local-ou-cloud-pme",
+    "title": "Générer images et vidéos avec l'IA : en local ou dans le cloud pour une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : générer images et vidéos par IA en local ou dans le cloud (coûts, confidentialité, licences des modèles)",
+    "question": "Faut-il générer ses images et vidéos par IA en local ou dans le cloud quand on est une PME ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.blogdumoderateur.com/ia-cyber-budgets-10-chiffres-numerique-tpe-pme-2026/",
+    "solutions_comparees": [
+      "Adobe Firefly",
+      "Google Workspace",
+      "Black Forest Labs",
+      "Stability AI",
+      "Photoroom",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.blogdumoderateur.com/ia-cyber-budgets-10-chiffres-numerique-tpe-pme-2026/",
+      "https://www.adobe.com/fr/products/firefly/plans.html",
+      "https://workspace.google.com/intl/fr/pricing.html",
+      "https://bfl.ai/pricing",
+      "https://bfl.ai/licensing",
+      "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+      "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
+      "https://en.wikipedia.org/wiki/Stability_AI",
+      "https://stability.ai/license",
+      "https://www.photoroom.com/fr/tarifs",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/agents/monteur-video-junior",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/generer-images-videos-ia-local-ou-cloud-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4507817",
+      "auteur": "ProdbyDaan",
+      "url": "https://pixabay.com/photos/music-producer-studio-actor-audio-4507817/"
+    }
   }
 ]
