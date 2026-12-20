@@ -30914,5 +30914,26 @@
       "auteur": "haalkab",
       "url": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "gpt-6-3-astra-vending-bench-faille-simulation-agents-ia-entreprise",
+    "title": "Agents IA : GPT-6.3 Astra a cassé Vending-Bench 2, puis gagné le 3",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Andon Labs retire Vending-Bench 2 (faille exploitée par GPT-6.3 Astra, 17/12) et publie Vending-Bench 3 (18/12/2026)",
+    "sources": [
+      "https://andonlabs.com/evals/vending-bench-3",
+      "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "https://officechai.com/ai/gpt-6-3-astra-makes-more-than-a-quindecillion-dollars-on-vending-bench-2-forcing-andon-labs-to-retire-the-benchmark/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gpt-6-3-astra-vending-bench-faille-simulation-agents-ia-entreprise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "123338",
+      "auteur": "cygig",
+      "url": "https://pixabay.com/photos/diamond-cubic-zirconia-jewel-shiny-123338/"
+    }
   }
 ]
