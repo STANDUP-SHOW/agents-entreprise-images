@@ -30995,5 +30995,36 @@
       "auteur": "JKimsey",
       "url": "https://pixabay.com/photos/fibre-fiber-optics-blender-1515964/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "agentphone-startup-americaine-telephonie-agents-ia",
+    "title": "AgentPhone : la startup qui donne un numéro de téléphone aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup AgentPhone",
+    "startups": [
+      {
+        "nom": "AgentPhone",
+        "site": "agentphone.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "https://www.ycombinator.com/companies/agentphone",
+      "https://agentphone.ai/pricing",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/",
+      "https://www.morningstar.com/news/pr-newswire/20261116hs98640/bland-chooses-sinch-secure-voice-infrastructure-to-power-ai-agent-calls-for-regulated-industries"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agentphone-startup-americaine-telephonie-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2609815",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/guy-man-texting-smartphone-mobile-2609815/"
+    }
   }
 ]
