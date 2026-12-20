@@ -30935,5 +30935,35 @@
       "auteur": "cygig",
       "url": "https://pixabay.com/photos/diamond-cubic-zirconia-jewel-shiny-123338/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "discovery-loop-startup-americaine-ia-recherche-scientifique",
+    "title": "Discovery Loop : la startup de Jeff Dean qui automatise la recherche",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Discovery Loop",
+    "startups": [
+      {
+        "nom": "Discovery Loop",
+        "site": "discoveryloop.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+      "https://pulse2.com/discovery-loop-raises-1-2-billion-seed-round-to-build-ai-for-science-and-engineering/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/",
+      "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/discovery-loop-startup-americaine-ia-recherche-scientifique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "385348",
+      "auteur": "felixioncool",
+      "url": "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/"
+    }
   }
 ]
