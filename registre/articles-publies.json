@@ -30824,5 +30824,27 @@
       "auteur": "PublicCo",
       "url": "https://pixabay.com/photos/suburbs-homes-neighbors-2211335/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-bloque-recherche-pre-entrainement-llm-prochain-claude-opus",
+    "title": "Anthropic bloquera la recherche sur le pré-entraînement dans Claude",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Anthropic bloque la recherche sur le pré-entraînement LLM dans son prochain Opus (18/12/2026)",
+    "sources": [
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "https://www.iclarified.com/104628/anthropic-says-next-claude-opus-will-block-llm-pretraining-research",
+      "https://officechai.com/ai/developers-release-mit-no-claude-license-that-bars-anthropic-from-using-their-code-after-company-restricts-pretraining-research-in-new"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-bloque-recherche-pre-entrainement-llm-prochain-claude-opus.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4482257",
+      "auteur": "greennut09",
+      "url": "https://pixabay.com/photos/math-calculus-board-formula-4482257/"
+    }
   }
 ]
