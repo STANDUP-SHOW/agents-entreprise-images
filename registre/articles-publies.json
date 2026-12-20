@@ -31057,5 +31057,37 @@
       "auteur": "orzalaga",
       "url": "https://pixabay.com/photos/stethoscope-doctor-nurse-hospital-6497490/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-agentphone-numeros-telephone-agents-ia",
+    "title": "Business model d'AgentPhone : des numéros de téléphone pour agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model AgentPhone",
+    "startups": [
+      {
+        "nom": "AgentPhone",
+        "site": "agentphone.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "https://agentphone.ai/pricing",
+      "https://agentphone.ai/",
+      "https://www.ycombinator.com/companies/agentphone",
+      "https://www.morningstar.com/news/pr-newswire/20261116hs98640/bland-chooses-sinch-secure-voice-infrastructure-to-power-ai-agent-calls-for-regulated-industries",
+      "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-agentphone-numeros-telephone-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1839105",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/hand-macro-mobile-phone-person-1839105/"
+    }
   }
 ]
