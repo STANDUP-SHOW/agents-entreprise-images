@@ -31190,5 +31190,48 @@
       "auteur": "Storme22k",
       "url": "https://pixabay.com/photos/bread-loaf-chef-cook-food-bakery-8503298/"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cabinet-recrutement-agence-interim-taches-agent-ia",
+    "title": "Cabinet de recrutement ou agence d'intérim : quelles tâches confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans un cabinet de recrutement ou une agence d'intérim (sourcing, relances, coefficients, contrats, AI Act)",
+    "question": "Quelles tâches un cabinet de recrutement ou une agence d'intérim peut-il confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://gomet.net/comment-gojob-aix-en-provence-mobilise-lia-pour-accelerer-sa-croissance",
+    "solutions_comparees": [
+      "Bullhorn",
+      "Paradox",
+      "Teamtailor",
+      "Taleez",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://propulsebyca.fr/idees-business/travail-temporaire/etude-marche",
+      "https://gomet.net/comment-gojob-aix-en-provence-mobilise-lia-pour-accelerer-sa-croissance",
+      "https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/",
+      "https://artificialintelligenceact.eu/fr/annex/3/",
+      "https://www.bullhorn.com/pricing/",
+      "https://www.bullhorn.com/products/amplify/",
+      "https://www.paradox.ai/",
+      "https://www.teamtailor.com/fr/pricing/",
+      "https://www.taleez.com/tarifs",
+      "https://zeydo.fr/secteurs/recrutement",
+      "https://zeydo.fr/agents/assistant-cabinet-de-recrutement",
+      "https://zeydo.fr/agents/charge-affaires-travail-temporaire-coefficients",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-recrutement-agence-interim-taches-agent-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2580867",
+      "auteur": "5138153",
+      "url": "https://pixabay.com/photos/application-curriculum-vitae-2580867/"
+    }
   }
 ]
