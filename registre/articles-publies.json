@@ -32054,5 +32054,46 @@
       "url": "https://pixabay.com/photos/taxes-calculate-pay-lifestyle-740202/"
     },
     "mots": 2058
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "domaine-lieu-reception-mariage-agent-ia-demandes-devis-visites",
+    "title": "Lieu de réception : un agent IA peut-il gérer les demandes, devis et visites ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : lieu de réception / domaine de mariage, agent IA pour demandes, devis et visites",
+    "question": "Un lieu de réception peut-il confier à un agent IA les demandes, les devis et les visites ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.easyweddings.com.au/pro-education/using-ai-to-plan-their-wedding/",
+    "solutions_comparees": [
+      "HoneyBook",
+      "Tripleseat",
+      "Mistral Vibe Team",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.easyweddings.com.au/pro-education/using-ai-to-plan-their-wedding/",
+      "https://www.abcsalles.com/guide/mariage/integration-chatgpt-intelligence-artificielle-mariage",
+      "https://www.journaldunet.com/intelligence-artificielle/1550335-eu-ai-act-le-piege-du-report/",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.honeybook.com/pricing",
+      "https://tripleseat.com/",
+      "https://mistral.ai/fr/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/agents/agent-devis-evenement",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/domaine-lieu-reception-mariage-agent-ia-demandes-devis-visites.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2609526",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/events-venue-banquet-hall-wedding-2609526/"
+    },
+    "mots": 2203
   }
 ]
