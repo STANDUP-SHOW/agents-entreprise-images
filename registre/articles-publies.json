@@ -31835,5 +31835,60 @@
       "url": "https://pixabay.com/photos/technology-components-design-2592782/"
     },
     "mots": 1884
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-relocaliser-chaine-approvisionnement-2026-12-21",
+    "title": "5 startups américaines qui reprennent à la Chine des maillons clés",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : startups qui relocalisent des maillons industriels tenus par la Chine",
+    "startups": [
+      {
+        "nom": "Terrion",
+        "site": "terrion.io"
+      },
+      {
+        "nom": "Alta Resource Technologies",
+        "site": "non communiqué"
+      },
+      {
+        "nom": "Peak Energy",
+        "site": "peakenergy.com"
+      },
+      {
+        "nom": "Westmag",
+        "site": "non communiqué"
+      },
+      {
+        "nom": "Monarch Quantum",
+        "site": "monarchquantum.com"
+      }
+    ],
+    "theme": "Startups américaines qui relocalisent des maillons industriels tenus par la Chine (graphite, terres rares, batteries sodium-ion, moteurs de drones, lasers quantiques)",
+    "sources": [
+      "https://pulse2.com/terrion-raises-13-25-million-seed-round-and-secures-16-5-million-department-of-war-agreement-to-make-synthetic-graphite-from-american-coal/",
+      "https://technical.ly/entrepreneurship/terrion-raises-13m-maryland-graphite-pilot-plant/",
+      "https://finance.yahoo.com/technology/articles/alta-technologies-demonstrates-protein-based-155000742.html",
+      "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "https://techstartups.com/2026/11/24/peak-energy-expands-series-b-to-157m-to-scale-sodium-ion-battery-production-as-ai-data-center-demand-surges/",
+      "https://pulse2.com/peak-energy-raises-108-million-series-b-to-scale-sodium-ion-storage-and-u-s-manufacturing/amp/",
+      "https://pv-magazine-usa.com/2026/10/23/sodium-ion-storage-maker-peak-energy-raises-108-million-in-gm-led-round/",
+      "https://finance.yahoo.com/sectors/technology/articles/westmag-emerges-11-million-seed-160000328.html",
+      "https://pulse2.com/westmag-raises-11-million-seed-funding-to-build-americas-drone-motor-and-robot-actuator-industry/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+      "https://pulse2.com/monarch-quantum-raises-40-million-from-quantinuum-for-quantum-computing-photonics/",
+      "https://www.datacenterdynamics.com/en/news/quantinuum-invests-40m-in-photonics-firm-monarch-quantum/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-relocaliser-chaine-approvisionnement-2026-12-21.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "645614",
+      "auteur": "gumigasuki",
+      "url": "https://pixabay.com/photos/small-factory-welding-craftsman-645614/"
+    },
+    "mots": 2599
   }
 ]
