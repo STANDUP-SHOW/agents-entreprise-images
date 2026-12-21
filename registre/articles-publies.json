@@ -31741,5 +31741,36 @@
       "url": "https://pixabay.com/photos/fibre-optics-christmas-holiday-1562702/"
     },
     "mots": 949
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "terrion-startup-americaine-graphite-synthetique-charbon",
+    "title": "Terrion : la startup qui transforme le charbon américain en graphite",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Terrion (amorçage de 13,25 M$ et accord Project CARBON de 16,5 M$)",
+    "startups": [
+      {
+        "nom": "Terrion",
+        "site": "terrion.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/terrion-raises-13-25-million-seed-round-and-secures-16-5-million-department-of-war-agreement-to-make-synthetic-graphite-from-american-coal/",
+      "https://finance.yahoo.com/technology/articles/terrion-emerges-stealth-13-25m-130000368.html",
+      "https://technical.ly/entrepreneurship/terrion-raises-13m-maryland-graphite-pilot-plant/",
+      "https://www.mining.com/pentagon-backs-us-coal-to-graphite-technology-commercialization-with-13-million/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/terrion-startup-americaine-graphite-synthetique-charbon.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "842468",
+      "auteur": "OnzeCreativitijd",
+      "url": "https://pixabay.com/photos/coal-cabbage-burned-fuel-black-842468/"
+    },
+    "mots": 948
   }
 ]
