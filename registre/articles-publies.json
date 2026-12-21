@@ -31482,5 +31482,28 @@
       "date_annonce": "2026-12-18",
       "source": "https://finance.yahoo.com/healthcare/articles/biowings-therapeutics-raises-over-rmb-130000865.html"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "wolters-kluwer-rachete-zeno-ia-juridique-neerlandaise-30-millions-euros-libra",
+    "title": "Wolters Kluwer rachète Zeno, IA juridique néerlandaise, jusqu'à 30 M€",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Wolters Kluwer – rachat de Zeno (IA juridique, Rotterdam) – jusqu'à 30 M€ – 18/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/wolters-kluwer-acquires-dutch-legal-130700198.html",
+      "https://www.unite.ai/wolters-kluwer-completes-acquisition-of-legal-ai-startup-zeno/",
+      "https://pulse2.com/wolters-kluwer-acquires-dutch-legal-ai-startup-zeno-for-up-to-e30-million/",
+      "https://uk.finance.yahoo.com/news/wolters-kluwer-advances-european-legal-050100795.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/wolters-kluwer-rachete-zeno-ia-juridique-neerlandaise-30-millions-euros-libra.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4924547",
+      "auteur": "rastaemmler",
+      "url": "https://pixabay.com/photos/chancellery-office-table-work-4924547/"
+    },
+    "mots": 1586
   }
 ]
