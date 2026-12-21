@@ -31803,5 +31803,37 @@
       "url": "https://pixabay.com/photos/sky-radar-tower-antenna-radio-5120030/"
     },
     "mots": 961
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-zo-computer-cloud-agents-ia",
+    "title": "Business model de Zo Computer : forfaits et usage pour agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Zo Computer (forfaits + facturation à l'usage)",
+    "startups": [
+      {
+        "nom": "Zo Computer",
+        "site": "zo.computer"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.zo.computer/blog/series-a",
+      "https://www.zo.computer/pricing",
+      "https://www.alleywatch.com/2026/12/zo-computer-ai-agents-cloud-multi-agent-workspace-access-control-autonomous-software-infrastructure-rob-cheung/",
+      "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+      "https://cyber.gouv.fr/secnumcloud-pour-les-fournisseurs-de-services-cloud"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-zo-computer-cloud-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2592782",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/technology-components-design-2592782/"
+    },
+    "mots": 1884
   }
 ]
