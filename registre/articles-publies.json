@@ -31396,5 +31396,49 @@
       "date_annonce": "2026-12-18",
       "source": "https://markets.businessinsider.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities-e5bglh"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "dalpha-leve-47-milliards-wons-serie-a-ia-prediction-comportement-consommateurs",
+    "title": "DALPHA lève 47 milliards de wons pour une IA qui prédit les clients",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "DALPHA – série A – 47 Md KRW – 20/12/2026",
+    "sources": [
+      "https://platum.kr/archives/301688",
+      "https://www.venturesquare.net/1138748/",
+      "https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/",
+      "https://dalpha.so"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/dalpha-leve-47-milliards-wons-serie-a-ia-prediction-comportement-consommateurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "711793",
+      "auteur": "ClickerHappy",
+      "url": "https://pixabay.com/photos/escalator-people-urban-shopping-711793/"
+    },
+    "mots": 1525,
+    "levee": {
+      "entreprise": "DALPHA",
+      "pays": "Corée du Sud",
+      "secteur": "IA de prédiction du comportement humain (modèle du monde social)",
+      "agents_ia": false,
+      "montant": 47000000000,
+      "devise": "KRW",
+      "tour": "Série A",
+      "investisseurs": [
+        "K2 Investment",
+        "Legend Capital",
+        "Krafton",
+        "NAU IB Capital",
+        "Pino Partners",
+        "Mirae Asset Venture Investment",
+        "DSC Investment",
+        "Saje Partners"
+      ],
+      "date_annonce": "2026-12-20",
+      "source": "https://platum.kr/archives/301688"
+    }
   }
 ]
