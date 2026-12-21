@@ -31890,5 +31890,46 @@
       "url": "https://pixabay.com/photos/small-factory-welding-craftsman-645614/"
     },
     "mots": 2599
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "caviste-cave-a-vin-taches-agent-ia-stock-fiches-loi-evin",
+    "title": "Caviste : quelles tâches confier à un agent IA sans enfreindre la loi Évin ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un caviste confiées à un agent IA et loi Évin",
+    "question": "Quelles tâches un caviste peut-il confier à un agent IA, et comment respecter la loi Évin dans les textes rédigés par l'IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://atos.net/fr/2025/communiques-de-presse_2025_04_08/atos-bonifie-lapplication-de-gestion-de-cave-selartag-grace-a-lintelligence-artificielle-generative",
+    "solutions_comparees": [
+      "Square",
+      "Claude Team",
+      "Wino",
+      "Selartag",
+      "Mistral Vibe Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE5417",
+      "https://atos.net/fr/2025/communiques-de-presse_2025_04_08/atos-bonifie-lapplication-de-gestion-de-cave-selartag-grace-a-lintelligence-artificielle-generative",
+      "https://www.selartag.com/",
+      "https://www.wino.fr/",
+      "https://squareup.com/us/en/point-of-sale/retail/pricing",
+      "https://claude.com/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/agents/caviste",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/caviste-cave-a-vin-taches-agent-ia-stock-fiches-loi-evin.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3623697",
+      "auteur": "pixel2013",
+      "url": "https://pixabay.com/photos/wine-bottles-wine-wine-rack-3623697/"
+    },
+    "mots": 2624
   }
 ]
