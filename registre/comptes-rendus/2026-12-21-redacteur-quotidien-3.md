@@ -10,14 +10,14 @@
 
 | # | Question | Lien | Mots (avec sources) | Solutions comparées | Photo |
 |---|---|---|---|---|---|
-| 1 | Caviste : quelles tâches confier à un agent IA (stock, fiches, loi Évin) ? | https://agents-entreprise.fr/article/caviste-cave-a-vin-taches-agent-ia-stock-fiches-loi-evin | 2 624 | Square, Claude Team, Wino, Selartag, Mistral Vibe Team, ZeyDo (AG-1343) | Pixabay 3623697 (pixel2013) |
-| 2 | IA installée dans nos locaux : sommes-nous dispensés du RGPD ? | https://agents-entreprise.fr/article/ia-locale-dans-nos-locaux-dispense-obligations-rgpd-pme | 2 213 | Ollama, LM Studio, Mistral AI, LightOn, ZeyDo | Pixabay 3256079 (Mohamed_hassan, sticker flouté) |
-| 3 | Un manager peut-il rédiger les entretiens annuels avec l'IA ? | https://agents-entreprise.fr/article/manager-rediger-entretiens-annuels-ia-chatgpt-regles-pme | 2 182 | Lattice, 15Five, Lucca, Elevo, ZeyDo (AG-0126) | Pixabay 1868015 (Pexels) |
+| 1 | Caviste : quelles tâches confier à un agent IA sans enfreindre la loi Évin ? | https://agents-entreprise.fr/article/caviste-cave-a-vin-taches-agent-ia-stock-fiches-loi-evin | 2 624 | Square, Claude Team, Wino, Selartag, Mistral Vibe Team, ZeyDo (AG-1343) | Pixabay 3623697 (pixel2013) |
+| 2 | IA installée dans nos locaux : sommes-nous dispensés des obligations du RGPD ? | https://agents-entreprise.fr/article/ia-locale-dans-nos-locaux-dispense-obligations-rgpd-pme | 2 213 | Ollama, LM Studio, Mistral AI, LightOn, ZeyDo | Pixabay 3256079 (Mohamed_hassan, sticker flouté) |
+| 3 | Un manager peut-il rédiger les entretiens annuels de son équipe avec l'IA ? | https://agents-entreprise.fr/article/manager-rediger-entretiens-annuels-ia-chatgpt-regles-pme | 2 182 | Lattice, 15Five, Lucca, Elevo, ZeyDo (AG-0126) | Pixabay 1868015 (Pexels) |
 | 4 | Nos clients veulent payer moins car nous utilisons l'IA : comment fixer nos prix ? | https://agents-entreprise.fr/article/clients-baisse-prix-ia-gains-productivite-fixer-honoraires-pme | 2 058 | Claude Team, ChatGPT Business, Dust, Mistral Vibe Team, ZeyDo (AG-1221) | Pixabay 740202 (yourschantz, logos floutés) |
 | 5 | Lieu de réception : un agent IA peut-il gérer les demandes, devis et visites ? | https://agents-entreprise.fr/article/domaine-lieu-reception-mariage-agent-ia-demandes-devis-visites | 2 203 | HoneyBook, Tripleseat, Mistral Vibe Team, Dust, ZeyDo (AG-0911) | Pixabay 2609526 (StockSnap) |
 
 Thèmes : métiers-process (1, 5), cloud-hybride-local (2), organisation-humain (3), coûts-ROI (4).
-Preuves des questions : Atos / Selartag, communiqué du 8 avril 2025 (1) ; CNIL, questions-réponses sur l'IA générative (2) ; Welcome to the Jungle, « Marre des entretiens annuels ? ChatGPT… » (3) ; blog de l'Abogacía Española, Eva Bruch, 16 mars 2026 (4) ; Easy Weddings, Liv Croagh, mis à jour le 25 février 2026 (5).
+Preuves des questions : Atos / Selartag, communiqué du 8 avril 2025 (1) ; CNIL, questions-réponses sur l'IA générative (2) ; Welcome to the Jungle, article sur les entretiens annuels rédigés avec ChatGPT (3) ; blog de l'Abogacía Española, Eva Bruch, 16 mars 2026 (4) ; Easy Weddings, Liv Croagh, mis à jour le 25 février 2026 (5).
 Statistique commune : baromètre France Num 2026 (DGE, 28/09/2026).
 
 ## Points d'attention
