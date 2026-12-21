@@ -31440,5 +31440,47 @@
       "date_annonce": "2026-12-20",
       "source": "https://platum.kr/archives/301688"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "biowings-therapeutics-leve-100-millions-yuans-amorcage-ia-proteines",
+    "title": "Biowings lève 100 millions de yuans pour créer des protéines par IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Biowings Therapeutics – amorçage – plus de 100 M RMB – 18/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/biowings-therapeutics-raises-over-rmb-130000865.html",
+      "https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/",
+      "https://www.unite.ai/biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-and-d/",
+      "https://www.sohu.com/a/1117595796_122024279"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/biowings-therapeutics-leve-100-millions-yuans-amorcage-ia-proteines.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3827738",
+      "auteur": "Belova59",
+      "url": "https://pixabay.com/photos/laboratory-medical-medicine-hand-3827738/"
+    },
+    "mots": 1531,
+    "levee": {
+      "entreprise": "Biowings Therapeutics",
+      "pays": "Chine",
+      "secteur": "Biotech, ingénierie des protéines par IA",
+      "agents_ia": false,
+      "montant": 100000000,
+      "devise": "CNY",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Qiming Venture Partners",
+        "Oriza Holdings",
+        "3E Bioventures",
+        "Medistar Capital",
+        "Fortera Capital",
+        "Matwings"
+      ],
+      "date_annonce": "2026-12-18",
+      "source": "https://finance.yahoo.com/healthcare/articles/biowings-therapeutics-raises-over-rmb-130000865.html"
+    }
   }
 ]
