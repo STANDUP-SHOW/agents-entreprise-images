@@ -31710,5 +31710,36 @@
       "url": "https://pixabay.com/photos/sea-ship-ice-steamship-steamer-139393/"
     },
     "mots": 949
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "monarch-quantum-startup-americaine-photonique-quantique",
+    "title": "Monarch Quantum : les lasers qui font tourner les machines quantiques",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Monarch Quantum (40 M$ de Quantinuum en obligations convertibles)",
+    "startups": [
+      {
+        "nom": "Monarch Quantum",
+        "site": "monarchquantum.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/monarch-quantum-raises-40-million-from-quantinuum-for-quantum-computing-photonics/",
+      "https://www.datacenterdynamics.com/en/news/quantinuum-invests-40m-in-photonics-firm-monarch-quantum/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+      "https://www.monarchquantum.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/monarch-quantum-startup-americaine-photonique-quantique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1562702",
+      "auteur": "JKimsey",
+      "url": "https://pixabay.com/photos/fibre-optics-christmas-holiday-1562702/"
+    },
+    "mots": 949
   }
 ]
