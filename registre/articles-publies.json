@@ -31973,5 +31973,48 @@
       "url": "https://pixabay.com/photos/europe-gdpr-data-privacy-3256079/"
     },
     "mots": 2213
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "manager-rediger-entretiens-annuels-ia-chatgpt-regles-pme",
+    "title": "Un manager peut-il rédiger les entretiens annuels de son équipe avec l'IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : entretiens annuels préparés ou rédigés avec l'IA",
+    "question": "Un manager peut-il utiliser l'IA (ChatGPT ou autre) pour préparer et rédiger les entretiens annuels de son équipe, et à quelles règles ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.welcometothejungle.com/fr/articles/marre-entretiens-annuels-chatgpt",
+    "solutions_comparees": [
+      "Lattice",
+      "15Five",
+      "Lucca",
+      "Elevo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs",
+      "https://consultation.avocat.fr/blog/jean-luc-braunschweig-klein/article-2975717-l-entretien-de-parcours-professionnel-remplace-l-entretien-professionnel.html",
+      "https://www.editions-tissot.fr/guide/chatgpt-document-rh",
+      "https://www.welcometothejungle.com/fr/articles/marre-entretiens-annuels-chatgpt",
+      "https://www.journaldunet.com/intelligence-artificielle/1550335-eu-ai-act-le-piege-du-report/",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://lattice.com/pricing",
+      "https://www.15five.com/pricing",
+      "https://www.lucca.fr/tarifs",
+      "https://www.elevo.fr/",
+      "https://zeydo.fr/agents/assistant-rh",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/manager-rediger-entretiens-annuels-ia-chatgpt-regles-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1868015",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/hand-write-pen-notebook-journal-1868015/"
+    },
+    "mots": 2182
   }
 ]
