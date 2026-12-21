@@ -31572,5 +31572,27 @@
       "url": "https://pixabay.com/photos/code-coding-computer-data-1839406/"
     },
     "mots": 1519
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "microsoft-365-copilot-38-millions-licences-croissance-ralentit-agents-ia",
+    "title": "Microsoft 365 Copilot : la croissance des licences payantes ralentit",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Microsoft 365 Copilot – ralentissement des licences payantes (≈38 M fin septembre 2026, +5 M) – The Information 17/12/2026",
+    "sources": [
+      "https://winbuzzer.com/2026/12/18/microsoft-365-copilot-subscriber-growth-reportedly-slows-to-15-percent-xcxwbn/",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-copilot-paid-seat-growth-hits-record-low/",
+      "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-reportedly-38-million-155124042.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-365-copilot-38-millions-licences-croissance-ralentit-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1516329",
+      "auteur": "Jo_Johnston",
+      "url": "https://pixabay.com/photos/office-boardroom-meeting-table-1516329/"
+    },
+    "mots": 1752
   }
 ]
