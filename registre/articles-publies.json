@@ -31616,5 +31616,36 @@
       "url": "https://pixabay.com/photos/graphics-card-computer-parts-6995934/"
     },
     "mots": 1664
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "superdial-startup-americaine-agents-ia-assurance-sante",
+    "title": "SuperDial : les agents IA qui appellent les assureurs santé américains",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup SuperDial (série B de 38,5 M$ menée par N47)",
+    "startups": [
+      {
+        "nom": "SuperDial",
+        "site": "superdial.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/healthcare/articles/superdial-raises-38-5m-scale-140000427.html",
+      "https://hackernoon.com/superdial-raises-$385m-from-n47-to-run-ai-agents-in-healthcares-$1-trillion-back-office",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+      "https://www.superdial.com/about"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/superdial-startup-americaine-agents-ia-assurance-sante.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "781422",
+      "auteur": "vjohns1580",
+      "url": "https://pixabay.com/photos/medical-record-health-patient-form-781422/"
+    },
+    "mots": 1010
   }
 ]
