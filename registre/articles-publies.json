@@ -31594,5 +31594,27 @@
       "url": "https://pixabay.com/photos/office-boardroom-meeting-table-1516329/"
     },
     "mots": 1752
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "meta-muse-glimmer-1-5-modele-ouvert-agent-code-local-une-carte-graphique",
+    "title": "Meta Muse Glimmer 1.5 : un agent de code ouvert qui tourne en local",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Meta – sortie du modèle ouvert Muse Glimmer 1.5 (30 Md paramètres, code/agents, local) – 18/12/2026",
+    "sources": [
+      "https://www.heise.de/en/news/Meta-Muse-Glimmer-1-5-New-open-AI-model-for-coding-11567319.html",
+      "https://thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu",
+      "https://www.digitaltrends.com/computing/metas-muse-glimmer-1-5-brings-agent-level-ai-to-your-own-hardware/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/meta-muse-glimmer-1-5-modele-ouvert-agent-code-local-une-carte-graphique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6995934",
+      "auteur": "analogicus",
+      "url": "https://pixabay.com/photos/graphics-card-computer-parts-6995934/"
+    },
+    "mots": 1664
   }
 ]
