@@ -31527,5 +31527,27 @@
       "url": "https://pixabay.com/photos/capital-hill-dc-white-house-2645396/"
     },
     "mots": 1516
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "truecaller-rachete-taskgenie-hirobin-agent-ia-appels-telephoniques",
+    "title": "Truecaller rachète TaskGenie, l'agent IA qui téléphone à votre place",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Truecaller – rachat de TaskGenie (hiRobin, Bengaluru) – 18/12/2026",
+    "sources": [
+      "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece",
+      "https://www.ciol.com/news/truecaller-to-acquire-taskgenie-expanding-into-personal-ai-agents-12928621",
+      "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/truecaller-rachete-taskgenie-hirobin-agent-ia-appels-telephoniques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1582238",
+      "auteur": "Mimzy",
+      "url": "https://pixabay.com/photos/man-talking-on-the-phone-smartphone-1582238/"
+    },
+    "mots": 1515
   }
 ]
