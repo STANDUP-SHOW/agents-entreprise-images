@@ -31931,5 +31931,47 @@
       "url": "https://pixabay.com/photos/wine-bottles-wine-wine-rack-3623697/"
     },
     "mots": 2624
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-locale-dans-nos-locaux-dispense-obligations-rgpd-pme",
+    "title": "IA installée dans nos locaux : sommes-nous dispensés des obligations du RGPD ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : une IA locale dispense-t-elle des obligations du RGPD ?",
+    "question": "Une IA installée dans les locaux de l'entreprise dispense-t-elle des obligations du RGPD ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+    "solutions_comparees": [
+      "Ollama",
+      "LM Studio",
+      "Mistral AI (Vibe Entreprise)",
+      "LightOn",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "https://www.cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://ollama.com/pricing",
+      "https://lmstudio.ai/pricing",
+      "https://lmstudio.ai/work",
+      "https://mistral.ai/fr/pricing",
+      "https://www.lighton.ai/",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-locale-dans-nos-locaux-dispense-obligations-rgpd-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3256079",
+      "auteur": "Mohamed_hassan",
+      "url": "https://pixabay.com/photos/europe-gdpr-data-privacy-3256079/"
+    },
+    "mots": 2213
   }
 ]
