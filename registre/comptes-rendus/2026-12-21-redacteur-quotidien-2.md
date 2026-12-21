@@ -15,7 +15,7 @@
 | [Business model de Zo Computer : forfaits et usage pour agents IA](https://agents-entreprise.fr/article/business-model-zo-computer-cloud-agents-ia) | analyse | startups | 1 884 | Pixabay 2592782, StockSnap |
 | [5 startups américaines qui reprennent à la Chine des maillons clés](https://agents-entreprise.fr/article/inspiration-americaine-relocaliser-chaine-approvisionnement-2026-12-21) | inspiration | inspiration-americaine | 2 599 | Pixabay 645614, gumigasuki |
 
-Inspiration : thème « relocaliser les maillons industriels tenus par la Chine » (Terrion, Alta Resource Technologies, Peak Energy, Westmag, Monarch Quantum ; aucune dans une Inspiration des 60 derniers jours ; liens vers les fiches Terrion et Monarch Quantum). Analyse Zo Computer : tarifs lus par curl sur zo.computer/pricing le 21/12.
+Inspiration : thème « relocaliser les maillons industriels tenus par la Chine » (Terrion, Alta Resource Technologies, Peak Energy, Westmag, Monarch Quantum ; aucune dans une Inspiration des 60 derniers jours ; liens vers les fiches Terrion, Alta Resource Technologies, Peak Energy et Monarch Quantum). Analyse Zo Computer : tarifs lus par curl sur zo.computer/pricing le 21/12.
 
 ## Startups écartées
 
