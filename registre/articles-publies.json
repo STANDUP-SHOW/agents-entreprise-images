@@ -31679,5 +31679,36 @@
       "url": "https://pixabay.com/photos/engineer-engineering-prosthetics-4904908/"
     },
     "mots": 970
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "tera-ai-startup-americaine-navigation-sans-gps",
+    "title": "Tera AI : la startup qui fait naviguer les machines sans GPS",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Tera AI (série A menée par Tamarack et King River)",
+    "startups": [
+      {
+        "nom": "Tera AI",
+        "site": "tera-ai.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/tera-ai-raises-24-million-140500107.html",
+      "https://pulse2.com/tera-ai-raises-series-a-to-bring-camera-based-navigation-to-gps-denied-machines/",
+      "https://www.unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tera-ai-startup-americaine-navigation-sans-gps.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "139393",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/sea-ship-ice-steamship-steamer-139393/"
+    },
+    "mots": 949
   }
 ]
