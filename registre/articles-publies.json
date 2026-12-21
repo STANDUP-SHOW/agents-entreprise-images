@@ -32016,5 +32016,43 @@
       "url": "https://pixabay.com/photos/hand-write-pen-notebook-journal-1868015/"
     },
     "mots": 2182
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "clients-baisse-prix-ia-gains-productivite-fixer-honoraires-pme",
+    "title": "Nos clients veulent payer moins car nous utilisons l'IA : comment fixer nos prix ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : clients qui demandent une baisse de prix à cause de l'IA, fixer ses honoraires",
+    "question": "Nos clients demandent une baisse de prix parce que nous utilisons l'IA : faut-il répercuter les gains et comment fixer nos prix ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.abogacia.es/fr/publicaciones/blogs/blog-de-innovacion-legal/la-ia-no-genera-un-problema-de-pricing-sino-de-modelo-de-negocio/",
+    "solutions_comparees": [
+      "Claude Team",
+      "ChatGPT Business",
+      "Dust",
+      "Mistral Vibe Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.abogacia.es/fr/publicaciones/blogs/blog-de-innovacion-legal/la-ia-no-genera-un-problema-de-pricing-sino-de-modelo-de-negocio/",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://claude.com/pricing",
+      "https://chatgpt.com/fr-FR/pricing/",
+      "https://dust.tt/home/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/agents/analyste-strategie-tarifaire"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/clients-baisse-prix-ia-gains-productivite-fixer-honoraires-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "740202",
+      "auteur": "yourschantz",
+      "url": "https://pixabay.com/photos/taxes-calculate-pay-lifestyle-740202/"
+    },
+    "mots": 2058
   }
 ]
