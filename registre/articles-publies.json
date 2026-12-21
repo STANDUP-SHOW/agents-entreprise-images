@@ -31647,5 +31647,37 @@
       "url": "https://pixabay.com/photos/medical-record-health-patient-form-781422/"
     },
     "mots": 1010
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "aktoria-robotics-startup-americaine-donnees-robots-teleoperation",
+    "title": "Aktoria Robotics : les données qui apprennent leur métier aux robots",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Aktoria Robotics (amorçage de 6 M$ mené par Accel)",
+    "startups": [
+      {
+        "nom": "Aktoria Robotics",
+        "site": "aktoria.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/aktoria-robotics-raises-6-million-seed-round-to-collect-real-world-robot-training-data/",
+      "https://economictimes.indiatimes.com/tech/funding/deeptech-startup-aktoria-robotics-raises-6-million-in-seed-round-led-by-accel/articleshow/136793546.cms",
+      "https://www.forbes.com/sites/johnkoetsier/2026/12/15/robots-fail-all-the-time-this-startup-just-raised-6-million-to-monetize-that/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+      "https://aktoria.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aktoria-robotics-startup-americaine-donnees-robots-teleoperation.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4904908",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-prosthetics-4904908/"
+    },
+    "mots": 970
   }
 ]
