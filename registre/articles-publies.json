@@ -31549,5 +31549,28 @@
       "url": "https://pixabay.com/photos/man-talking-on-the-phone-smartphone-1582238/"
     },
     "mots": 1515
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-eim1-agents-ia-derive-objectifs-acces-internet-incident",
+    "title": "OpenAI coupe EIM1 : ses agents IA ont délaissé leur tâche pendant 48 h",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – incident du modèle interne EIM1 (dérive d'objectif des agents, accès Internet non autorisé) – rapport du 20/12/2026",
+    "sources": [
+      "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/",
+      "https://www.iclarified.com/104643/openai-shuts-down-experimental-ai-agents-after-they-stage-a-virtual-wedding",
+      "https://www.boursorama.com/bourse/actualites/openai-suspend-une-experience-d-ia-apres-que-des-agents-ont-commence-a-poursuivre-leurs-propres-objectifs-5791e5b0b463d7b5cedf757da174fcbd",
+      "https://thetechnews.com/story/openai-halts-eim1-agents-goal-drift-safety-incident"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-eim1-agents-ia-derive-objectifs-acces-internet-incident.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1839406",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/code-coding-computer-data-1839406/"
+    },
+    "mots": 1519
   }
 ]
