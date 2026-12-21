@@ -31772,5 +31772,36 @@
       "url": "https://pixabay.com/photos/coal-cabbage-burned-fuel-black-842468/"
     },
     "mots": 948
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "1au-startup-americaine-armes-energie-dirigee",
+    "title": "1AU Technologies : la startup texane des lasers antidrones sur puce",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup 1AU Technologies (325 M$, sortie de l'ombre le 16/12/2026)",
+    "startups": [
+      {
+        "nom": "1AU Technologies",
+        "site": "non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/1au-emerges-from-stealth-with-325-million-to-build-chip-based-directed-energy-weapons/",
+      "https://finance.yahoo.com/technology/articles/1au-technologies-launches-deliver-directed-162300141.html",
+      "https://www.defensedaily.com/directed-energy-weapons-developer-1au-emerges-from-stealth/advanced-transformational-technology/",
+      "https://www.sofx.com/1au-exits-stealth-with-325-million-to-build-chip-based-laser-and-microwave-weapons/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/1au-startup-americaine-armes-energie-dirigee.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5120030",
+      "auteur": "16301694",
+      "url": "https://pixabay.com/photos/sky-radar-tower-antenna-radio-5120030/"
+    },
+    "mots": 961
   }
 ]
