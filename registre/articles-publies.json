@@ -31505,5 +31505,27 @@
       "url": "https://pixabay.com/photos/chancellery-office-table-work-4924547/"
     },
     "mots": 1586
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "senat-americain-vote-controles-exportation-puces-ia-chine-nvidia-asml",
+    "title": "Puces d'IA : le Sénat américain vote un durcissement des exportations",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Sénat américain – adoption de l'Export Controls Modernization Act (S. 6088) – 20/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+      "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+      "https://www.unite.ai/senate-passes-ai-chip-export-control-package-sending-it-to-house/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/senat-americain-vote-controles-exportation-puces-ia-chine-nvidia-asml.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2645396",
+      "auteur": "cytis",
+      "url": "https://pixabay.com/photos/capital-hill-dc-white-house-2645396/"
+    },
+    "mots": 1516
   }
 ]
