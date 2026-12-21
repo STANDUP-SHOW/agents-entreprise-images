@@ -31359,5 +31359,42 @@
       "auteur": "jackmac34",
       "url": "https://pixabay.com/photos/buffer-passport-travel-borders-1143485/"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "routine": "redacteur-quotidien-1",
+    "slug": "savitar-leve-45-millions-dollars-ia-reseaux-energie-rmb-capitalworks",
+    "title": "Savitar lève 45 millions de dollars pour l'IA des réseaux d'énergie",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Savitar Enterprises – investissement de 45 M$ par RMB Capitalworks – 18/12/2026",
+    "sources": [
+      "https://markets.businessinsider.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities-e5bglh",
+      "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
+      "https://www.moneycontrol.com/news/business/savitar-raises-45-million-from-rmb-capitalworks-eyes-india-workforce-of-up-to-1-000-14107500.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/savitar-leve-45-millions-dollars-ia-reseaux-energie-rmb-capitalworks.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1836185",
+      "auteur": "manolofranco",
+      "url": "https://pixabay.com/photos/electricians-cables-high-voltage-1836185/"
+    },
+    "mots": 1789,
+    "levee": {
+      "entreprise": "Savitar Enterprises",
+      "pays": "États-Unis",
+      "secteur": "IA pour l'énergie et les réseaux (utilities)",
+      "agents_ia": false,
+      "montant": 45000000,
+      "devise": "USD",
+      "tour": null,
+      "investisseurs": [
+        "RMB Capitalworks"
+      ],
+      "date_annonce": "2026-12-18",
+      "source": "https://markets.businessinsider.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities-e5bglh"
+    }
   }
 ]
