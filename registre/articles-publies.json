@@ -32138,5 +32138,26 @@
       "auteur": "lumix2004",
       "url": "https://pixabay.com/photos/apples-orchard-apple-trees-1873078/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "commission-europeenne-examine-rachat-hugging-face-nvidia-12-93-milliards",
+    "title": "Bruxelles examinera le rachat de Hugging Face par Nvidia à 12,9 Md$",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Commission européenne – renvoi article 4(5) – examen du rachat de Hugging Face par Nvidia (12,93 Md$) – 21/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+      "https://www.heise.de/en/news/Competition-EU-reviews-Nvidia-s-multibillion-dollar-Hugging-Face-deal-11568587.html",
+      "https://www.unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/commission-europeenne-examine-rachat-hugging-face-nvidia-12-93-milliards.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1232430",
+      "auteur": "Jai79",
+      "url": "https://pixabay.com/photos/eu-eu-commission-brussels-1232430/"
+    }
   }
 ]
