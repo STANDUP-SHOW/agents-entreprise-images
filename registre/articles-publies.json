@@ -32489,5 +32489,36 @@
       "auteur": "Myriams-Fotos",
       "url": "https://pixabay.com/photos/injection-needle-disposable-syringe-1973129/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-town-assistants-ia-credits",
+    "title": "Business model de Town : l'assistant IA vendu au crédit et au siège",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Town",
+    "startups": [
+      {
+        "nom": "Town",
+        "site": "town.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/10/19/ai-assistant-startup-town-nabs-unicorn-valuation-four-months-after-launch/",
+      "https://thenextweb.com/news/town-108m-series-b-1b-valuation-ai-assistants",
+      "https://siliconangle.com/2026/10/19/ai-work-assistant-startup-town-secures-unicorn-status-after-raising-108m-just-weeks-after-launching/",
+      "https://fintech.global/2025/03/17/town-secures-18m-to-revolutionise-tax-support-for-small-businesses/",
+      "https://town.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-town-assistants-ia-credits.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1280537",
+      "auteur": "freephotocc",
+      "url": "https://pixabay.com/photos/cup-of-coffee-laptop-office-macbook-1280537/"
+    }
   }
 ]
