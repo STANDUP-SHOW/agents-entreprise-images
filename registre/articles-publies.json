@@ -32199,5 +32199,42 @@
       "date_annonce": "2026-12-21",
       "source": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "earendil-leve-25-millions-dollars-pi-roam-agents-ia-open-source",
+    "title": "Earendil lève 25 millions de dollars pour son harnais d'agents IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Earendil (Pi) – amorçage – 25 M$ – USV, Accel, Balderton – lancement Pi Roam – 21/12/2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "https://ventureburn.com/earendil-raises-25m-seed-pi-roam/",
+      "https://thetechnews.com/story/earendil-raises-25m-seed-pi-roam-agentic-os"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/earendil-leve-25-millions-dollars-pi-roam-agents-ia-open-source.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849808",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/whiteboard-startup-presentation-849808/"
+    },
+    "levee": {
+      "entreprise": "Earendil",
+      "pays": "Autriche",
+      "secteur": "Outils open source pour agents IA",
+      "agents_ia": true,
+      "montant": 25000000,
+      "devise": "USD",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Union Square Ventures",
+        "Accel",
+        "Balderton"
+      ],
+      "date_annonce": "2026-12-21",
+      "source": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    }
   }
 ]
