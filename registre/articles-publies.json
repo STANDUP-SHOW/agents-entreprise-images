@@ -32430,5 +32430,34 @@
       "auteur": "Vivid_Cafe",
       "url": "https://pixabay.com/photos/riga-latvia-drone-helicopter-2935037/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "westmag-startup-americaine-moteurs-drones-robots",
+    "title": "Westmag : les moteurs de drones et de robots fabriqués en Californie",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Westmag",
+    "startups": [
+      {
+        "nom": "Westmag",
+        "site": "westmag.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/sectors/technology/articles/westmag-emerges-11-million-seed-160000328.html",
+      "https://pulse2.com/westmag-raises-11-million-seed-funding-to-build-americas-drone-motor-and-robot-actuator-industry/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/westmag-startup-americaine-moteurs-drones-robots.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4129288",
+      "auteur": "2427999",
+      "url": "https://pixabay.com/photos/harddisk-hard-disc-harddrive-disk-4129288/"
+    }
   }
 ]
