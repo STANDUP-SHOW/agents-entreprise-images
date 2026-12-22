@@ -32520,5 +32520,58 @@
       "auteur": "freephotocc",
       "url": "https://pixabay.com/photos/cup-of-coffee-laptop-office-macbook-1280537/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-reinventer-parcours-medicament-2026-12-22",
+    "title": "5 startups américaines qui réinventent le parcours du médicament",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : le parcours du médicament (données, cibles, thérapie ADN, sélection des patients, injection)",
+    "startups": [
+      {
+        "nom": "Leash Biosciences",
+        "site": "leash.bio"
+      },
+      {
+        "nom": "Talus Bio",
+        "site": "talus.bio"
+      },
+      {
+        "nom": "Seawolf Therapeutics",
+        "site": "seawolftx.com"
+      },
+      {
+        "nom": "Elephas Biosciences",
+        "site": "elephas.com"
+      },
+      {
+        "nom": "CoFlo Medical",
+        "site": null
+      }
+    ],
+    "theme": "Startups américaines qui réinventent le parcours du médicament (données pour l'IA, cibles sans structure, thérapie à l'ADN, test sur tumeur vivante, injection des biomédicaments)",
+    "sources": [
+      "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025",
+      "https://www.raps.org/news-and-articles/news-articles/2026/1/cder-approved-46-novel-drugs-in-2025,-half-for-rar",
+      "https://pulse2.com/leash-biosciences-raises-11-million-to-build-training-environments-for-scientific-ai/",
+      "https://www.utahbusiness.com/press-releases/2024/04/09/leash-biosciences-9-3-million-seed-financing/",
+      "https://finance.yahoo.com/healthcare/articles/talus-bio-adds-14-million-140000882.html",
+      "https://www.geekwire.com/2024/seattle-biotech-startup-secures-11-2m-to-make-drugs-for-undruggable-disease-targets/",
+      "https://www.blackridgeresearch.com/news-releases/us-based-seawolf-therapeutics-launches-with-usd-100-million-to-advance-dna-based-therapies",
+      "https://fiercebiotech.com/biotech/dna-delivery-biotech-seawolf-surfaces-alongside-investors-novartis-lilly-and-partner-sanofi",
+      "https://www.biospace.com/press-releases/elephas-raises-40-million-to-advance-functional-precision-medicine",
+      "https://pulse2.com/coflo-medical-raises-6-million-seed-round-to-advance-injectable-drug-delivery-technology/",
+      "https://www.maddyness.com/2024/01/30/aqemia-leve-a-nouveau-30-millions-deuros-pour-la-recherche-de-medicaments/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-reinventer-parcours-medicament-2026-12-22.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5721287",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/laboratory-pipette-research-lab-5721287/"
+    }
   }
 ]
