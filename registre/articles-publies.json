@@ -32317,5 +32317,28 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/chairs-desks-windows-empty-1838776/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "amazon-ouvre-catalogue-agent-ia-instinct-alexa-for-shopping",
+    "title": "Amazon ouvre son catalogue à Instinct, premier agent IA extérieur",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Amazon – partenariat avec l'agent IA Instinct (Alexa for Shopping), première ouverture à un agent extérieur – 21/12/2026",
+    "sources": [
+      "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
+      "https://hoodline.com/2026/12/amazon-lets-ai-startup-instinct-into-its-store-breaking-years-of-outside-agent-bans/",
+      "https://me.pcmag.com/en/old-shopping/38890/amazon-is-letting-instinct-become-the-first-ai-agent-to-browse-its-store",
+      "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/amazon-ouvre-catalogue-agent-ia-instinct-alexa-for-shopping.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1511683",
+      "auteur": "siala",
+      "url": "https://pixabay.com/photos/package-packaging-delivery-1511683/"
+    }
   }
 ]
