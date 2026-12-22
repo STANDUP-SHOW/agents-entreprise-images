@@ -32690,5 +32690,41 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/ball-people-old-elderly-man-2585603/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "petit-ou-grand-modele-ia-pme-cout-par-tache-local-cloud",
+    "title": "Petit ou grand modèle d'IA : faut-il payer le plus puissant pour chaque tâche d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : choisir la taille du modèle d'IA selon la tâche (petit/grand, local/cloud), coût par jeton",
+    "question": "Faut-il payer le modèle d'IA le plus puissant pour chaque tâche d'une PME ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://mlq.ai/news/nadella-says-firms-should-ask-how-much-intelligence-a-task-is-worth/",
+    "solutions_comparees": [
+      "Anthropic Claude",
+      "Google Gemini API",
+      "Mistral AI",
+      "OVHcloud AI Endpoints",
+      "ZeyDo AI"
+    ],
+    "sources": [
+      "https://mlq.ai/news/nadella-says-firms-should-ask-how-much-intelligence-a-task-is-worth/",
+      "https://claude.com/fr/pricing",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://mistral.ai/fr/pricing",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog/",
+      "https://zeydo.fr/ai",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/petit-ou-grand-modele-ia-pme-cout-par-tache-local-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "864983",
+      "auteur": "picjumbo_com",
+      "url": "https://pixabay.com/photos/tools-construct-craft-repair-864983/"
+    }
   }
 ]
