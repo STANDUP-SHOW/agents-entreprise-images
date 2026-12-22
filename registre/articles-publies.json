@@ -32459,5 +32459,35 @@
       "auteur": "2427999",
       "url": "https://pixabay.com/photos/harddisk-hard-disc-harddrive-disk-4129288/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "coflo-medical-startup-americaine-injection-medicaments",
+    "title": "CoFlo Medical : injecter les médicaments trop épais pour une aiguille",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup CoFlo Medical",
+    "startups": [
+      {
+        "nom": "CoFlo Medical",
+        "site": "coflomedical.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/coflo-medical-raises-6-million-seed-round-to-advance-injectable-drug-delivery-technology/",
+      "https://indianewengland.com/mit-professors-coflo-medical-raises-6-million-to-advance-high-dose-injectable-drug-delivery-technology/",
+      "https://meche.mit.edu/node/4204",
+      "https://pitchbook.com/profiles/company/1166566-33"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coflo-medical-startup-americaine-injection-medicaments.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1973129",
+      "auteur": "Myriams-Fotos",
+      "url": "https://pixabay.com/photos/injection-needle-disposable-syringe-1973129/"
+    }
   }
 ]
