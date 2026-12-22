@@ -32340,5 +32340,36 @@
       "auteur": "siala",
       "url": "https://pixabay.com/photos/package-packaging-delivery-1511683/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "elephas-startup-americaine-analyse-tumeurs-vivantes",
+    "title": "Elephas Biosciences : tester les traitements sur la tumeur vivante",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Elephas Biosciences",
+    "startups": [
+      {
+        "nom": "Elephas Biosciences",
+        "site": "elephas.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.biospace.com/press-releases/elephas-raises-40-million-to-advance-functional-precision-medicine",
+      "https://pulse2.com/elephas-biosciences-raises-40-million-to-advance-live-tumor-precision-oncology-platform/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+      "https://biztimes.com/elephas-biosciences-raises-40-million-to-launch-predictive-immunotherapy-platform/",
+      "https://www.preqin.com/data/profile/asset/elephas-biosciences-corporation/506998"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/elephas-startup-americaine-analyse-tumeurs-vivantes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4402809",
+      "auteur": "ckstockphoto",
+      "url": "https://pixabay.com/photos/analysis-analyzing-beaker-4402809/"
+    }
   }
 ]
