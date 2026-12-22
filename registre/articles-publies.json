@@ -32371,5 +32371,35 @@
       "auteur": "ckstockphoto",
       "url": "https://pixabay.com/photos/analysis-analyzing-beaker-4402809/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "eagle-wireless-startup-americaine-modules-cellulaires",
+    "title": "Eagle Wireless : l'industriel de l'Ohio qui relocalise les modules 5G",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Eagle Wireless",
+    "startups": [
+      {
+        "nom": "Eagle Wireless",
+        "site": "eaglewireless.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/articles/eagle-wireless-advances-u-based-172500743.html",
+      "https://pulse2.com/eagle-wireless-raises-25-million-to-expand-u-s-manufacturing-of-cellular-modules-and-connected-devices/",
+      "https://pulse2.com/eagle-wireless-30-million-series-b-raised-for-expanding-5g-rd-and-domestic-device-production/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/eagle-wireless-startup-americaine-modules-cellulaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7897827",
+      "auteur": "theaflowers",
+      "url": "https://pixabay.com/photos/soldering-electronics-circuit-chip-7897827/"
+    }
   }
 ]
