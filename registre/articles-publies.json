@@ -32095,5 +32095,27 @@
       "url": "https://pixabay.com/photos/events-venue-banquet-hall-wedding-2609526/"
     },
     "mots": 2203
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "micro1-rachete-openhands-100-millions-dollars-agents-code-donnees",
+    "title": "micro1 rachète OpenHands pour plus de 100 millions de dollars",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "micro1 – rachat d'OpenHands (agents de code open source) – plus de 100 M$ – 21/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+      "https://cryptobriefing.com/micro1-acquires-openhands-ai-coding-agent/",
+      "https://superpowerdaily.com/posts/micro1-agrees-to-buy-openhands-to-turn-coding-agent-activity-into-ai-training-data",
+      "https://openhands.dev/blog"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/micro1-rachete-openhands-100-millions-dollars-agents-code-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3597101",
+      "auteur": "geralt",
+      "url": "https://pixabay.com/photos/woman-program-programming-glasses-3597101/"
+    }
   }
 ]
