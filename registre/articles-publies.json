@@ -32652,5 +32652,43 @@
       "auteur": "MichielTon",
       "url": "https://pixabay.com/photos/glasses-green-glass-bokeh-5108854/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "aide-a-domicile-agent-ia-devis-reste-a-charge-apa-contrats",
+    "title": "Aide à domicile : un agent IA peut-il préparer devis, reste à charge et contrats ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : service d'aide à domicile, devis, reste à charge APA/PCH et contrats avec un agent IA",
+    "question": "Un service d'aide à domicile peut-il confier à un agent IA ses devis, le calcul du reste à charge et ses contrats ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2837.pdf",
+    "solutions_comparees": [
+      "WellSky Personal Care",
+      "CareSmartz360",
+      "Ximi (Plizi)",
+      "Ogust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.inc-conso.fr/content/services-la-personne-de-nouvelles-obligations-dinformation",
+      "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2837.pdf",
+      "https://wellsky.com/personal-care-software/",
+      "https://www.caresmartz360.com/pricing/",
+      "https://www.ximi.fr/plizi-solution-gestion-remplacement-ximi/",
+      "https://www.ogust.com/",
+      "https://zeydo.fr/agents/charge-clientele-aide-domicile-devis",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aide-a-domicile-agent-ia-devis-reste-a-charge-apa-contrats.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2585603",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/ball-people-old-elderly-man-2585603/"
+    }
   }
 ]
