@@ -32573,5 +32573,46 @@
       "auteur": "fernandozhiminaicela",
       "url": "https://pixabay.com/photos/laboratory-pipette-research-lab-5721287/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "plombier-chauffagiste-agent-ia-urgences-depannages-entretiens-chaudiere",
+    "title": "Plombier-chauffagiste : un agent IA peut-il gérer urgences, dépannages et entretiens ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour plombier-chauffagiste (urgences, dépannages, entretiens de chaudières)",
+    "question": "Un plombier-chauffagiste peut-il confier à un agent IA l'accueil des urgences, le planning des dépannages et le suivi des entretiens ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et",
+    "solutions_comparees": [
+      "Jobber Receptionist",
+      "Housecall Pro CSR AI",
+      "ServiceTitan AI Virtual Agent",
+      "Obat (Za)",
+      "Ringover Airo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et",
+      "https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix",
+      "https://www.capeb.fr/www/capeb/media/morbihan/document/fiche-entretien-des-chaudieres.pdf",
+      "https://www.getjobber.com/pricing/",
+      "https://www.housecallpro.com/pricing/",
+      "https://www.servicetitan.com/features/pro/virtual-agent",
+      "https://www.obat.fr/tarifs/",
+      "https://www.ringover.fr/tarifs",
+      "https://zeydo.fr/agents/assistant-plombier",
+      "https://zeydo.fr/agents/assistant-chauffagiste",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/plombier-chauffagiste-agent-ia-urgences-depannages-entretiens-chaudiere.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8254503",
+      "auteur": "ResultCalls",
+      "url": "https://pixabay.com/photos/man-plumber-work-labor-plumbing-8254503/"
+    }
   }
 ]
