@@ -32401,5 +32401,34 @@
       "auteur": "theaflowers",
       "url": "https://pixabay.com/photos/soldering-electronics-circuit-chip-7897827/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ai-clearing-startup-americaine-suivi-chantiers-infrastructures",
+    "title": "AI Clearing : l'IA qui vérifie l'avancement des grands chantiers",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup AI Clearing",
+    "startups": [
+      {
+        "nom": "AI Clearing",
+        "site": "aiclearing.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/ai-clearing-raises-32-million-150000692.html",
+      "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+      "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ai-clearing-startup-americaine-suivi-chantiers-infrastructures.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2935037",
+      "auteur": "Vivid_Cafe",
+      "url": "https://pixabay.com/photos/riga-latvia-drone-helicopter-2935037/"
+    }
   }
 ]
