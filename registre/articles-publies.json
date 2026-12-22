@@ -32614,5 +32614,43 @@
       "auteur": "ResultCalls",
       "url": "https://pixabay.com/photos/man-plumber-work-labor-plumbing-8254503/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "opticien-agent-ia-devis-100-sante-tiers-payant-donnees-sante",
+    "title": "Opticien : peut-on confier devis 100 % Santé et tiers payant à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : opticien, devis 100 % Santé, tiers payant et données de santé avec un agent IA",
+    "question": "Un opticien peut-il confier le devis normalisé 100 % Santé et le tiers payant à un agent IA sans risque pour les données de santé ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://cramif.fr/sites/default/files/2020-02/100-pour-100-Sante-dossier-de-presse.pdf",
+    "solutions_comparees": [
+      "Weave AI Receptionist",
+      "Microsoft (Azure, Microsoft 365, HDS)",
+      "Cosium (CosiumOptic)",
+      "OVHcloud (HDS, AI Endpoints)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://cramif.fr/sites/default/files/2020-02/100-pour-100-Sante-dossier-de-presse.pdf",
+      "https://www.cnil.fr/fr/quest-ce-ce-quune-donnee-de-sante",
+      "https://learn.microsoft.com/fr-fr/compliance/regulatory/offering-hds-france",
+      "https://www.getweave.com/pricing/",
+      "https://www.cosium.com/fr/hebergement/",
+      "https://www.ovhcloud.com/fr/enterprise/certification-conformity/hds/",
+      "https://zeydo.fr/agents/opticien-lunetier-devis-tiers-payant",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/opticien-agent-ia-devis-100-sante-tiers-payant-donnees-sante.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5108854",
+      "auteur": "MichielTon",
+      "url": "https://pixabay.com/photos/glasses-green-glass-bokeh-5108854/"
+    }
   }
 ]
