@@ -32236,5 +32236,44 @@
       "date_annonce": "2026-12-21",
       "source": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "apkudo-leve-105-millions-dollars-ia-telephones-occasion-device-passport",
+    "title": "Apkudo lève 105 millions de dollars pour le téléphone d'occasion",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Apkudo – financement 105 M$ – MUFG, Grotech Ventures – 21/12/2026",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/apkudo-raises-105-million-accelerate-180200724.html",
+      "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+      "https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/apkudo-leve-105-millions-dollars-ia-telephones-occasion-device-passport.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8308722",
+      "auteur": "Militiamobiles",
+      "url": "https://pixabay.com/photos/man-technician-repair-smartphone-8308722/"
+    },
+    "levee": {
+      "entreprise": "Apkudo",
+      "pays": "États-Unis",
+      "secteur": "IA et données pour appareils d'occasion",
+      "agents_ia": false,
+      "montant": 105000000,
+      "devise": "USD",
+      "tour": null,
+      "investisseurs": [
+        "MUFG",
+        "Grotech Ventures",
+        "Harbert Growth Partners",
+        "Lavrock Ventures",
+        "MissionOG"
+      ],
+      "date_annonce": "2026-12-21",
+      "source": "https://finance.yahoo.com/technology/ai/articles/apkudo-raises-105-million-accelerate-180200724.html"
+    }
   }
 ]
