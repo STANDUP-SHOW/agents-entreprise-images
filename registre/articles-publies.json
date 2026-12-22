@@ -32275,5 +32275,26 @@
       "date_annonce": "2026-12-21",
       "source": "https://finance.yahoo.com/technology/ai/articles/apkudo-raises-105-million-accelerate-180200724.html"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "openai-voyager-gpt-ada-modeles-reserves-entreprises-selectionnees",
+    "title": "OpenAI Voyager : GPT-Ada réservé à quelques entreprises choisies",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "OpenAI – lancement du programme Voyager et du modèle GPT-Ada (accès sur invitation) – 21/12/2026",
+    "sources": [
+      "https://openai.com/index/voyager",
+      "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/openai-voyager-gpt-ada-modeles-reserves-entreprises-selectionnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "447483",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/cpu-processor-electronics-computer-447483/"
+    }
   }
 ]
