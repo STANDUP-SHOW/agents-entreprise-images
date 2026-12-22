@@ -32159,5 +32159,45 @@
       "auteur": "Jai79",
       "url": "https://pixabay.com/photos/eu-eu-commission-brussels-1232430/"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "routine": "redacteur-quotidien-1",
+    "slug": "desert-ant-labs-leve-21-millions-euros-amorcage-ia-embarquee-smartphones",
+    "title": "Desert Ant Labs lève 21 millions d'euros pour l'IA sur smartphone",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Desert Ant Labs – amorçage – 21 M€ (22,5 M$) – Plural, Relentless – 21/12/2026",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+      "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/desert-ant-labs-leve-21-millions-euros-amorcage-ia-embarquee-smartphones.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1868730",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/man-black-man-mobile-phone-person-1868730/"
+    },
+    "levee": {
+      "entreprise": "Desert Ant Labs",
+      "pays": "Pays-Bas",
+      "secteur": "IA embarquée sur appareils",
+      "agents_ia": false,
+      "montant": 21000000,
+      "devise": "EUR",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Plural",
+        "Relentless",
+        "Speedinvest",
+        "NP-Hard Ventures",
+        "TQ Ventures",
+        "Point Nine"
+      ],
+      "date_annonce": "2026-12-21",
+      "source": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/"
+    }
   }
 ]
