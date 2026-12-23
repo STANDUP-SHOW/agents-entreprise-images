@@ -33158,5 +33158,34 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/florida-atlantis-launch-rocket-139644/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "gravitics-startup-americaine-modules-stations-spatiales",
+    "title": "Gravitics : les modules des futures stations spatiales privées",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Gravitics",
+    "startups": [
+      {
+        "nom": "Gravitics",
+        "site": "gravitics.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.geekwire.com/2026/gravitics-axiom-space-270m-orbital-cargo-services-agreement/",
+      "https://techcrunch.com/2022/11/17/gravitics-space-stations/",
+      "https://gravitics.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gravitics-startup-americaine-modules-stations-spatiales.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "63128",
+      "auteur": "WikiImages",
+      "url": "https://pixabay.com/photos/international-space-station-63128/"
+    }
   }
 ]
