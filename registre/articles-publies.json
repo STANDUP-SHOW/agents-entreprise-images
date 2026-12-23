@@ -33043,5 +33043,33 @@
       "auteur": "axevaper",
       "url": "https://pixabay.com/photos/industry-craft-work-technology-5044034/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "dealercopilot-startup-americaine-ia-ateliers-concessionnaires",
+    "title": "DealerCopilot : l'IA qui prépare l'atelier des concessions auto",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup DealerCopilot",
+    "startups": [
+      {
+        "nom": "DealerCopilot",
+        "site": "dealercopilot.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/dealercopilot-closes-oversubscribed-5-million-seed-round-led-by-autotech-ventures-to-bring-ai-to-the-dealership-service-lane-302962495.html",
+      "https://pulse2.com/dealercopilot-raises-5-million-seed-round-as-ai-service-platform-reaches-nearly-50-dealerships/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/dealercopilot-startup-americaine-ia-ateliers-concessionnaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1954636",
+      "auteur": "pixel2013",
+      "url": "https://pixabay.com/photos/auto-repair-shop-workshop-brake-disc-1954636/"
+    }
   }
 ]
