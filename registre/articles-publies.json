@@ -32991,5 +32991,28 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/coding-programming-working-macbook-926242/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cognizant-agents-ia-openai-oracle-finance-daf-comptabilite-tresorerie",
+    "title": "Cognizant branche des agents OpenAI sur la finance des clients Oracle",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Cognizant – lancement d'Agentic Finance Transformation for Oracle (agents OpenAI)",
+    "sources": [
+      "https://financialit.net/news/artificial-intelligence/cognizant-brings-openai-enterprise-finance-teams-launch-agentic-finance",
+      "https://www.dqindia.com/news/cognizant-brings-openai-agents-into-oracle-finance-workflows-12937158",
+      "https://www.expresscomputer.in/artificial-intelligence-ai/cognizant-brings-openai-models-into-oracle-finance-workflows/142812/",
+      "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm",
+      "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cognizant-agents-ia-openai-oracle-finance-daf-comptabilite-tresorerie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "178127",
+      "auteur": "AlexanderStein",
+      "url": "https://pixabay.com/photos/calculator-paperclip-ballpoint-pen-178127/"
+    }
   }
 ]
