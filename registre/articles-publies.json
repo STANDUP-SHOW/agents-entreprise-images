@@ -32809,5 +32809,27 @@
       "auteur": "athree23",
       "url": "https://pixabay.com/photos/board-mathematics-school-to-learn-4855963/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "arctic-wolf-rachete-rad-security-controle-agents-ia-entreprise",
+    "title": "Arctic Wolf rachète RAD Security pour encadrer les agents IA au bureau",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Arctic Wolf – accord de rachat de RAD Security (AgentKeeper)",
+    "sources": [
+      "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents",
+      "https://www.unite.ai/arctic-wolfs-planned-rad-security-purchase-would-add-ai-usage-controls/",
+      "https://www.itpro.com/business/acquisition/arctic-wolf-to-acquire-rad-security-to-bolster-enterprise-ai-protection",
+      "https://cxotoday.com/media-coverage/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/arctic-wolf-rachete-rad-security-controle-agents-ia-entreprise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "820274",
+      "auteur": "fancycrave1",
+      "url": "https://pixabay.com/photos/laptop-human-hands-keyboard-typing-820274/"
+    }
   }
 ]
