@@ -33303,5 +33303,41 @@
       "auteur": "andremcenroe",
       "url": "https://pixabay.com/photos/gym-training-sports-fitness-595597/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "micro-creche-agent-ia-inscriptions-contrats-facturation-caf",
+    "title": "Micro-crèche : quelles tâches confier à un agent IA, des inscriptions à la Caf ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour une micro-crèche (inscriptions, contrats, facturation, Caf)",
+    "question": "Quelles tâches d'une micro-crèche confier à un agent IA, des inscriptions aux déclarations Caf ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://tool-advisor.fr/blog/logiciel-petite-enfance/",
+    "solutions_comparees": [
+      "Brightwheel",
+      "Procare Solutions",
+      "Meeko",
+      "Kidola",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/Recherche_et_statistiques/Onape/CNAF_ONAPE_2024.pdf",
+      "https://www.cnil.fr/fr/definition/donnee-sensible",
+      "https://mybrightwheel.com/ai-assistant",
+      "https://finviz.com/news/391719/procare-solutions-acquires-playground-combining-industry-leading-expertise-with-innovative-ai-powered-child-care-technology",
+      "https://tool-advisor.fr/blog/logiciel-petite-enfance/",
+      "https://zeydo.fr/agents/directeur-adjoint-de-creche",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/micro-creche-agent-ia-inscriptions-contrats-facturation-caf.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "818459",
+      "auteur": "thedanw",
+      "url": "https://pixabay.com/photos/music-kids-children-play-xylophone-818459/"
+    }
   }
 ]
