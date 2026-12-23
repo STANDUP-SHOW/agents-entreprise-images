@@ -33187,5 +33187,34 @@
       "auteur": "WikiImages",
       "url": "https://pixabay.com/photos/international-space-station-63128/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-plaud-enregistreur-ia-abonnement",
+    "title": "Business model de Plaud : l'enregistreur IA qui vit de l'abonnement",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Série A de 73 M$ et ventes 2025 de 280 M$ annoncées le 21/12/2026",
+    "startups": [
+      {
+        "nom": "Plaud",
+        "site": "plaud.ai"
+      }
+    ],
+    "theme": "enregistreur IA et abonnement",
+    "sources": [
+      "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/",
+      "https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+      "https://www.plaud.ai/pages/plaud-ai-plan-pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-plaud-enregistreur-ia-abonnement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8687965",
+      "auteur": "danielchrisman",
+      "url": "https://pixabay.com/photos/podcast-video-broadcast-podcasting-8687965/"
+    }
   }
 ]
