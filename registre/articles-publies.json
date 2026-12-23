@@ -32831,5 +32831,39 @@
       "auteur": "fancycrave1",
       "url": "https://pixabay.com/photos/laptop-human-hands-keyboard-typing-820274/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "quantum-systems-valorisation-11-milliards-dollars-extension-serie-d-drones",
+    "title": "Quantum Systems valorisé 11 milliards de dollars, décacorne du drone",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Quantum Systems – extension de série D (1re clôture) – valorisation 11 Md$",
+    "sources": [
+      "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/",
+      "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
+      "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+      "https://dronelife.com/2026/12/22/quantum-systems-11-billion-valuation/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/quantum-systems-valorisation-11-milliards-dollars-extension-serie-d-drones.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6533164",
+      "auteur": "Paskvi",
+      "url": "https://pixabay.com/photos/drone-operator-drone-pilot-field-6533164/"
+    },
+    "levee": {
+      "entreprise": "Quantum Systems",
+      "pays": "Allemagne",
+      "secteur": "Drones et systèmes autonomes (défense)",
+      "agents_ia": false,
+      "montant": null,
+      "devise": "USD",
+      "tour": "Extension de série D (première clôture)",
+      "investisseurs": [],
+      "date_annonce": "2026-12-22",
+      "source": "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/"
+    }
   }
 ]
