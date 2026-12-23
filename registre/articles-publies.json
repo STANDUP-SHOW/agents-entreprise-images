@@ -33339,5 +33339,45 @@
       "auteur": "thedanw",
       "url": "https://pixabay.com/photos/music-kids-children-play-xylophone-818459/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "chatbot-ia-site-web-pme-cloud-ou-local",
+    "title": "Chatbot IA sur le site web : faut-il l’héberger dans le cloud ou dans ses murs ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : chatbot IA du site web, cloud ou local",
+    "question": "Faut-il héberger le chatbot IA de son site web dans le cloud ou dans ses locaux ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.insee.fr/fr/statistiques/9025878",
+    "solutions_comparees": [
+      "Intercom Fin",
+      "Zendesk",
+      "Tidio Lyro",
+      "Crisp",
+      "Lime Connect (ex-Userlike)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.intercom.com/pricing",
+      "https://www.zendesk.com/pricing/",
+      "https://www.tidio.com/pricing/",
+      "https://eupicks.pages.dev/blog/eu-ai-support-tools-comparison",
+      "https://crisp.chat/fr/pricing/",
+      "https://connect.lime-technologies.com/en/pricing/",
+      "https://zeydo.fr/agents/agent-support-membres",
+      "https://zeydo.fr/agents/agent-support-e-commerce",
+      "https://zeydo.fr/local-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/chatbot-ia-site-web-pme-cloud-ou-local.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1850082",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/hangers-clothing-shopping-market-1850082/"
+    }
   }
 ]
