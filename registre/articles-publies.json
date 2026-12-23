@@ -33014,5 +33014,34 @@
       "auteur": "AlexanderStein",
       "url": "https://pixabay.com/photos/calculator-paperclip-ballpoint-pen-178127/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "tutor-intelligence-startup-americaine-robots-a-l-heure",
+    "title": "Tutor Intelligence : les robots d'entrepôt loués à l'heure aux usines",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Tutor Intelligence",
+    "startups": [
+      {
+        "nom": "Tutor Intelligence",
+        "site": "tutorintelligence.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.robotics247.com/article/tutor-intelligence-raises-75m-series-b-to-scale-frontier-robotics-model-training-manufacturing-and-deployment/technologies",
+      "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers",
+      "https://www.builtinboston.com/company/tutor-intelligence"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tutor-intelligence-startup-americaine-robots-a-l-heure.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5044034",
+      "auteur": "axevaper",
+      "url": "https://pixabay.com/photos/industry-craft-work-technology-5044034/"
+    }
   }
 ]
