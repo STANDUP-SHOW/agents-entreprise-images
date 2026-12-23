@@ -33379,5 +33379,44 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/hangers-clothing-shopping-market-1850082/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "salaries-seniors-ia-pme-comment-les-embarquer",
+    "title": "Salariés seniors et IA : comment les embarquer sans les mettre de côté dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : embarquer les salariés seniors dans l'IA",
+    "question": "Comment embarquer les salariés seniors d'une PME dans l'IA sans les mettre de côté ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.cbnews.fr/node/104070",
+    "solutions_comparees": [
+      "Claude Team",
+      "ChatGPT Business",
+      "Mistral Le Chat",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cbnews.fr/node/104070",
+      "https://www.lejournaldesentreprises.com/article/selon-greenworking-et-ipsos-bva-73-des-salaries-interroges-utilisent-lia-generative-au-travail-2147908",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://claude.com/pricing",
+      "https://www.eesel.ai/blog/chatgpt-work-pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/workforce",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salaries-seniors-ia-pme-comment-les-embarquer.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2946729",
+      "auteur": "OctavY",
+      "url": "https://pixabay.com/photos/sculptor-the-work-manual-chisel-2946729/"
+    }
   }
 ]
