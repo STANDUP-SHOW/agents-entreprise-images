@@ -33100,5 +33100,34 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/coins-banknotes-money-currency-1726618/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "sterling-startup-americaine-ia-recherche-boursiere",
+    "title": "Sterling : la recherche boursière par agents d'IA pour particuliers",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Sterling (Sterling Labs)",
+    "startups": [
+      {
+        "nom": "Sterling",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/",
+      "https://www.citybiz.co/article/950157/sterling-labs-raises-30m-seed-round-to-bring-ai-powered-investment-research-to-retail-investors/",
+      "https://www.finsmes.com/2026/12/sterling-raises-30m-in-seed-funding-at-125m-post-money-valuation.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sterling-startup-americaine-ia-recherche-boursiere.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5279686",
+      "auteur": "viarami",
+      "url": "https://pixabay.com/photos/shares-dax-diagram-interest-charges-5279686/"
+    }
   }
 ]
