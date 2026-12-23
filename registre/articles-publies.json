@@ -33071,5 +33071,34 @@
       "auteur": "pixel2013",
       "url": "https://pixabay.com/photos/auto-repair-shop-workshop-brake-disc-1954636/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "acclaim-startup-americaine-paiements-assurance",
+    "title": "Acclaim : la fintech texane qui modernise les paiements des assureurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Acclaim",
+    "startups": [
+      {
+        "nom": "Acclaim",
+        "site": "withacclaim.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thefintechtimes.com/insurance/acclaim-raises-74m-seed-modernise-insurance-payment-infrastructure",
+      "https://www.businesswire.com/news/home/20261216525107/en/Acclaim-Announces-$7.4-Million-in-Funding-to-Build-the-Operating-System-Insurance-Payments-Need",
+      "https://www.645ventures.com/portfolio/acclaim"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/acclaim-startup-americaine-paiements-assurance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1726618",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/coins-banknotes-money-currency-1726618/"
+    }
   }
 ]
