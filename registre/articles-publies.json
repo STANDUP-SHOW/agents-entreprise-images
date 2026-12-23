@@ -33264,5 +33264,44 @@
       "auteur": "brudix",
       "url": "https://pixabay.com/photos/instrument-voltage-volt-meter-217276/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "salle-de-sport-agent-ia-essais-abonnements-resiliations",
+    "title": "Salle de sport : un agent IA peut-il gérer essais, abonnements et résiliations ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour une salle de sport (essais, abonnements, résiliations)",
+    "question": "Un agent IA peut-il gérer les essais, les abonnements et les résiliations d'une salle de sport ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.zenoti.com/fr/thecheckin/ai-for-gyms-and-fitness-centers",
+    "solutions_comparees": [
+      "Mindbody Messenger[ai]",
+      "Zenoti",
+      "Deciplus",
+      "Virtuagym",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.toute-la-franchise.com/vie-de-la-franchise-A32975-salles-sport-france-perspectives.html",
+      "https://www.inc-conso.fr/content/vous-pouvez-resilier-votre-contrat-dabonnement-en-quelques-clics",
+      "https://www.cnil.fr/fr/definition/donnee-sensible",
+      "https://www.mindbodyonline.com/business/messenger-ai",
+      "https://www.zenoti.com/fr/thecheckin/ai-for-gyms-and-fitness-centers",
+      "https://www.capterra.fr/software/128167/deciplus",
+      "https://business.virtuagym.com/news/ai-coach/",
+      "https://zeydo.fr/agents/conseiller-commercial-salle-sport-devis-entreprises",
+      "https://zeydo.fr/agents/agent-support-abonnement",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/salle-de-sport-agent-ia-essais-abonnements-resiliations.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "595597",
+      "auteur": "andremcenroe",
+      "url": "https://pixabay.com/photos/gym-training-sports-fitness-595597/"
+    }
   }
 ]
