@@ -32865,5 +32865,46 @@
       "date_annonce": "2026-12-22",
       "source": "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mujin-leve-168-millions-dollars-extension-serie-d-mujinos-robots-usines",
+    "title": "Mujin lève 168 millions de dollars pour piloter les robots d'usine",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Mujin – extension de série D – 168 M$ (70 M$ capital, 98 M$ dette)",
+    "sources": [
+      "https://www.unite.ai/mujin-lands-168m-series-d-extension-mixing-equity-and-debt/",
+      "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai",
+      "https://pulse2.com/mujin-raises-168-million-in-series-d-extension-to-expand-physical-ai-and-robotics/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mujin-leve-168-millions-dollars-extension-serie-d-mujinos-robots-usines.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "852936",
+      "auteur": "falco",
+      "url": "https://pixabay.com/photos/logistics-warehouse-transport-852936/"
+    },
+    "levee": {
+      "entreprise": "Mujin",
+      "pays": "Japon",
+      "secteur": "IA physique, robotique industrielle",
+      "agents_ia": false,
+      "montant": 168000000,
+      "devise": "USD",
+      "tour": "Extension de série D",
+      "investisseurs": [
+        "Denso",
+        "Hulic",
+        "Mizuho Capital",
+        "Artemis Ventures",
+        "TGC Square",
+        "Tokyo Century",
+        "Sumitomo Mitsui Trust Bank"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://www.unite.ai/mujin-lands-168m-series-d-extension-mixing-equity-and-debt/"
+    }
   }
 ]
