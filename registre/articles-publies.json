@@ -32906,5 +32906,48 @@
       "date_annonce": "2026-12-22",
       "source": "https://www.unite.ai/mujin-lands-168m-series-d-extension-mixing-equity-and-debt/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "pickle-leve-73-millions-dollars-serie-a-agent-ia-personnel-coree",
+    "title": "Pickle lève 73 millions de dollars pour son agent IA personnel",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Pickle – série A – 73 M$ (agent IA personnel)",
+    "sources": [
+      "https://www.digitaltoday.co.kr/en/view/142733/pickle-raises-73-million-series-a-from-altos-and-hongshan",
+      "https://en.wowtale.net/2026/12/22/236640/",
+      "https://ventureburn.com/pickle-raises-73m-series-a-ai-agent/",
+      "https://finance.biggo.com/news/05a9a67a-c6e1-406b-a13f-a8276e520fe0"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pickle-leve-73-millions-dollars-serie-a-agent-ia-personnel-coree.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1853300",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/delicious-dishes-focus-food-hand-1853300/"
+    },
+    "levee": {
+      "entreprise": "Pickle",
+      "pays": "États-Unis (équipe sud-coréenne)",
+      "secteur": "Agent IA personnel grand public",
+      "agents_ia": true,
+      "montant": 73000000,
+      "devise": "USD",
+      "tour": "Série A",
+      "investisseurs": [
+        "Altos Ventures",
+        "HongShan",
+        "DSC Investment",
+        "Bass Ventures",
+        "Krew Capital",
+        "Three Body Partners",
+        "Y Combinator",
+        "NFX"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://www.digitaltoday.co.kr/en/view/142733/pickle-raises-73-million-series-a-from-altos-and-hongshan"
+    }
   }
 ]
