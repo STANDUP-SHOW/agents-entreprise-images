@@ -32786,5 +32786,28 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/cup-notebook-work-coffee-business-5508208/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mistral-discovery-equipe-recherche-ia-ouverte-science-physique",
+    "title": "Mistral AI lance Mistral Discovery, une IA ouverte pour la science",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Mistral AI – lancement de l'équipe Mistral Discovery (IA ouverte pour la science)",
+    "sources": [
+      "https://www.unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/",
+      "https://cryptobriefing.com/mistral-ai-launches-mistral-discovery-science/",
+      "https://officechai.com/ai/after-anthropic-bars-ai-research-on-future-models-mistral-launches-mistral-discovery-with-the-ambition-of-bell-labs-and-the-openness-of-cern/",
+      "https://www.tribuneindia.com/news/business/frances-mistral-ai-launches-scientific-research-unit-to-develop-open-ai-tools-for-researchers/",
+      "https://runtimewire.com/article/mistral-discovery-pledges-to-publish-its-methods-datasets-and-ai-reasoning"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mistral-discovery-equipe-recherche-ia-ouverte-science-physique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4855963",
+      "auteur": "athree23",
+      "url": "https://pixabay.com/photos/board-mathematics-school-to-learn-4855963/"
+    }
   }
 ]
