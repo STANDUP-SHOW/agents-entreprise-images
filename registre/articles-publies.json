@@ -32970,5 +32970,26 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/audit-accounting-ledger-figures-4190945/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-deepmind-agent-supervision-securite-injection-prompt-agents-ia",
+    "title": "Google DeepMind crée un agent de sécurité contre l'injection de prompt",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google DeepMind – agent de supervision de sécurité contre l'injection de prompt",
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "https://www.dqindia.com/cybersecurity/google-deepmind-real-time-security-oversight-ai-agents-copy-12937856",
+      "https://news.lavx.hu/article/google-deepmind-s-security-oversight-agent-cuts-prompt-injection-attacks-fourfold"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-deepmind-agent-supervision-securite-injection-prompt-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "926242",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/coding-programming-working-macbook-926242/"
+    }
   }
 ]
