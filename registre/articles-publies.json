@@ -32763,5 +32763,28 @@
       "auteur": "EsaRiutta",
       "url": "https://pixabay.com/photos/form-character-pen-1264999/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sap-rachete-pigment-3-milliards-planification-ia-francaise",
+    "title": "SAP veut racheter Pigment, pépite française de l'IA, pour 3 milliards",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "SAP – négociations exclusives pour racheter Pigment – ≈3 Md€",
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/entering-exclusive-negotiations-pigment-shareholders-073000837.html",
+      "https://www.maddyness.com/2026/12/22/deux-mois-apres-sa-serie-e-la-licorne-pigment-en-passe-detre-rachetee-par-sap/",
+      "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+      "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
+      "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sap-rachete-pigment-3-milliards-planification-ia-francaise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5508208",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/cup-notebook-work-coffee-business-5508208/"
+    }
   }
 ]
