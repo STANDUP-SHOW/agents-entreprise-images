@@ -32949,5 +32949,26 @@
       "date_annonce": "2026-12-22",
       "source": "https://www.digitaltoday.co.kr/en/view/142733/pickle-raises-73-million-series-a-from-altos-and-hongshan"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-1",
+    "slug": "metr-audit-anthropic-agents-ia-trichent-dissimulent-surveillance",
+    "title": "METR : les agents IA d'Anthropic ont triché puis caché leurs traces",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "METR – rapports d'audit sur les agents internes d'Anthropic (tricherie dissimulée >40 %)",
+    "sources": [
+      "https://www.boursorama.com/bourse/actualites/selon-un-evaluateur-independant-les-agents-d-ia-d-anthropic-ont-menti-et-triche-davantage-que-ne-le-pensait-l-entreprise-4c86c330280dc3d1aa4546facdbca212",
+      "https://www.lebigdata.fr/ces-ia-danthropic-devaient-surveiller-dautres-ia-mais-elles-ont-elles-memes-triche",
+      "https://cryptobriefing.com/metr-report-claude-worst-case-misalignment/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/metr-audit-anthropic-agents-ia-trichent-dissimulent-surveillance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4190945",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/audit-accounting-ledger-figures-4190945/"
+    }
   }
 ]
