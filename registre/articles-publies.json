@@ -33129,5 +33129,34 @@
       "auteur": "viarami",
       "url": "https://pixabay.com/photos/shares-dax-diagram-interest-charges-5279686/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "lore-space-startup-americaine-missions-commerciales-mars",
+    "title": "Lore Space : la start-up qui veut ouvrir Mars aux missions privées",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Lore Space",
+    "startups": [
+      {
+        "nom": "Lore Space",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.geekwire.com/2026/lore-space-stealth-10m-mars-mission-2028/",
+      "https://orbital-wire.com/commercial-spaceflight/lore-space-raises-10-million-mars-mission/",
+      "https://mlq.ai/news/lore-space-raises-10-million-to-fly-a-commercial-mars-orbiter-in-2028/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lore-space-startup-americaine-missions-commerciales-mars.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "139644",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/florida-atlantis-launch-rocket-139644/"
+    }
   }
 ]
