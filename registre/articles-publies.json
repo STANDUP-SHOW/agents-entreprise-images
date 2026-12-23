@@ -33216,5 +33216,52 @@
       "auteur": "danielchrisman",
       "url": "https://pixabay.com/photos/podcast-video-broadcast-podcasting-8687965/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-facturer-a-l-usage-2026-12-23",
+    "title": "Facturer à l'usage : 5 startups américaines modèles à suivre",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Sélection Inspiration du 23/12/2026",
+    "startups": [
+      {
+        "nom": "Tutor Intelligence",
+        "site": null
+      },
+      {
+        "nom": "Plaud",
+        "site": "plaud.ai"
+      },
+      {
+        "nom": "Lore Space",
+        "site": null
+      },
+      {
+        "nom": "Gravitics",
+        "site": "gravitics.com"
+      },
+      {
+        "nom": "Sterling",
+        "site": null
+      }
+    ],
+    "theme": "Startups américaines qui facturent à l'usage plutôt qu'à la propriété (robots à l'heure, enregistreur + abonnement, Mars au kilo, fret orbital à la mission, recherche boursière au mois)",
+    "sources": [
+      "https://www.robotics247.com/article/tutor-intelligence-raises-75m-series-b-to-scale-frontier-robotics-model-training-manufacturing-and-deployment/technologies",
+      "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/",
+      "https://www.geekwire.com/2026/lore-space-stealth-10m-mars-mission-2028/",
+      "https://www.geekwire.com/2026/gravitics-axiom-space-270m-orbital-cargo-services-agreement/",
+      "https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-facturer-a-l-usage-2026-12-23.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "217276",
+      "auteur": "brudix",
+      "url": "https://pixabay.com/photos/instrument-voltage-volt-meter-217276/"
+    }
   }
 ]
