@@ -33418,5 +33418,46 @@
       "auteur": "OctavY",
       "url": "https://pixabay.com/photos/sculptor-the-work-manual-chisel-2946729/"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "partager-compte-chatgpt-equipe-pme-autorise-risques",
+    "title": "Un seul compte ChatGPT pour toute l'équipe : est-ce permis et quels sont les risques ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : partager un seul compte d'IA dans l'équipe",
+    "question": "Une PME peut-elle partager un seul compte ChatGPT entre plusieurs salariés, et quels risques prend-elle ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://help.openai.com/en/articles/10471989-openai-account-sharing-policy",
+    "solutions_comparees": [
+      "ChatGPT Business",
+      "Google Workspace (Gemini)",
+      "Mistral Le Chat Team",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://help.openai.com/en/articles/10471989-openai-account-sharing-policy",
+      "https://www.anthropic.com/legal/consumer-terms",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.eesel.ai/blog/chatgpt-work-pricing",
+      "https://dupple.com/learn/google-workspace-pricing",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/local-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/partager-compte-chatgpt-equipe-pme-autorise-risques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "96233",
+      "auteur": "weinstock",
+      "url": "https://pixabay.com/photos/keys-metal-old-black-and-white-96233/"
+    }
   }
 ]
