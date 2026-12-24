@@ -34110,5 +34110,46 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/electrician-electric-electricity-1080586/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "kinesitherapeute-cabinet-taches-agent-ia-rendez-vous-facturation",
+    "title": "Kiné : quelles tâches confier à un agent IA, des rendez-vous à la facturation ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans un cabinet de kinésithérapie (agenda, rappels, prescriptions, facturation, données de santé)",
+    "question": "Quelles tâches un cabinet de kinésithérapie peut-il confier à un agent IA, des rendez-vous à la facturation ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://loiretcher.ordremk.fr/files/2026/02/NOTEBOOK-2026-VOEUX-CDOMK-41-Voeux-2026.pdf",
+    "solutions_comparees": [
+      "WebPT",
+      "Prompt Health",
+      "Topaze",
+      "VEGA",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.ordremk.fr/wp-content/uploads/2026/01/cp_ceremonie-des-voeux-de-lordre-2026.pdf",
+      "https://loiretcher.ordremk.fr/files/2026/02/NOTEBOOK-2026-VOEUX-CDOMK-41-Voeux-2026.pdf",
+      "https://cloud.google.com/security/compliance/hds?hl=fr",
+      "https://www.webpt.com/pricing",
+      "https://www.prompthealth.com/",
+      "https://www.topaze.com/tarifs",
+      "https://www.topaze.com/secretariat-numerique",
+      "https://www.vega-logiciel.fr/",
+      "https://zeydo.fr/agents/agent-prise-de-rendez-vous-medical",
+      "https://zeydo.fr/agents/agent-rappels-patients",
+      "https://zeydo.fr/agents/gestionnaire-administratif-facturation-professionnels-de-sante",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kinesitherapeute-cabinet-taches-agent-ia-rendez-vous-facturation.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8668706",
+      "auteur": "ronanenrightsolicitors",
+      "url": "https://pixabay.com/photos/injury-physical-therapy-massage-8668706/"
+    }
   }
 ]
