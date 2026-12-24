@@ -33640,5 +33640,27 @@
       "date_annonce": "2026-12-22",
       "source": "https://cincodias.elpais.com/companias/2026-12-22/la-fintech-espanola-kintai-capta-250-millones-del-fondo-britanico-pollen-street-para-financiar-pymes.html"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "microsoft-conversations-pirates-agents-ia-cyberstrikeai-30-dollars-attaques",
+    "title": "Microsoft lit les conversations des pirates avec leurs agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Microsoft publie l'analyse des conversations entre pirates et agents IA (CyberStrikeAI, DeepSeek Harness, ARTEX) récupérées sur des serveurs exposés, 23/12/2026",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "https://cryptobriefing.com/microsoft-attackers-cheap-ai-agent-teams/",
+      "https://www.digit.in/news/general/microsoft-reveals-how-hackers-are-using-ai-agents-to-carry-out-cyberattacks-and-spy-on-victims.html",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microsoft-conversations-pirates-agents-ia-cyberstrikeai-30-dollars-attaques.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1282268",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/lights-keyboard-macro-backlit-1282268/"
+    }
   }
 ]
