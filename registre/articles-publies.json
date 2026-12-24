@@ -33914,5 +33914,36 @@
       "auteur": "mwooten",
       "url": "https://pixabay.com/photos/science-lab-laboratory-research-1029385/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "perimeter-compute-startup-americaine-calcul-ia-immeubles",
+    "title": "Perimeter Compute : des GPU pour l'IA dans les sous-sols des bureaux",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Perimeter Compute (amorçage sursouscrit de 41 M$ mené par Prelude Ventures, 9 décembre 2026)",
+    "startups": [
+      {
+        "nom": "Perimeter Compute",
+        "site": "perimetercompute.dev"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://finance.yahoo.com/technology/ai/articles/perimeter-compute-raises-41m-put-173721818.html",
+      "https://www.latitudemedia.com/news/perimeter-compute-turn-spare-office-power-into-edge-ai-data-centers/",
+      "https://www.datacenterdynamics.com/en/news/distributed-ai-cloud-provider-perimeter-compute-launches/",
+      "https://www.securities.io/building-ai-inference-draws-41m-seed-for-perimeter-compute/",
+      "https://next.ink/222076/datacenters-en-france-26-sites-securises-dont-5-projets-fast-track-dau-moins-700-mw/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/perimeter-compute-startup-americaine-calcul-ia-immeubles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5901178",
+      "auteur": "marekr",
+      "url": "https://pixabay.com/photos/buildings-skyscrapers-architecture-5901178/"
+    }
   }
 ]
