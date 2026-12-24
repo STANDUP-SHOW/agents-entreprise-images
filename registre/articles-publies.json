@@ -33824,5 +33824,34 @@
       "auteur": "advogadoaguilar",
       "url": "https://pixabay.com/photos/right-advocacy-lex-attorney-jura-4703934/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "world-mechanics-startup-americaine-interpretabilite-ia-physique",
+    "title": "World Mechanics : ouvrir la boîte noire des IA du monde physique",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup World Mechanics (pré-amorçage de 30 M$ mené par a16z, 09/12/2026)",
+    "startups": [
+      {
+        "nom": "World Mechanics",
+        "site": "worldmechanics.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html",
+      "https://a16z.com/announcement/investing-in-world-mechanics/",
+      "https://en.wowtale.net/2026/12/10/236354/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/world-mechanics-startup-americaine-interpretabilite-ia-physique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4904907",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-prosthetics-4904907/"
+    }
   }
 ]
