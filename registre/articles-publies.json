@@ -33765,5 +33765,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/iphone-concert-lights-stage-lights-1836071/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "prime-minute-startup-americaine-lutte-incendies",
+    "title": "Prime Minute : des conteneurs guidés par GPS contre les feux de forêt",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Prime Minute (24,5 M$ levés dont pré-amorçage de 15 M$ mené par Eclipse, 10/12/2026)",
+    "startups": [
+      {
+        "nom": "Prime Minute",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "https://www.thebrief.news/en/standard/article/52652/prime-minute-raises-245-million-for-gps-guided-fire-suppression-canisters",
+      "https://vcnewsdaily.com/prime-minute/venture-capital-funding/tpnvjzcxhm"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/prime-minute-startup-americaine-lutte-incendies.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4755030",
+      "auteur": "sippakorn",
+      "url": "https://pixabay.com/photos/wildfire-bushfire-fire-forest-4755030/"
+    }
   }
 ]
