@@ -33975,5 +33975,37 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/ecommerce-computer-cash-e-commerce-2301933/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-straddle-paiement-par-virement",
+    "title": "Business model de Straddle : le paiement par virement plafonné à 5 $",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Straddle (tarifs consultés le 24/12/2026 : 0,8 % plafonné à 5 $, vérifications à l'unité, minimum 500 $/mois après 3 mois)",
+    "startups": [
+      {
+        "nom": "Straddle",
+        "site": "straddle.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/straddle-now-processes-4-billion-a-year-in-bank-payments-with-0-lost-to-fraud-302961198.html",
+      "https://coloradobiz.com/broomfield-fintech-straddle-processes-4-billion-payments/",
+      "https://straddle.com/pricing",
+      "https://straddle.com/",
+      "https://gocardless.com/fr-fr/tarifs/",
+      "https://selectra.info/finance/actualites/marche/virement-instantane-tarif-identique-2025"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-straddle-paiement-par-virement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2785979",
+      "auteur": "Goumbik",
+      "url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2785979/"
+    }
   }
 ]
