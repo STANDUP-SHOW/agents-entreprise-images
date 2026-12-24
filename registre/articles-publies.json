@@ -34191,5 +34191,45 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/laptop-code-programming-computer-2557468/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "photos-chantier-clients-documents-analyse-ia-rgpd",
+    "title": "Photos de chantier ou de clients : peut-on les confier à une IA sans enfreindre le RGPD ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : faire analyser par une IA des photos de chantier, de clients ou de documents (RGPD, droit à l'image, biométrie)",
+    "question": "Peut-on confier à une IA les photos prises sur un chantier ou chez un client sans enfreindre le RGPD ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.cnil.fr/fr/cnil-direct/question/492",
+    "solutions_comparees": [
+      "CompanyCam",
+      "Claude Team",
+      "Kizeo Forms",
+      "Praxedo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.cnil.fr/fr/cnil-direct/question/492",
+      "https://www.cnil.fr/fr/definition/donnee-biometrique",
+      "https://www.actuia.com/actualite/40-des-tpe-pme-utilisent-lia-mais-19-seulement-la-paient/",
+      "https://companycam.com/pricing",
+      "https://claude.com/pricing",
+      "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "https://www.kizeo-forms.com/fr/tarifs/",
+      "https://www.praxedo.fr/tarifs/",
+      "https://zeydo.fr/agents/agent-devis-artisan",
+      "https://zeydo.fr/agents/social-media-assistant",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/photos-chantier-clients-documents-analyse-ia-rgpd.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762235",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/building-professional-employee-2762235/"
+    }
   }
 ]
