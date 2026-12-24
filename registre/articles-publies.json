@@ -33853,5 +33853,35 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-prosthetics-4904907/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "padel-haus-startup-americaine-clubs-padel",
+    "title": "Padel Haus : la start-up qui importe le padel premium à New York",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Padel Haus (série C sursouscrite de 5 M$, décembre 2026 ; rentable selon le fondateur)",
+    "startups": [
+      {
+        "nom": "Padel Haus",
+        "site": "non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/padel-haus-raises-5-million-series-c-to-expand-national-club-network-and-pursue-acquisitions",
+      "https://athletechnews.com/padel-haus-closes-7m-series-b-to-triple-footprint/",
+      "https://insider.fitt.co/padel-haus-raises-7m-accelerates-expansion/",
+      "https://www.sportbusiness.club/padel-plus-de-100-000-licencies-en-france/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/padel-haus-startup-americaine-clubs-padel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3417791",
+      "auteur": "ollivves",
+      "url": "https://pixabay.com/photos/tennis-man-background-young-summer-3417791/"
+    }
   }
 ]
