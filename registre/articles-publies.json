@@ -34007,5 +34007,68 @@
       "auteur": "Goumbik",
       "url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2785979/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-nees-d-une-experience-personnelle-2026-12-24",
+    "title": "5 startups américaines nées d'une expérience personnelle à suivre",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : 5 startups nées d'une expérience vécue par leur fondateur",
+    "startups": [
+      {
+        "nom": "Gamow Labs",
+        "site": "gamowlabs.com"
+      },
+      {
+        "nom": "Prime Minute",
+        "site": "non communiqué"
+      },
+      {
+        "nom": "Padel Haus",
+        "site": "non communiqué"
+      },
+      {
+        "nom": "Outmarket AI",
+        "site": "outmarket.ai"
+      },
+      {
+        "nom": "Perfect",
+        "site": "non communiqué"
+      }
+    ],
+    "theme": "Startups américaines nées d'une expérience personnelle du fondateur (deuil, catastrophe chez des proches, sport d'enfance, carrière, voyage)",
+    "sources": [
+      "https://www.census.gov/econ/bfs/current/index.html",
+      "http://paulgraham.com/startupideas.html",
+      "https://gamowlabs.com/funding-and-arpeggio-biosciences",
+      "https://gradientvc.substack.com/p/understanding-the-human-genome-our",
+      "https://bizwest.com/2026/12/09/gamow-labs-using-ai-to-spot-rare-diseases/",
+      "https://www.kunc.org/news/2026-12-15/gamow-labs-using-ai-to-spot-rare-diseases",
+      "https://gamowlabs.com/",
+      "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "https://athletechnews.com/padel-haus-closes-7m-series-b-to-triple-footprint/",
+      "https://insider.fitt.co/padel-haus-raises-7m-accelerates-expansion/",
+      "https://pulse2.com/padel-haus-raises-5-million-series-c-to-expand-national-club-network-and-pursue-acquisitions",
+      "https://techcrunch.com/2026/09/28/insuretech-outmarket-raises-34-5m-just-months-after-prior-round/",
+      "https://www.insurancejournal.com/news/west/2026/10/01/887081.htm",
+      "https://outmarket.ai/pricing",
+      "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
+      "https://www.sante.fr/les-maladies-rares-1",
+      "https://questions.assemblee-nationale.fr/q17/17-18061QE.htm",
+      "https://www.sportbusiness.club/padel-plus-de-100-000-licencies-en-france/",
+      "https://pixabay.com/users/Edar-609103/",
+      "https://pixabay.com/photos/diary-ipad-write-blog-workplace-968592/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-nees-d-une-experience-personnelle-2026-12-24.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "968592",
+      "auteur": "Edar",
+      "url": "https://pixabay.com/photos/diary-ipad-write-blog-workplace-968592/"
+    }
   }
 ]
