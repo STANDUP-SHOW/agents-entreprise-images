@@ -33526,5 +33526,47 @@
       "auteur": "janeb13",
       "url": "https://pixabay.com/photos/computer-pc-workplace-home-office-1185637/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "bionit-labs-leve-6-7-millions-euros-mains-bioniques-robots-humanoides",
+    "title": "BionIT Labs lève 6,7 millions d'euros pour équiper les robots de mains",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "BionIT Labs – série A (SAFE) – 6,7 M€",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+      "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "https://www.unite.ai/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bionit-labs-leve-6-7-millions-euros-mains-bioniques-robots-humanoides.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1273183",
+      "auteur": "splotramienny",
+      "url": "https://pixabay.com/photos/prostetic-proteza-3d-print-druk-1273183/"
+    },
+    "levee": {
+      "entreprise": "BionIT Labs",
+      "pays": "Italie",
+      "secteur": "Robotique / mains bioniques",
+      "agents_ia": false,
+      "montant": 6700000,
+      "devise": "EUR",
+      "tour": "Série A (SAFE)",
+      "investisseurs": [
+        "CDP Venture Capital",
+        "Simest",
+        "Sefea Impact",
+        "Fondo per la Ricerca e l'Innovazione",
+        "Fondazione Tech and Biomedical",
+        "Eureka! Venture SGR",
+        "RIF-T",
+        "Investisseurs liés à Faro"
+      ],
+      "date_annonce": "2026-12-23",
+      "source": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/"
+    }
   }
 ]
