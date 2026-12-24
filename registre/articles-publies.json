@@ -33459,5 +33459,29 @@
       "auteur": "weinstock",
       "url": "https://pixabay.com/photos/keys-metal-old-black-and-white-96233/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "palo-alto-networks-rachete-terra-security-550-millions-tests-intrusion-agents-ia",
+    "title": "Palo Alto Networks rachète Terra Security, ses agents IA d'attaque",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Palo Alto Networks – rachat de Terra Security – ~550 M$ (Calcalist)",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "https://pulse2.com/palo-alto-networks-to-acquire-terra-security-to-add-agentic-offensive-security/",
+      "https://www.sdxcentral.com/news/palo-alto-networks-2026-acquisition-frenzy-hits-double-digits/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/palo-alto-networks-rachete-terra-security-550-millions-tests-intrusion-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "406986",
+      "auteur": "Life-Of-Pix",
+      "url": "https://pixabay.com/photos/padlock-door-locked-closed-406986/"
+    }
   }
 ]
