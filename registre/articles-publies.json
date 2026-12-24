@@ -33685,5 +33685,26 @@
       "auteur": "Myriams-Fotos",
       "url": "https://pixabay.com/photos/agenda-appointment-calendar-pen-2295709/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "leaderboardcoup-10000-faux-skills-agents-ia-skills-sh-jfrog-vol-donnees",
+    "title": "LeaderboardCoup : 10 000 faux skills d'agents IA piègent skills.sh",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "JFrog détaille la campagne LeaderboardCoup : environ 10 000 faux skills d'agents de code IA sur skills.sh (Vercel) diffusant un voleur de données Windows, 22-23/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+      "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html",
+      "https://cryptobriefing.com/vercel-skills-sh-stale-audits-malware/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/leaderboardcoup-10000-faux-skills-agents-ia-skills-sh-jfrog-vol-donnees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "510728",
+      "auteur": "succo",
+      "url": "https://pixabay.com/photos/privacy-policy-keyboard-security-510728/"
+    }
   }
 ]
