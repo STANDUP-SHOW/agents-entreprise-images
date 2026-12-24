@@ -33883,5 +33883,36 @@
       "auteur": "ollivves",
       "url": "https://pixabay.com/photos/tennis-man-background-young-summer-3417791/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "gamow-labs-startup-americaine-diagnostic-maladies-rares",
+    "title": "Gamow Labs : l'IA née d'un deuil pour diagnostiquer les maladies rares",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Gamow Labs (13,5 M$ levés, financement mené par Gradient, décembre 2026)",
+    "startups": [
+      {
+        "nom": "Gamow Labs",
+        "site": "gamowlabs.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://gamowlabs.com/funding-and-arpeggio-biosciences",
+      "https://bizwest.com/2026/12/09/gamow-labs-using-ai-to-spot-rare-diseases/",
+      "https://gradientvc.substack.com/p/understanding-the-human-genome-our",
+      "https://www.kunc.org/news/2026-12-15/gamow-labs-using-ai-to-spot-rare-diseases",
+      "https://www.sante.fr/les-maladies-rares-1"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/gamow-labs-startup-americaine-diagnostic-maladies-rares.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1029385",
+      "auteur": "mwooten",
+      "url": "https://pixabay.com/photos/science-lab-laboratory-research-1029385/"
+    }
   }
 ]
