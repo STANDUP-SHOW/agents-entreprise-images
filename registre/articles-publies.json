@@ -33568,5 +33568,41 @@
       "date_annonce": "2026-12-23",
       "source": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "petrichor-leve-2-6-millions-euros-pre-amorcage-agents-ia-memoire-commerciale",
+    "title": "Petrichor lève 2,6 millions d'euros pour ses agents IA commerciaux",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Petrichor – pré-amorçage – 2,6 M€",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "https://www.trendingtopics.eu/petrichor-pre-seed-2-6-million-euros/",
+      "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/petrichor-leve-2-6-millions-euros-pre-amorcage-agents-ia-memoire-commerciale.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2557396",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-girls-women-students-2557396/"
+    },
+    "levee": {
+      "entreprise": "Petrichor",
+      "pays": "Serbie",
+      "secteur": "Agents IA pour la vente et la relation client",
+      "agents_ia": true,
+      "montant": 2600000,
+      "devise": "EUR",
+      "tour": "Pré-amorçage",
+      "investisseurs": [
+        "LAUNCHub Ventures",
+        "Day One Capital"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/"
+    }
   }
 ]
