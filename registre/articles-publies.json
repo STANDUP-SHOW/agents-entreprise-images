@@ -33483,5 +33483,27 @@
       "auteur": "Life-Of-Pix",
       "url": "https://pixabay.com/photos/padlock-door-locked-closed-406986/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "friend-pendentif-ia-999-dollars-par-mois-agent-achats-cout-inference",
+    "title": "Friend fait payer son pendentif IA 999 dollars par mois",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Friend – pendentif IA à 999 $/mois, chatbot à 199 $/mois (22/12/2026)",
+    "sources": [
+      "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+      "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
+      "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/friend-pendentif-ia-999-dollars-par-mois-agent-achats-cout-inference.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8509637",
+      "auteur": "Surprising_Media",
+      "url": "https://pixabay.com/photos/women-beauty-outdoors-casual-8509637/"
+    }
   }
 ]
