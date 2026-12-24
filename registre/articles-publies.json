@@ -33706,5 +33706,35 @@
       "auteur": "succo",
       "url": "https://pixabay.com/photos/privacy-policy-keyboard-security-510728/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "tmrw-sports-startup-americaine-ligues-sportives",
+    "title": "TMRW Sports : la start-up de Tiger Woods qui invente des ligues",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup TMRW Sports (série B à 1,2 Md$ de valorisation, 21/12/2026)",
+    "startups": [
+      {
+        "nom": "TMRW Sports",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.sportico.com/business/finance/2026/tmrw-sports-tiger-woods-rory-mcilroy-series-b-valuation-1234961229/",
+      "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/",
+      "https://www.hollywoodreporter.com/business/business-news/tiger-woods-tmrw-sports-raises-money-billion-valuation-1236781275/",
+      "https://www.bvp.com/news/tmrw-sports-the-next-gen-of-live-sports-properties"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tmrw-sports-startup-americaine-ligues-sportives.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7040188",
+      "auteur": "planet_fox",
+      "url": "https://pixabay.com/photos/light-electricity-olympic-stadium-7040188/"
+    }
   }
 ]
