@@ -34231,5 +34231,44 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/building-professional-employee-2762235/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "plusieurs-agents-ia-pme-chef-equipe-coordonner",
+    "title": "Plusieurs agents IA dans une PME : faut-il un agent chef d'équipe pour les coordonner ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : coordonner plusieurs agents IA (orchestration, agent chef d'équipe, gouvernance)",
+    "question": "Quand une PME fait travailler plusieurs agents IA, faut-il un agent chef d'équipe pour les coordonner ?",
+    "theme": "organisation-humain",
+    "preuve_question": "https://www.solutions-numeriques.com/avis-dexpert-de-lexperimentation-a-lorchestration-le-prochain-defi-de-lia-agentique/",
+    "solutions_comparees": [
+      "Microsoft Copilot Studio",
+      "Salesforce Agentforce",
+      "Dust",
+      "n8n",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/ai-agent-orchestration.html",
+      "https://www.solutions-numeriques.com/avis-dexpert-de-lexperimentation-a-lorchestration-le-prochain-defi-de-lia-agentique/",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/microsoft-copilot-studio",
+      "https://www.salesforce.com/fr/agentforce/pricing/",
+      "https://dust.tt/home/pricing",
+      "https://n8n.io/pricing/",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/workforce",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/plusieurs-agents-ia-pme-chef-equipe-coordonner.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2209239",
+      "auteur": "ClickerHappy",
+      "url": "https://pixabay.com/photos/board-pens-sticky-notes-workshop-2209239/"
+    }
   }
 ]
