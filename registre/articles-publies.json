@@ -33505,5 +33505,26 @@
       "auteur": "Surprising_Media",
       "url": "https://pixabay.com/photos/women-beauty-outdoors-casual-8509637/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "browser-company-ferme-navigateur-arc-dia-securite-ia-donnees-supprimees",
+    "title": "The Browser Company ferme Arc et mise tout sur son navigateur IA Dia",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "The Browser Company – fermeture d'Arc le 22/12/2026, priorité à Dia",
+    "sources": [
+      "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
+      "https://siliconangle.com/2026/12/22/the-browser-company-kills-off-arc-despite-attracting-a-cult-following/",
+      "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/browser-company-ferme-navigateur-arc-dia-securite-ia-donnees-supprimees.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1185637",
+      "auteur": "janeb13",
+      "url": "https://pixabay.com/photos/computer-pc-workplace-home-office-1185637/"
+    }
   }
 ]
