@@ -33945,5 +33945,35 @@
       "auteur": "marekr",
       "url": "https://pixabay.com/photos/buildings-skyscrapers-architecture-5901178/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "straddle-startup-americaine-paiements-bancaires",
+    "title": "Straddle : la fintech qui sécurise les paiements par virement aux USA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Straddle (plus de 4 Md$ de paiements annualisés, sortie de l'ombre le 9 décembre 2026, 10,5 M$ d'amorçage)",
+    "startups": [
+      {
+        "nom": "Straddle",
+        "site": "straddle.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/straddle-now-processes-4-billion-a-year-in-bank-payments-with-0-lost-to-fraud-302961198.html",
+      "https://coloradobiz.com/broomfield-fintech-straddle-processes-4-billion-payments/",
+      "https://straddle.com/pricing",
+      "https://selectra.info/finance/actualites/marche/virement-instantane-tarif-identique-2025"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/straddle-startup-americaine-paiements-bancaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2301933",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/ecommerce-computer-cash-e-commerce-2301933/"
+    }
   }
 ]
