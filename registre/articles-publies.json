@@ -33736,5 +33736,34 @@
       "auteur": "planet_fox",
       "url": "https://pixabay.com/photos/light-electricity-olympic-stadium-7040188/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "perfect-startup-americaine-videos-shopping-ia",
+    "title": "Perfect : la start-up qui génère une vidéo d'achat pour chaque client",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Perfect (amorçage de 70 M$ mené par Index Ventures, 08/12/2026)",
+    "startups": [
+      {
+        "nom": "Perfect",
+        "site": null
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media",
+      "https://www.pymnts.com/news/artificial-intelligence/2026/ai-shopping-hosts-are-coming-for-the-influencer-economy/",
+      "https://www.inc.com/kamya-marwah/perfect-70m-seed-ai-shopping-video-creator-commerce/91450791"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/perfect-startup-americaine-videos-shopping-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1836071",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/iphone-concert-lights-stage-lights-1836071/"
+    }
   }
 ]
