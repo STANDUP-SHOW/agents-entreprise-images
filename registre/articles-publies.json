@@ -34070,5 +34070,45 @@
       "auteur": "Edar",
       "url": "https://pixabay.com/photos/diary-ipad-write-blog-workplace-968592/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "entreprise-electricite-taches-agent-ia-devis-consuel",
+    "title": "Électricien : quelles tâches confier à un agent IA, du devis à l'attestation Consuel ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une entreprise d'électricité (demandes, documents, coupures, devis, attestations Consuel)",
+    "question": "Quelles tâches une entreprise d'électricité peut-elle confier à un agent IA, du devis à l'attestation Consuel ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.metiers-btp.fr/wp-content/uploads/2026/02/Synthese_Etude-IA-VF.pdf",
+    "solutions_comparees": [
+      "ServiceTitan",
+      "Housecall Pro",
+      "Jobber",
+      "Obat",
+      "Praxedo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.metiers-btp.fr/wp-content/uploads/2026/02/Synthese_Etude-IA-VF.pdf",
+      "https://www.consuel.com/",
+      "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/consuel.html",
+      "https://www.obat.fr/tarifs/",
+      "https://www.praxedo.fr/tarifs/",
+      "https://www.servicetitan.com/pricing",
+      "https://www.housecallpro.com/pricing/",
+      "https://www.getjobber.com/pricing/",
+      "https://zeydo.fr/agents/assistant-electricien",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/entreprise-electricite-taches-agent-ia-devis-consuel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1080586",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/electrician-electric-electricity-1080586/"
+    }
   }
 ]
