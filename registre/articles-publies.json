@@ -33794,5 +33794,35 @@
       "auteur": "sippakorn",
       "url": "https://pixabay.com/photos/wildfire-bushfire-fire-forest-4755030/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "outmarket-startup-americaine-ia-courtiers-assurance",
+    "title": "Outmarket AI : l'IA qui libère les courtiers de la paperasse",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Outmarket AI (série B de 34,5 M$ menée par SignalFire, 300 agences clientes)",
+    "startups": [
+      {
+        "nom": "Outmarket AI",
+        "site": "outmarket.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/09/28/insuretech-outmarket-raises-34-5m-just-months-after-prior-round/",
+      "https://www.insurancejournal.com/news/west/2026/10/01/887081.htm",
+      "https://coverager.com/outmarket-ai-raises-34-5-million/",
+      "https://outmarket.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/outmarket-startup-americaine-ia-courtiers-assurance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4703934",
+      "auteur": "advogadoaguilar",
+      "url": "https://pixabay.com/photos/right-advocacy-lex-attorney-jura-4703934/"
+    }
   }
 ]
