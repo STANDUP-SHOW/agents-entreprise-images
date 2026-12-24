@@ -33662,5 +33662,28 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/lights-keyboard-macro-backlit-1282268/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "meta-muse-network-agents-ia-discutent-entre-eux-entreprises-securite",
+    "title": "Muse Network : les agents IA de Meta discutent désormais entre eux",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Meta lance Muse Network : les agents IA Muse dialoguent entre eux (annonce du 21/12/2026), protections et enjeux pour les entreprises",
+    "sources": [
+      "https://www.techrepublic.com/article/news-meta-muse-network-ai-agents/",
+      "https://www.gearlive.com/news/article/meta-muse-network-ai-agents-talk-to-each-other",
+      "https://www.ecranmobile.fr/actu/i/99144175/muse-network-meta-agents-ia-connectes-france",
+      "https://siecledigital.fr/2026/12/23/meta-lance-muse-network-pour-permettre-aux-assistants-ia-de-communiquer-entre-eux/",
+      "https://theaiinsider.tech/2026/12/23/meta-expands-muse-with-an-ai-agent-network-while-facing-an-antitrust-complaint-in-india/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/meta-muse-network-agents-ia-discutent-entre-eux-entreprises-securite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2295709",
+      "auteur": "Myriams-Fotos",
+      "url": "https://pixabay.com/photos/agenda-appointment-calendar-pen-2295709/"
+    }
   }
 ]
