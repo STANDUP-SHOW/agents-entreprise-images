@@ -33604,5 +33604,41 @@
       "date_annonce": "2026-12-22",
       "source": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/"
     }
+  },
+  {
+    "date": "2026-12-24",
+    "routine": "redacteur-quotidien-1",
+    "slug": "kintai-ligne-financement-250-millions-euros-pollen-street-pme-affacturage",
+    "title": "Kintai obtient 250 millions d'euros pour la trésorerie des PME",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Kintai – ligne de financement senior jusqu'à 250 M€ – Pollen Street Capital",
+    "sources": [
+      "https://cincodias.elpais.com/companias/2026-12-22/la-fintech-espanola-kintai-capta-250-millones-del-fondo-britanico-pollen-street-para-financiar-pymes.html",
+      "https://www.elperiodico.com/es/economia/20261222/fintech-barcelonesa-kintai-cierra-linea-financiacion-250-millones-fondo-britanico-137768652",
+      "https://www.elespanol.com/invertia/mis-finanzas/fondos-de-inversion/20261222/fintech-kintai-cierra-linea-financiacion-senior-millones-euros-pollen-street-capital/1003744504255_0.html",
+      "https://mx.ibtimes.com/kintai-250-million-sme-financing-8472"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kintai-ligne-financement-250-millions-euros-pollen-street-pme-affacturage.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1756279",
+      "auteur": "loufre",
+      "url": "https://pixabay.com/photos/money-money-calculator-calculator-1756279/"
+    },
+    "levee": {
+      "entreprise": "Kintai",
+      "pays": "Espagne",
+      "secteur": "Fintech – financement de trésorerie des PME",
+      "agents_ia": false,
+      "montant": 250000000,
+      "devise": "EUR",
+      "tour": "Ligne de financement senior (dette)",
+      "investisseurs": [
+        "Pollen Street Capital"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://cincodias.elpais.com/companias/2026-12-22/la-fintech-espanola-kintai-capta-250-millones-del-fondo-britanico-pollen-street-para-financiar-pymes.html"
+    }
   }
 ]
