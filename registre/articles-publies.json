@@ -34442,5 +34442,27 @@
       "date_annonce": "2026-12-23",
       "source": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-agents-ia-moitie-recherche-developpement-automatisation-niveau-4",
+    "title": "Anthropic : les agents IA assurent déjà la moitié de sa R&D",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Anthropic – R&D Automation Index (51 % de la R&D au niveau 4 fin novembre) et prévision d'auto-amélioration dès l'été 2027 (FT, 21-22/12/2026)",
+    "sources": [
+      "https://www.technology.org/2026/12/23/anthropic-self-improving-ai-expected-by-summer-2027-internal-estimates/",
+      "https://www.arageek.com/en/anthropic-says-ai-agents-now-handle-about-half-of-its-ai-research-work",
+      "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+      "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-agents-ia-moitie-recherche-developpement-automatisation-niveau-4.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4452178",
+      "auteur": "elliepeek",
+      "url": "https://pixabay.com/photos/scientist-molecular-docking-4452178/"
+    }
   }
 ]
