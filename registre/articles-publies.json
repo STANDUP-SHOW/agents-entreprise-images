@@ -35028,5 +35028,41 @@
       "auteur": "rauschenberger",
       "url": "https://pixabay.com/photos/transport-tractor-vines-treatment-4872443/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "menuiserie-agent-ia-prise-de-cotes-commandes-poses",
+    "title": "Menuiserie : quelles tâches confier à un agent IA, de la prise de cotes à la pose ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : menuiserie, tâches à confier à un agent IA (demandes, fiches de cotes, devis, commandes, confirmations de fabrication, poses)",
+    "question": "Quelles tâches une menuiserie peut-elle confier à un agent IA, de la prise de cotes à la pose ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://kolonell.com/fr/blog/ia-generation-devis-entreprise-menuiserie-rennes-cout-2026",
+    "solutions_comparees": [
+      "Jobber",
+      "Microsoft 365 Copilot",
+      "Obat",
+      "Organilog",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://kolonell.com/fr/blog/ia-generation-devis-entreprise-menuiserie-rennes-cout-2026",
+      "https://www.getjobber.com/pricing/",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing/copilot-studio",
+      "https://www.obat.fr/tarifs",
+      "https://www.organilog.com/",
+      "https://zeydo.fr/agents/assistant-menuisier",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/menuiserie-agent-ia-prise-de-cotes-commandes-poses.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2585807",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-man-labor-work-construction-2585807/"
+    }
   }
 ]
