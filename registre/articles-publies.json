@@ -34374,5 +34374,38 @@
       "date_annonce": "2026-12-22",
       "source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "einride-20-millions-dollars-financement-non-dilutif-contrat-client-camions-autonomes",
+    "title": "Einride obtient 20 millions de dollars adossés à un contrat client",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Einride – financement non dilutif adossé à un contrat client – plus de 20 M$ (22 décembre 2026)",
+    "sources": [
+      "https://www.financialcontent.com/article/gnwcq-2026-12-22-einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract",
+      "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract",
+      "https://evxl.co/2026/11/19/einride-q3-2026-business-update/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/einride-20-millions-dollars-financement-non-dilutif-contrat-client-camions-autonomes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2946821",
+      "auteur": "6734180",
+      "url": "https://pixabay.com/photos/trucker-sunrise-truck-stop-sunset-2946821/"
+    },
+    "levee": {
+      "entreprise": "Einride",
+      "pays": "Suède",
+      "secteur": "Fret électrique et autonome",
+      "agents_ia": false,
+      "montant": 20000000,
+      "devise": "USD",
+      "tour": "Financement non dilutif adossé à un contrat",
+      "investisseurs": null,
+      "date_annonce": "2026-12-22",
+      "source": "https://www.financialcontent.com/article/gnwcq-2026-12-22-einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract"
+    }
   }
 ]
