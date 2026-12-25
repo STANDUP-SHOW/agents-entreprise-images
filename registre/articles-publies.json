@@ -34810,5 +34810,59 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/smartphone-bar-code-contactless-4119516/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-fondateurs-en-serie-2026-12-25",
+    "title": "5 startups américaines lancées par des fondateurs en série à suivre",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : fondateurs en série",
+    "startups": [
+      {
+        "nom": "Freight Company",
+        "site": "freight.company"
+      },
+      {
+        "nom": "Siggy",
+        "site": "siggymd.ai"
+      },
+      {
+        "nom": "Phaze",
+        "site": "phaze.app"
+      },
+      {
+        "nom": "Shackleton AI",
+        "site": "shackleton.ai"
+      },
+      {
+        "nom": "Agentcard",
+        "site": "agentcard.com"
+      }
+    ],
+    "theme": "fondateurs en série",
+    "sources": [
+      "https://www.nber.org/papers/w12592",
+      "https://www.prnewswire.com/news-releases/freight-company-launches-from-stealth-with-20-million-to-let-shippers-effortlessly-expand-their-carrier-networks-302967233.html",
+      "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+      "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/",
+      "https://runtimewire.com/article/nurx-journey-clinical-founders-raise-6m-siggy",
+      "https://www.prnewswire.com/news-releases/phaze-raises-8-75-million-seed-led-by-a16z-to-give-people-and-ai-agents-access-to-computers-302929303.html",
+      "https://thenextweb.com/news/phaze-8-75m-seed-a16z-remote-computers-ai-agents",
+      "https://www.prnewswire.com/news-releases/shackleton-ai-unveils-agentic-operating-system-for-construction-raises-5-million-led-by-battery-ventures-302928375.html",
+      "https://techstartups.com/2026/11/04/shackleton-ai-raises-5m-led-by-battery-ventures-to-automate-construction-projects-with-ai-agents/",
+      "https://agentcard.com/blog/agentcard-raises-8m",
+      "https://www.ycombinator.com/companies/agentcard",
+      "https://agentcard.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-fondateurs-en-serie-2026-12-25.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5110278",
+      "auteur": "emecortes",
+      "url": "https://pixabay.com/photos/flmaker-making-off-descortes-cine-5110278/"
+    }
   }
 ]
