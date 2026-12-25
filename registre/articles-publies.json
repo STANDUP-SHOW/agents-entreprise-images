@@ -34655,5 +34655,35 @@
       "auteur": "jarmoluk",
       "url": "https://pixabay.com/photos/building-professional-employee-2762342/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "siggy-startup-americaine-sante-mentale-suivi-quotidien",
+    "title": "Siggy : un suivi quotidien par IA entre deux rendez-vous chez le psy",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Siggy",
+    "startups": [
+      {
+        "nom": "Siggy",
+        "site": "siggymd.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://news.crunchbase.com/venture/nurx-journey-clinical-founders-raise-mental-health-startup-siggy/",
+      "https://runtimewire.com/article/nurx-journey-clinical-founders-raise-6m-siggy",
+      "https://siggymd.ai",
+      "https://www.info.gouv.fr/actualite/mon-soutien-psy-12-seances-remboursees-par-an"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/siggy-startup-americaine-sante-mentale-suivi-quotidien.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1276639",
+      "auteur": "rudamese",
+      "url": "https://pixabay.com/photos/relax-relaxation-hands-1276639/"
+    }
   }
 ]
