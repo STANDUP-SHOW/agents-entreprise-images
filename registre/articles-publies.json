@@ -34335,5 +34335,44 @@
       "auteur": "xegxef",
       "url": "https://pixabay.com/photos/city-buildings-night-city-lights-5772121/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "oasys-now-leve-3-millions-euros-donnees-hopitaux-confidentialite-patients",
+    "title": "OASYS NOW lève 3 millions d'euros pour ouvrir les données des hôpitaux",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "OASYS NOW – amorçage – 3 M€ (22 décembre 2026)",
+    "sources": [
+      "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+      "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
+      "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-medtech-startup-oasys-now-as-it-reaches-significant-milestone",
+      "https://funding.tech.eu/companies/7C21DAB2-77F5-4759-B59F-1924AE12C82C"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/oasys-now-leve-3-millions-euros-donnees-hopitaux-confidentialite-patients.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2617701",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/stethoscope-medical-health-doctor-2617701/"
+    },
+    "levee": {
+      "entreprise": "OASYS NOW",
+      "pays": "Pays-Bas",
+      "secteur": "Données de santé, IA",
+      "agents_ia": false,
+      "montant": 3000000,
+      "devise": "EUR",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Royalis Investments",
+        "InnovationQuarter Capital",
+        "General Catalyst",
+        "TenNine VC"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
+    }
   }
 ]
