@@ -34507,5 +34507,35 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/computer-computer-keyboard-gaming-1844996/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "freight-company-startup-americaine-fret-sans-courtier",
+    "title": "Freight Company : la startup qui veut sortir le courtier du fret",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Freight Company",
+    "startups": [
+      {
+        "nom": "Freight Company",
+        "site": "freight.company"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/freight-company-launches-from-stealth-with-20-million-to-let-shippers-effortlessly-expand-their-carrier-networks-302967233.html",
+      "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+      "https://www.forwardernews.com/news/2026-12-15-freight-company-raises-20m-seed",
+      "https://www.sennder.com/fr"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/freight-company-startup-americaine-fret-sans-courtier.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2677373",
+      "auteur": "chapay",
+      "url": "https://pixabay.com/photos/truck-freight-transportation-2677373/"
+    }
   }
 ]
