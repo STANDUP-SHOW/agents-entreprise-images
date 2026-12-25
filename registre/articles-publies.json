@@ -34597,5 +34597,34 @@
       "auteur": "Alterfines",
       "url": "https://pixabay.com/photos/medicine-patient-doctor-tension-2361046/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "caffree-startup-americaine-decafeination-enzymatique",
+    "title": "Caffree : la startup qui retire la caféine du café après l'infusion",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Caffree",
+    "startups": [
+      {
+        "nom": "Caffree",
+        "site": "caffree.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://dailycoffeenews.com/2026/12/09/post-brew-decaffeination-startup-caffree-lands-6-million/",
+      "https://finance.yahoo.com/healthcare/articles/cornucopian-capital-announces-6m-series-130000098.html",
+      "https://www.coffein-compagnie.de/en/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/caffree-startup-americaine-decafeination-enzymatique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2714970",
+      "auteur": "cocoparisienne",
+      "url": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/"
+    }
   }
 ]
