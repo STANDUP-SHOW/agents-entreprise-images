@@ -34990,5 +34990,43 @@
       "auteur": "drshohmelian",
       "url": "https://pixabay.com/photos/dentist-dental-office-dentistry-2530983/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "exploitation-agricole-agent-ia-administratif-pac-rentable",
+    "title": "Exploitation agricole : un agent IA pour la PAC et la paperasse est-il rentable ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : exploitation agricole, rentabilité d'un agent IA pour l'administratif (PAC, registre phyto, TVA, MSA)",
+    "question": "Un agent IA pour la PAC et la paperasse d'une exploitation agricole est-il rentable ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.terre-net.fr/barometre-agricole/article/111026/dans-les-exploitations-l-exces-de-paperasse-n-est-pas-un-mythe",
+    "solutions_comparees": [
+      "Farmbrite",
+      "Microsoft 365 Copilot",
+      "Isagri",
+      "Ekylibre",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.terre-net.fr/barometre-agricole/article/111026/dans-les-exploitations-l-exces-de-paperasse-n-est-pas-un-mythe",
+      "https://reussir.fr/un-tiers-des-agriculteurs-europeens-consacre-plus-de-6-jours-par-aux-taches-administratives-liees",
+      "https://www.farmbrite.com/pricing",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing/copilot-studio",
+      "https://www.isagri.fr/",
+      "https://ekylibre.com/",
+      "https://zeydo.fr/agents/secretaire-comptable-exploitation-agricole",
+      "https://zeydo.fr/agents/responsable-vente-directe-exploitation-agricole",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/exploitation-agricole-agent-ia-administratif-pac-rentable.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4872443",
+      "auteur": "rauschenberger",
+      "url": "https://pixabay.com/photos/transport-tractor-vines-treatment-4872443/"
+    }
   }
 ]
