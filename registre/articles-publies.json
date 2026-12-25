@@ -34567,5 +34567,35 @@
       "auteur": "Solarimo",
       "url": "https://pixabay.com/photos/solar-solar-energy-solar-power-4824604/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "smirk-health-startup-americaine-assurance-sante-portable",
+    "title": "Smirk Health : une couverture santé qui suit le travailleur",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Smirk Health",
+    "startups": [
+      {
+        "nom": "Smirk Health",
+        "site": "smirkhealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/smirk-health-raises-12-million-to-bring-affordable-mobile-health-benefits-to-americas-workforce-302967522.html",
+      "https://hitconsultant.net/2026/12/15/smirk-health-raises-12-million-bring-affordable-mobile-health-benefits-americas-workforce/",
+      "https://help.doordash.com/en-us/dashers/article/smirk-health-pilot",
+      "https://code.travail.gouv.fr/fiche-service-public/un-salarie-peut-il-garder-la-complementaire-sante-mutuelle-employeur-a-la-fin-de-son-contrat"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/smirk-health-startup-americaine-assurance-sante-portable.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2361046",
+      "auteur": "Alterfines",
+      "url": "https://pixabay.com/photos/medicine-patient-doctor-tension-2361046/"
+    }
   }
 ]
