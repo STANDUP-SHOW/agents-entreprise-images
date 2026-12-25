@@ -34949,5 +34949,46 @@
       "auteur": "Brett_Hondow",
       "url": "https://pixabay.com/photos/stamp-rubber-stamp-stamped-ink-1415724/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cabinet-dentaire-agent-ia-devis-rendez-vous-donnees-sante-rgpd",
+    "title": "Cabinet dentaire : confier devis et agenda à un agent IA, quels risques pour les données ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : cabinet dentaire, agent IA pour devis, ententes et agenda, données de santé (RGPD, HDS)",
+    "question": "Un cabinet dentaire peut-il confier devis, ententes préalables et agenda à un agent IA sans risque pour les données de santé ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.ordre-chirurgiens-dentistes.fr/wp-content/uploads/2026/01/ONCD-LA-LETTRE-227.pdf",
+    "solutions_comparees": [
+      "Weave",
+      "Pearl",
+      "Vocalyse",
+      "Allisone",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.ordre-chirurgiens-dentistes.fr/wp-content/uploads/2026/01/ONCD-LA-LETTRE-227.pdf",
+      "https://dentanorme.fr/guides/obligations/obligations-rgpd-chirurgien-dentiste",
+      "https://vocalyse.ai/secretariat-ia-cabinet-dentaire",
+      "https://www.getweave.com/dental/",
+      "https://www.getweave.com/pricing/",
+      "https://www.hellopearl.com/",
+      "https://www.hellopearl.com/about",
+      "https://www.allisone.ai/",
+      "https://zeydo.fr/agents/assistant-cabinet-dentaire",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-dentaire-agent-ia-devis-rendez-vous-donnees-sante-rgpd.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2530983",
+      "auteur": "drshohmelian",
+      "url": "https://pixabay.com/photos/dentist-dental-office-dentistry-2530983/"
+    }
   }
 ]
