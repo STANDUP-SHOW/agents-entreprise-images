@@ -34685,5 +34685,35 @@
       "auteur": "rudamese",
       "url": "https://pixabay.com/photos/relax-relaxation-hands-1276639/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "journify-startup-americaine-donnees-publicitaires",
+    "title": "Journify : la startup qui nourrit les algorithmes publicitaires",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Journify",
+    "startups": [
+      {
+        "nom": "Journify",
+        "site": "journify.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://technologywire.com/newsroom/journify-raises-12m-series-a-amid-5x-growth",
+      "https://www.wamda.com/2026/11/journify-raises-12-million-fourfold-valuation-increase",
+      "https://www.fwdstart.me/p/journify-raises-12m-to-take-its-advertising-data-platform-into-the-us-and-europe",
+      "https://www.addingwell.com/fr"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/journify-startup-americaine-donnees-publicitaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2606963",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/analytics-charts-graphs-traffic-2606963/"
+    }
   }
 ]
