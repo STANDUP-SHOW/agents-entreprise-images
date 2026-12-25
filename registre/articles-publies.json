@@ -34464,5 +34464,27 @@
       "auteur": "elliepeek",
       "url": "https://pixabay.com/photos/scientist-molecular-docking-4452178/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "oviva-rachete-hellobetter-sante-mentale-therapies-numeriques-diga",
+    "title": "Oviva rachète HelloBetter pour soigner aussi la santé mentale",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Oviva (Zurich) signe le rachat de HelloBetter (thérapies numériques en santé mentale), finalisation T1 2027 (23/12/2026)",
+    "sources": [
+      "https://www.startupticker.ch/en/news/oviva-acquires-hellobetter-and-expands-into-mental-health-care",
+      "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/",
+      "https://deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter",
+      "https://dealroom.co/news/184297-oviva-buys-hellobetter-to-add-mental-healthcare-to-its-platform/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/oviva-rachete-hellobetter-sante-mentale-therapies-numeriques-diga.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9495622",
+      "auteur": "u_g8tle90mi3",
+      "url": "https://pixabay.com/photos/%EC%88%8F%ED%8F%BC%EB%A7%88%EC%BC%80%ED%8C%85-%EC%88%8F%ED%8F%BC%EC%B2%B4%ED%97%98%EB%8B%A8-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%A6%BD-9495622/"
+    }
   }
 ]
