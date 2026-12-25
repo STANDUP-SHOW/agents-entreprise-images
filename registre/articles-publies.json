@@ -34626,5 +34626,34 @@
       "auteur": "cocoparisienne",
       "url": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "shackleton-ai-startup-americaine-agents-ia-construction",
+    "title": "Shackleton AI : des agents IA pour la paperasse des chantiers",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Shackleton AI",
+    "startups": [
+      {
+        "nom": "Shackleton AI",
+        "site": "shackleton.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/shackleton-ai-unveils-agentic-operating-system-for-construction-raises-5-million-led-by-battery-ventures-302928375.html",
+      "https://techstartups.com/2026/11/04/shackleton-ai-raises-5m-led-by-battery-ventures-to-automate-construction-projects-with-ai-agents/",
+      "https://www.finalcad.com/fr"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/shackleton-ai-startup-americaine-agents-ia-construction.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762342",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/building-professional-employee-2762342/"
+    }
   }
 ]
