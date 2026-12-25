@@ -34747,5 +34747,35 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/laptop-hands-gadgets-iphone-apple-1842297/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "phaze-startup-americaine-postes-de-travail-distants",
+    "title": "Phaze : la startup qui prête des ordinateurs aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Phaze",
+    "startups": [
+      {
+        "nom": "Phaze",
+        "site": "phaze.app"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/phaze-raises-8-75-million-seed-led-by-a16z-to-give-people-and-ai-agents-access-to-computers-302929303.html",
+      "https://thenextweb.com/news/phaze-8-75m-seed-a16z-remote-computers-ai-agents",
+      "https://www.unite.ai/phaze-8-75m-seed-a16z-ai-agent-remote-access/",
+      "https://shadow.tech"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/phaze-startup-americaine-postes-de-travail-distants.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4393369",
+      "auteur": "Bru-nO",
+      "url": "https://pixabay.com/photos/fiber-optic-light-waveguide-4393369/"
+    }
   }
 ]
