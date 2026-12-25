@@ -34313,5 +34313,27 @@
       "auteur": "Jackelberry",
       "url": "https://pixabay.com/photos/us-capitol-government-washington-dc-477987/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "nintendo-prend-controle-pux-reconnaissance-image-osaka-panasonic",
+    "title": "Nintendo prend le contrôle de PUX, spécialiste japonais de la vision",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Nintendo – passe de 49,22 % à 70 % du capital de PUX (accord du 24 décembre 2026)",
+    "sources": [
+      "https://www.unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux/",
+      "https://www.gametrader.sg/blog/nintendo-pux-stake-70-percent-subsidiary-1-april-2027/",
+      "https://www.nintendolife.com/news/2013/09/nintendo_acquires_27_percent_of_panasonicrs_pux_technology_which_includes_voice_recognition",
+      "https://www.siliconera.com/nintendo-acquires-stake-panasonics-pux-new-software-engine/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nintendo-prend-controle-pux-reconnaissance-image-osaka-panasonic.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5772121",
+      "auteur": "xegxef",
+      "url": "https://pixabay.com/photos/city-buildings-night-city-lights-5772121/"
+    }
   }
 ]
