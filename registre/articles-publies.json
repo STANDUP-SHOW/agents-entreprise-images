@@ -34486,5 +34486,26 @@
       "auteur": "u_g8tle90mi3",
       "url": "https://pixabay.com/photos/%EC%88%8F%ED%8F%BC%EB%A7%88%EC%BC%80%ED%8C%85-%EC%88%8F%ED%8F%BC%EC%B2%B4%ED%97%98%EB%8B%A8-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%A6%BD-9495622/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "fortytwo-laser-blue-essaim-modeles-agents-code-economie-jetons",
+    "title": "Fortytwo lance Laser Blue, un essaim de modèles pour agents de code",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Fortytwo lance Laser Blue, modèle en essaim sur DeepSeek V4.1 Flash pour agents de code (23/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+      "https://www.techtimes.com/articles/332966/20261224/fortytwo-laser-blue-ai-launch-claims-gpu-coding-lead-five-tries-top-rivals-one.htm",
+      "https://tbreak.com/fortytwo-laser-blue-ai-coding-model/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fortytwo-laser-blue-essaim-modeles-agents-code-economie-jetons.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1844996",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/computer-computer-keyboard-gaming-1844996/"
+    }
   }
 ]
