@@ -34864,5 +34864,46 @@
       "auteur": "emecortes",
       "url": "https://pixabay.com/photos/flmaker-making-off-descortes-cine-5110278/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "securite-privee-agent-ia-taches-planning-vacations-devis",
+    "title": "Sécurité privée : quelles tâches confier à un agent IA, du planning aux devis ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA dans une entreprise de sécurité privée (planning, cartes CNAPS, devis)",
+    "question": "Quelles tâches une entreprise de sécurité privée peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.legalnest.fr/metiers/services-aux-entreprises/comparatif-des-logiciels-pour-entreprises-de-securite-privee",
+    "solutions_comparees": [
+      "Belfry",
+      "Microsoft Copilot Studio",
+      "Hector Solution",
+      "Skello",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.legalnest.fr/metiers/services-aux-entreprises/comparatif-des-logiciels-pour-entreprises-de-securite-privee",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.actuia.com/actualite/40-des-tpe-pme-utilisent-lia-mais-19-seulement-la-paient/",
+      "https://www.belfrysoftware.com/",
+      "https://www.belfrysoftware.com/ai-assistant",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing/copilot-studio",
+      "https://hector-solution.fr",
+      "https://www.hector-solution.fr/tarifs",
+      "https://www.skello.io/tarifs",
+      "https://zeydo.fr/agents/assistant-exploitation-securite-privee",
+      "https://zeydo.fr/agents/charge-affaires-securite-privee-chiffrage",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/securite-privee-agent-ia-taches-planning-vacations-devis.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4277525",
+      "auteur": "FlitsArt",
+      "url": "https://pixabay.com/photos/camera-security-ceiling-4277525/"
+    }
   }
 ]
