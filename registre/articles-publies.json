@@ -34537,5 +34537,35 @@
       "auteur": "chapay",
       "url": "https://pixabay.com/photos/truck-freight-transportation-2677373/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "active-surfaces-startup-americaine-solaire-ultraleger",
+    "title": "Active Surfaces : le solaire ultraléger pour les toits trop fragiles",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Active Surfaces",
+    "startups": [
+      {
+        "nom": "Active Surfaces",
+        "site": "activesurfaces.xyz"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/active-surfaces-raises-8-million-to-put-more-solar-in-more-places-302954341.html",
+      "https://news.mit.edu/2026/active-surfaces-aims-to-install-peel-and-stick-solar-panels-everywhere-0324",
+      "https://www.vcnewsdaily.com/active-surfaces/venture-capital-funding/bxsrlfdjsr",
+      "https://www.heliatek.com/en/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/active-surfaces-startup-americaine-solaire-ultraleger.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4824604",
+      "auteur": "Solarimo",
+      "url": "https://pixabay.com/photos/solar-solar-energy-solar-power-4824604/"
+    }
   }
 ]
