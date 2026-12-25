@@ -34407,5 +34407,40 @@
       "date_annonce": "2026-12-22",
       "source": "https://www.financialcontent.com/article/gnwcq-2026-12-22-einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-1",
+    "slug": "qilimanjaro-quantum-tech-4-5-millions-euros-catalogne-avancsa-quantique",
+    "title": "Qilimanjaro : la Catalogne convertit 4,5 millions d'euros en capital",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Qilimanjaro Quantum Tech – conversion d'un prêt participatif de 4,5 M€ en capital par Avançsa (23 décembre 2026)",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+      "https://n24.com.tr/en/technology/qilimanjaro-quantum-tech-secures-45m-catalan-state-equity-deal-312",
+      "https://startupcorners.com/digest/funding-digest-2026-12-24"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/qilimanjaro-quantum-tech-4-5-millions-euros-catalogne-avancsa-quantique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "427997",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/cathedral-sagrada-familia-barcelona-427997/"
+    },
+    "levee": {
+      "entreprise": "Qilimanjaro Quantum Tech",
+      "pays": "Espagne",
+      "secteur": "Informatique quantique",
+      "agents_ia": false,
+      "montant": 4500000,
+      "devise": "EUR",
+      "tour": "Conversion de prêt participatif en capital",
+      "investisseurs": [
+        "Avançsa (Generalitat de Catalogne)"
+      ],
+      "date_annonce": "2026-12-23",
+      "source": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/"
+    }
   }
 ]
