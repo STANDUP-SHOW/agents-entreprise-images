@@ -34715,5 +34715,37 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/analytics-charts-graphs-traffic-2606963/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "agentcard-startup-americaine-paiement-agents-ia",
+    "title": "Agentcard : la startup qui donne une carte bancaire aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Agentcard",
+    "startups": [
+      {
+        "nom": "Agentcard",
+        "site": "agentcard.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://agentcard.com/blog/agentcard-raises-8m",
+      "https://fintech.global/2026/11/13/agentcard-secures-8m-to-let-ai-agents-shop-online/",
+      "https://www.ycombinator.com/companies/agentcard",
+      "https://agentcard.com/pricing",
+      "https://runtimewire.com/article/yc-backed-agentcard-launches-rewards-for-purchases-made-by-ai-agents",
+      "https://kulturegeek.fr/news-358674/revolut-visa-realise-premier-paiement-ia-france"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agentcard-startup-americaine-paiement-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1842297",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/laptop-hands-gadgets-iphone-apple-1842297/"
+    }
   }
 ]
