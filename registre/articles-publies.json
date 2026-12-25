@@ -34777,5 +34777,38 @@
       "auteur": "Bru-nO",
       "url": "https://pixabay.com/photos/fiber-optic-light-waveguide-4393369/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-agentcard-paiement-agents-ia",
+    "title": "Business model d'Agentcard : trois façons de facturer les agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Agentcard",
+    "startups": [
+      {
+        "nom": "Agentcard",
+        "site": "agentcard.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://agentcard.com/pricing",
+      "https://agentcard.com/blog/agentcard-raises-8m",
+      "https://fintech.global/2026/11/13/agentcard-secures-8m-to-let-ai-agents-shop-online/",
+      "https://www.ycombinator.com/companies/agentcard",
+      "https://agentcard.com/about",
+      "https://runtimewire.com/article/yc-backed-agentcard-launches-rewards-for-purchases-made-by-ai-agents",
+      "https://kulturegeek.fr/news-358674/revolut-visa-realise-premier-paiement-ia-france"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-agentcard-paiement-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4119516",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/smartphone-bar-code-contactless-4119516/"
+    }
   }
 ]
