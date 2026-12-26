@@ -35108,5 +35108,26 @@
       "auteur": "AJEL",
       "url": "https://pixabay.com/photos/jurisdiction-lady-justice-justice-677940/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sakana-ai-selectionnee-nedo-ia-physique-robots-agents",
+    "title": "Sakana AI choisie par le Japon pour développer une IA physique",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Sakana AI – sélection par la NEDO pour le projet de modèles d'IA physique (exercices 2026-2028, appel plafonné à 22 Md¥) – 25/12/2026",
+    "sources": [
+      "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/",
+      "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+      "https://www.techedt.com/japan-selects-sakana-ai-to-develop-models-for-physical-ai"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sakana-ai-selectionnee-nedo-ia-physique-robots-agents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3863851",
+      "auteur": "norm123miller",
+      "url": "https://pixabay.com/photos/engineering-robotics-mechanical-3863851/"
+    }
   }
 ]
