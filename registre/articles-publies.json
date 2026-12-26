@@ -35397,5 +35397,35 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/online-shopping-ecommerce-buy-2300665/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kindo-startup-americaine-gestion-agents-ia",
+    "title": "Kindo : la startup de Los Angeles qui tient la bride aux agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kindo",
+    "startups": [
+      {
+        "nom": "Kindo",
+        "site": "kindo.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/kindo-secures-57-6-million-to-expand-enterprise-control-over-ai-agent-actions-and-reduce-costs-302937058.html",
+      "https://startupsraised.com/news/kindo-raises-series-b",
+      "https://ventureburn.com/kindo-raises-30-million-enterprise-ai-control/",
+      "https://siliconangle.com/?p=663691"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kindo-startup-americaine-gestion-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2402637",
+      "auteur": "bsdrouin",
+      "url": "https://pixabay.com/photos/network-server-system-2402637/"
+    }
   }
 ]
