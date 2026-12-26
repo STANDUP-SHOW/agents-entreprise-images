@@ -35086,5 +35086,27 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/coding-business-working-macbook-699318/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "tribunal-amsterdam-interdit-vente-lunettes-meta-ia-pays-bas",
+    "title": "Lunettes Meta : la justice néerlandaise interdit leur vente",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Tribunal d'Amsterdam – référé interdisant la vente des lunettes IA de Meta aux Pays-Bas et le traitement des images pour l'IA – 24/12/2026",
+    "sources": [
+      "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "https://offlimits.nl/nieuws/rechter-verbiedt-verkoop-gluurbril-meta-in-nederland",
+      "https://aiinsider.nl/nieuws/rechter-verbiedt-verkoop-van-meta-bril-in-nederland/",
+      "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tribunal-amsterdam-interdit-vente-lunettes-meta-ia-pays-bas.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "677940",
+      "auteur": "AJEL",
+      "url": "https://pixabay.com/photos/jurisdiction-lady-justice-justice-677940/"
+    }
   }
 ]
