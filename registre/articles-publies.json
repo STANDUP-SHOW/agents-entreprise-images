@@ -35170,5 +35170,40 @@
       "date_annonce": "2026-12-24",
       "source": "https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "foundry-robotics-40-millions-dollars-dette-erebor-usine-autonome",
+    "title": "Foundry Robotics obtient 40 millions de dollars de dette d'Erebor",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Foundry Robotics – financement par dette – 40 M$ (Erebor Bank) – 23/12/2026",
+    "sources": [
+      "https://www.morningstar.com/news/business-wire/20261223127802/foundry-robotics-secures-40-million-from-erebor-bank-for-its-autonomous-factory",
+      "https://theaiinsider.tech/2026/12/24/foundry-robotics-secures-40m-in-debt-financing-to-expand-autonomous-factory/",
+      "https://infotechlead.com/tech/vc-funding-deals-elephantech-atomberg-innovation-foundry-robotics-100457"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/foundry-robotics-40-millions-dollars-dette-erebor-usine-autonome.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9370143",
+      "auteur": "TheOtherKev",
+      "url": "https://pixabay.com/photos/welding-sparks-engineering-working-9370143/"
+    },
+    "levee": {
+      "entreprise": "Foundry Robotics",
+      "pays": "États-Unis",
+      "secteur": "Fabrication sous-traitée par robots IA (usine autonome)",
+      "agents_ia": false,
+      "montant": 40000000,
+      "devise": "USD",
+      "tour": "Dette",
+      "investisseurs": [
+        "Erebor Bank"
+      ],
+      "date_annonce": "2026-12-23",
+      "source": "https://www.morningstar.com/news/business-wire/20261223127802/foundry-robotics-secures-40-million-from-erebor-bank-for-its-autonomous-factory"
+    }
   }
 ]
