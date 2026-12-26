@@ -35457,5 +35457,37 @@
       "auteur": "rc-respect",
       "url": "https://pixabay.com/photos/doctor-drug-therapist-treatment-5634847/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "pinkdx-startup-americaine-depistage-cancer-endometre",
+    "title": "PinkDx : la startup qui veut éviter des biopsies grâce à un écouvillon",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup PinkDx",
+    "startups": [
+      {
+        "nom": "PinkDx",
+        "site": "pinkdx.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html",
+      "https://www.femtechworld.co.uk/news/cancer/pinkdx-secures-us45-million-in-series-b-financing/",
+      "https://www.prnewswire.com/news-releases/pinkdx-announces-second-close-of-upsized-series-a-financing-with-new-investors-blue-venture-fund-sandbox-clinical-ventures-and-bevc-302358490.html",
+      "https://coverager.com/pinkdx-raises-5-million/",
+      "https://www.cbinsights.com/company/pinkdx",
+      "https://startupsraised.com/news/pinkdx-raises-series-b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/pinkdx-startup-americaine-depistage-cancer-endometre.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4944422",
+      "auteur": "AhmadArdity",
+      "url": "https://pixabay.com/photos/sample-lab-laboratory-scientist-4944422/"
+    }
   }
 ]
