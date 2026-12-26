@@ -35581,5 +35581,53 @@
       "auteur": "lawrence_monk",
       "url": "https://pixabay.com/photos/code-website-html-web-development-647012/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-securiser-agents-ia-2026-12-26",
+    "title": "5 startups américaines qui sécurisent les agents d'IA en entreprise",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "5 startups américaines qui sécurisent les agents d'IA en entreprise",
+    "startups": [
+      {
+        "nom": "Runlayer",
+        "site": "runlayer.com"
+      },
+      {
+        "nom": "Kindo",
+        "site": "kindo.ai"
+      },
+      {
+        "nom": "Formal",
+        "site": "formal.ai"
+      },
+      {
+        "nom": "Helix",
+        "site": "helix.id"
+      },
+      {
+        "nom": "Doppel",
+        "site": "doppel.com"
+      }
+    ],
+    "theme": "sécurité des agents d'IA en entreprise",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+      "https://www.prnewswire.com/news-releases/kindo-secures-57-6-million-to-expand-enterprise-control-over-ai-agent-actions-and-reduce-costs-302937058.html",
+      "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+      "https://www.prnewswire.com/news-releases/helix-secures-6-2-million-in-pre-seed-capital-and-launches-voice-based-human-verification-for-the-ai-era-302936742.html",
+      "https://techcrunch.com/2026/11/11/siri-co-founder-backs-helix-for-its-voice-id-tech/",
+      "https://www.prnewswire.com/news-releases/doppel-raises-150m-series-d-at-1-25b-valuation-to-meet-demand-for-agentic-social-engineering-defense-302967428.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-securiser-agents-ia-2026-12-26.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7267534",
+      "auteur": "WebTechExperts",
+      "url": "https://pixabay.com/photos/cctv-security-camera-camera-7267534/"
+    }
   }
 ]
