@@ -35064,5 +35064,27 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-man-labor-work-construction-2585807/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "factory-rachete-composite-agents-ia-navigateur-droids",
+    "title": "Factory rachète Composite pour que ses agents IA sortent du code",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Factory – rachat de Composite (agent de navigateur, Charlie Deane) – montant non divulgué – 23/12/2026",
+    "sources": [
+      "https://factory.ai/news/composite",
+      "https://www.unite.ai/factory-buys-composite-to-extend-droid-agents-beyond-codebases/",
+      "https://superpowerdaily.com/posts/factory-buys-browser-automation-startup-composite-to-strengthen-ai-bug-fixing",
+      "https://i10x.ai/news/factory-acquires-composite-droid-coding-agents-browser-computer-use"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/factory-rachete-composite-agents-ia-navigateur-droids.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "699318",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/coding-business-working-macbook-699318/"
+    }
   }
 ]
