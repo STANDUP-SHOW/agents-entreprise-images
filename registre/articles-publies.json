@@ -35549,5 +35549,37 @@
       "auteur": "Engin_Akyurt",
       "url": "https://pixabay.com/photos/woman-telephone-talk-contact-3750874/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-litellm-passerelle-ia-open-source",
+    "title": "Business model de LiteLLM : 25 M$ d'ARR sans facturer un seul jeton",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model LiteLLM",
+    "startups": [
+      {
+        "nom": "LiteLLM",
+        "site": "litellm.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+      "https://www.litellm.ai/pricing",
+      "https://www.litellm.ai/enterprise",
+      "https://www.ycombinator.com/companies/litellm",
+      "https://aiweekly.co/alerts/litellm-raises-247m-led-by-kleiner-perkins-tops-25m-arr",
+      "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-litellm-passerelle-ia-open-source.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "647012",
+      "auteur": "lawrence_monk",
+      "url": "https://pixabay.com/photos/code-website-html-web-development-647012/"
+    }
   }
 ]
