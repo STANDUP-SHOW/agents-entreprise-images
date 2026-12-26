@@ -35129,5 +35129,46 @@
       "auteur": "norm123miller",
       "url": "https://pixabay.com/photos/engineering-robotics-mechanical-3863851/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "elephantech-leve-11-milliards-yens-serie-f-serveurs-ia",
+    "title": "Elephantech lève 11 milliards de yens pour les serveurs d'IA",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Elephantech – série F (second closing ≈ 7 Md¥ mené par Globis) – total ≈ 11 Md¥ (≈ 68 M$) – 24/12/2026",
+    "sources": [
+      "https://www.unite.ai/globis-leads-7b-second-close-in-elephantechs-11b-series-f/",
+      "https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972",
+      "https://ventureburn.com/elephantech-raises-68-million-to-power-next-gen-ai-servers/",
+      "https://en.sedaily.com/news/2026/12/24/sk-square-invests-in-japans-elephantech-in-series-f-round"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/elephantech-leve-11-milliards-yens-serie-f-serveurs-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4491980",
+      "auteur": "papazachariasa",
+      "url": "https://pixabay.com/photos/computer-green-technology-chip-4491980/"
+    },
+    "levee": {
+      "entreprise": "Elephantech",
+      "pays": "Japon",
+      "secteur": "Équipements et matériaux pour serveurs d'IA (circuits imprimés)",
+      "agents_ia": false,
+      "montant": 11000000000,
+      "devise": "JPY",
+      "tour": "Série F",
+      "investisseurs": [
+        "Globis Capital Partners",
+        "Mitsubishi Electric",
+        "ANRI",
+        "Coral Capital",
+        "TGC Square (SK Square)",
+        "Saga-Cerulean Capital"
+      ],
+      "date_annonce": "2026-12-24",
+      "source": "https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972"
+    }
   }
 ]
