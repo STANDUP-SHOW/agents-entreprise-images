@@ -35336,5 +35336,36 @@
       "auteur": "Wojtech",
       "url": "https://pixabay.com/photos/work-computer-laptop-writing-3758275/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "runlayer-startup-americaine-controle-agents-ia",
+    "title": "Runlayer : la startup new-yorkaise qui encadre les agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Runlayer",
+    "startups": [
+      {
+        "nom": "Runlayer",
+        "site": "runlayer.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html",
+      "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+      "https://techcrunch.com/2025/11/17/mcp-ai-agent-security-startup-runlayer-launches-with-8-unicorns-11m-from-khoslas-keith-rabois-and-felicis",
+      "https://fortune.com/2026/06/24/exclusive-vinod-khosla-felicis-runlayer-nanit-30-million-enterprise-ai/",
+      "https://startupsraised.com/news/runlayer-raises-series-b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/runlayer-startup-americaine-controle-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1867569",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/new-york-sea-city-skyline-1867569/"
+    }
   }
 ]
