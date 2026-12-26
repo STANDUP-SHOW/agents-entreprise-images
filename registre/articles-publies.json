@@ -35668,5 +35668,45 @@
       "auteur": "pixel73",
       "url": "https://pixabay.com/photos/hard-drive-technology-computer-1680238/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "couvreur-agent-ia-taches-fuites-meteo-planning-devis",
+    "title": "Couvreur : un agent IA peut-il gérer fuites, météo, planning et relances de devis ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour une entreprise de couverture (fuites, météo, planning, devis)",
+    "question": "Quelles tâches d'une entreprise de couverture confier à un agent IA : fuites, météo, planning, relances de devis ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.capeb.fr/actualites/rencontres-des-metiers-du-batiment-by-capeb-2026-le-village-innovation-les-artisans-choisissent-les-solutions-qui-transformeront-leur-metier-demain (22/06/2026, artisans évaluant des solutions IA) ; https://www.capeb.fr/actualites/oppntp-comment-sont-definies-les-intemperies-et-quels-sont-les-criteres-dun-arret-de-chantier-btp (06/01/2026)",
+    "solutions_comparees": [
+      "Roofr",
+      "JobNimbus",
+      "Obat",
+      "Tolteck",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.capeb.fr/actualites/oppntp-comment-sont-definies-les-intemperies-et-quels-sont-les-criteres-dun-arret-de-chantier-btp",
+      "https://www.capeb.fr/actualites/rencontres-des-metiers-du-batiment-by-capeb-2026-le-village-innovation-les-artisans-choisissent-les-solutions-qui-transformeront-leur-metier-demain",
+      "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-l5424-9-du-code-du-travail-intemperies.pdf",
+      "https://roofr.com/pricing",
+      "https://roofr.com/ai-receptionist",
+      "https://www.jobnimbus.com/pricing",
+      "https://www.obat.fr/tarifs",
+      "https://www.tolteck.com/tarifs",
+      "https://zeydo.fr/agents/assistant-couvreur",
+      "https://zeydo.fr/agents/agent-sav-artisan",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/couvreur-agent-ia-taches-fuites-meteo-planning-devis.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "79171",
+      "auteur": "7854",
+      "url": "https://pixabay.com/photos/roof-house-chimney-roof-panels-79171/"
+    }
   }
 ]
