@@ -35427,5 +35427,35 @@
       "auteur": "bsdrouin",
       "url": "https://pixabay.com/photos/network-server-system-2402637/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nanopath-startup-americaine-diagnostic-sante-femmes",
+    "title": "Nanopath : la startup de Cambridge qui teste la vaginite en 15 minutes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nanopath",
+    "startups": [
+      {
+        "nom": "Nanopath",
+        "site": "nanopath.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/nanopath-announces-25-million-series-b-financing-to-advance-molecular-testing-for-womens-health-302934485.html",
+      "https://femtechinsider.com/nanopath-secures-25m-series-b-to-scale-rapid-vaginal-diagnostics/",
+      "https://startupsraised.com/news/nanopath-raises-series-b",
+      "https://femtechinsider.com/nanopath-series-a/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nanopath-startup-americaine-diagnostic-sante-femmes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5634847",
+      "auteur": "rc-respect",
+      "url": "https://pixabay.com/photos/doctor-drug-therapist-treatment-5634847/"
+    }
   }
 ]
