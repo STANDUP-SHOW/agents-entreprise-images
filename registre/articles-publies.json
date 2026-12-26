@@ -35263,5 +35263,27 @@
       "auteur": "blickpixel",
       "url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564771/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "devin-cognition-application-iphone-ipad-agent-code-mobile",
+    "title": "Devin sur iPhone : Cognition met son agent de code dans la poche",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Cognition – lancement de l'application Devin pour iPhone et iPad (App Store) – 22/12/2026",
+    "sources": [
+      "https://www.techrepublic.com/article/news-devin-ai-coding-app-iphone-ipad/",
+      "https://theaiinsider.tech/2026/12/24/cognition-brings-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "https://mlq.ai/news/cognition-puts-its-devin-coding-agent-on-iphone-and-ipad/",
+      "https://opentools.ai/news/cognition-devin-ai-coding-agent-iphone-ipad-app-pricing-requirements"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/devin-cognition-application-iphone-ipad-agent-code-mobile.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2603663",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/people-man-bag-cap-hat-clothing-2603663/"
+    }
   }
 ]
