@@ -35629,5 +35629,44 @@
       "auteur": "WebTechExperts",
       "url": "https://pixabay.com/photos/cctv-security-camera-camera-7267534/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "sauvegarde-ia-locale-pme-modeles-memoire-agents",
+    "title": "IA installée au bureau : comment sauvegarder modèles, mémoire et réglages des agents ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : sauvegarder une IA installée en local (modèles, mémoire, réglages, journal)",
+    "question": "Comment sauvegarder une IA installée dans les locaux d'une PME : modèles, mémoire et réglages des agents ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.clubic.com/actualite-594502-sauvegarde-3-2-1-1-0-la-nouvelle-norme-que-votre-pme-doit-connaitre.html (17/01/2026, baromètre France Num : 52 % des TPE-PME craignent la perte de données) ; https://docs.ollama.com/faq (question « Where are models stored? »)",
+    "solutions_comparees": [
+      "Ollama",
+      "Veeam Backup & Replication Community Edition",
+      "OVHcloud Object Storage",
+      "Atempo Tina/Lina",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.clubic.com/actualite-594502-sauvegarde-3-2-1-1-0-la-nouvelle-norme-que-votre-pme-doit-connaitre.html",
+      "https://www.cnil.fr/fr/securite-sauvegarder",
+      "https://cyber.gouv.fr/publications/fondamentaux-de-la-sauvegarde-des-systemes-dinformation",
+      "https://docs.ollama.com/faq",
+      "https://www.veeam.com/products/free/backup-recovery.html",
+      "https://www.ovhcloud.com/fr/public-cloud/object-storage/",
+      "https://www.atempo.com/fr/",
+      "https://zeydo.fr/box",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/agents/administrateur-systemes-et-reseaux"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sauvegarde-ia-locale-pme-modeles-memoire-agents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1680238",
+      "auteur": "pixel73",
+      "url": "https://pixabay.com/photos/hard-drive-technology-computer-1680238/"
+    }
   }
 ]
