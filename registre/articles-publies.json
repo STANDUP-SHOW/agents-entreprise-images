@@ -35489,5 +35489,35 @@
       "auteur": "AhmadArdity",
       "url": "https://pixabay.com/photos/sample-lab-laboratory-scientist-4944422/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "icarus-startup-americaine-drones-solaires-stratosphere",
+    "title": "Icarus : la startup qui fait voler des drones solaires à près de 20 km",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Icarus",
+    "startups": [
+      {
+        "nom": "Icarus",
+        "site": "icarus.one"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://autonomousfuture.co/news/y-combinator-icarus-raises-usd-25-million-to-build-modern-day-u2-spy-plane-runs-on-solar",
+      "https://dealroom.co/news/176475-icarus-raises-25m-for-solar-powered-modern-day-u-2-spy-drone/",
+      "https://henryicarus.substack.com/p/icarus-has-raised-25m",
+      "https://startupsraised.com/news/icarus-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/icarus-startup-americaine-drones-solaires-stratosphere.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1480294",
+      "auteur": "pgottschalk",
+      "url": "https://pixabay.com/photos/glider-glide-approach-thermal-1480294/"
+    }
   }
 ]
