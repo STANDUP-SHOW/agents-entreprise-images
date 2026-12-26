@@ -35708,5 +35708,44 @@
       "auteur": "7854",
       "url": "https://pixabay.com/photos/roof-house-chimney-roof-panels-79171/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "domaine-viticole-agent-ia-drm-registre-cave-logiciels-viticoles",
+    "title": "Domaine viticole : comment relier un agent IA à la DRM et aux logiciels du chai ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : relier un agent IA au registre de cave, à la DRM et aux ventes d'un domaine viticole",
+    "question": "Comment un domaine viticole peut-il relier un agent IA à la DRM, au registre de cave et à ses logiciels viticoles ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://www.reussir.fr/vigne/le-congres-2025-de-la-cnaoc-explore-le-potentiel-de-lia-pour-la-filiere-vin (congrès Cnaoc 17/04/2025 « Quel rôle pour l'IA dans nos métiers ? ») ; https://www.reussir.fr/articles/registre-phytosanitaire-ce-qui-change-au-1er-janvier-2027 (04/11/2026)",
+    "solutions_comparees": [
+      "InnoVint",
+      "WineDirect",
+      "Vitisoft",
+      "ISACUVE Web (Isagri)",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.reussir.fr/vigne/le-congres-2025-de-la-cnaoc-explore-le-potentiel-de-lia-pour-la-filiere-vin",
+      "https://www.reussir.fr/articles/registre-phytosanitaire-ce-qui-change-au-1er-janvier-2027",
+      "https://www.douane.gouv.fr/demarche/deposer-une-declaration-recapitulative-mensuelle-drm",
+      "https://www.innovint.us/packages/",
+      "https://www.winedirect.com/pricing",
+      "https://www.vitisoft.fr/tarifs",
+      "https://www.isagri.fr/logiciels/isacuve-web-logiciel-de-suivi-de-cuverie",
+      "https://zeydo.fr/agents/maitre-de-chai",
+      "https://zeydo.fr/agents/charge-devis-domaine-viticole",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/domaine-viticole-agent-ia-drm-registre-cave-logiciels-viticoles.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "664818",
+      "auteur": "rexromae",
+      "url": "https://pixabay.com/photos/wine-production-winery-drink-664818/"
+    }
   }
 ]
