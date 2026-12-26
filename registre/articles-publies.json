@@ -35285,5 +35285,26 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/people-man-bag-cap-hat-clothing-2603663/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cloudflare-hausse-3000-appels-incidents-attaques-agents-ia",
+    "title": "Cloudflare : +3 000 % d'appels d'urgence face aux attaques d'agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Cloudflare – hausse de 3 000 % des appels à l'unité REACT depuis le 1er décembre (cadres offensifs agentiques) – 23/12/2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "https://theaiinsider.tech/2026/12/24/cloudflare-reports-3000-surge-in-cyberattack-response-calls-as-hackers-turn-to-autonomous-ai/",
+      "https://mlq.ai/news/cloudflare-reports-3000-surge-in-incident-response-calls-as-ai-hacking-accelerates/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cloudflare-hausse-3000-appels-incidents-attaques-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5626500",
+      "auteur": "Wolfsrib",
+      "url": "https://pixabay.com/photos/keyboard-gamer-computer-internet-5626500/"
+    }
   }
 ]
