@@ -35306,5 +35306,35 @@
       "auteur": "Wolfsrib",
       "url": "https://pixabay.com/photos/keyboard-gamer-computer-internet-5626500/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "clark-startup-americaine-audit-ia-cabinets-comptables",
+    "title": "Clark : la startup new-yorkaise qui confie l'audit à des agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Clark",
+    "startups": [
+      {
+        "nom": "Clark",
+        "site": "getclark.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m-302925250.html",
+      "https://startupsraised.com/news/clark-raises-seed",
+      "https://thenextweb.com/news/clark-11m-seed-clerks-ai-audit-employees",
+      "https://www.alleywatch.com/2026/11/the-alleywatch-startup-daily-funding-report-11-2-2026/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/clark-startup-americaine-audit-ia-cabinets-comptables.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3758275",
+      "auteur": "Wojtech",
+      "url": "https://pixabay.com/photos/work-computer-laptop-writing-3758275/"
+    }
   }
 ]
