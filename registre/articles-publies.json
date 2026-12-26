@@ -35747,5 +35747,44 @@
       "auteur": "rexromae",
       "url": "https://pixabay.com/photos/wine-production-winery-drink-664818/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "sav-garantie-legale-conformite-agent-ia-reclamations-pme",
+    "title": "SAV et garantie légale : peut-on confier les réclamations clients à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier le SAV et les réclamations (garantie légale de conformité) à un agent IA",
+    "question": "Une PME peut-elle confier son SAV et les réclamations sous garantie légale de conformité à un agent IA ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://crisp.chat/fr/reports/state-of-ai-support/ (rapport 2026 : 40 % des conversations clôturées par l'IA en août 2026) ; https://www.service-public.gouv.fr/particuliers/vosdroits/F11094 (vérifié le 17/08/2026)",
+    "solutions_comparees": [
+      "Zendesk",
+      "Intercom Fin",
+      "Crisp",
+      "Zammad",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+      "https://crisp.chat/fr/reports/state-of-ai-support/",
+      "https://www.zendesk.fr/pricing/",
+      "https://www.intercom.com/pricing",
+      "https://crisp.chat/fr/pricing/",
+      "https://crisp.chat/en/terms/",
+      "https://zammad.com/en/pricing",
+      "https://zeydo.fr/agents/agent-sav-artisan",
+      "https://zeydo.fr/agents/agent-support-sav-industriel",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sav-garantie-legale-conformite-agent-ia-reclamations-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8340222",
+      "auteur": "Militiamobiles",
+      "url": "https://pixabay.com/photos/repair-service-electronic-8340222/"
+    }
   }
 ]
