@@ -35367,5 +35367,35 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/new-york-sea-city-skyline-1867569/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "firmly-startup-americaine-commerce-agents-ia",
+    "title": "firmly : la startup de Seattle qui ouvre les boutiques aux agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup firmly",
+    "startups": [
+      {
+        "nom": "firmly",
+        "site": "firmly.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.pymnts.com/news/artificial-intelligence/2026/firmly-lands-15-million-as-investors-back-the-merchant-side-of-agentic-commerce/",
+      "https://www.manilatimes.net/2026/11/05/tmt-newswire/globenewswire/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce/2463079",
+      "https://www.geekwire.com/2025/perplexity-partners-with-seattle-startup-firmly-to-boost-shopping-features-within-ai-search-app/",
+      "https://startupsraised.com/news/firmly-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/firmly-startup-americaine-commerce-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2300665",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/online-shopping-ecommerce-buy-2300665/"
+    }
   }
 ]
