@@ -35241,5 +35241,27 @@
       "date_annonce": "2026-12-24",
       "source": "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "minimax-m4-conception-puces-ia-agents-eda-chinois",
+    "title": "MiniMax confie à son modèle M4 la conception de puces d'IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "MiniMax – partenariats avec 4 éditeurs EDA chinois et accélérateur 55 nm conçu avec le modèle M4, validé sur FPGA – 22-24/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+      "https://geekiki.com/blog/minimax-usa-modelo-m4-para-projetar-chip-de-ia-com-ferramentas-eda-chinesas?lang=en",
+      "https://news.aibase.com/flash/303282805422705738",
+      "https://completeaitraining.com/news/minimax-taps-frontier-ai-model-to-boost-chinas-domestic/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/minimax-m4-conception-puces-ia-agents-eda-chinois.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "564771",
+      "auteur": "blickpixel",
+      "url": "https://pixabay.com/photos/cpu-processor-macro-pen-pin-564771/"
+    }
   }
 ]
