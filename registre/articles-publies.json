@@ -35205,5 +35205,41 @@
       "date_annonce": "2026-12-23",
       "source": "https://www.morningstar.com/news/business-wire/20261223127802/foundry-robotics-secures-40-million-from-erebor-bank-for-its-autonomous-factory"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sk-hynix-10-milliards-dollars-fonds-externe-ia-semi-conducteurs",
+    "title": "SK hynix engage 10 milliards de dollars dans un fonds IA et puces",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "SK hynix – engagement jusqu'à 13 400 Md₩ (≈ 10 Md$) dans un fonds externe IA et semi-conducteurs, versements 2027 – conseil 23/12, dépôt 24/12/2026",
+    "sources": [
+      "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/",
+      "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
+      "https://www.digitaltoday.co.kr/en/view/143636/sk-hynix-to-commit-100-billion-dollars-to-ai-semiconductor-fund-investment-region-undecided",
+      "https://www.techtimes.com/articles/332991/20261225/sk-hynix-ai-fund-board-approves-10-billion-cash-left-after-payouts-company-says.htm"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sk-hynix-10-milliards-dollars-fonds-externe-ia-semi-conducteurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7407927",
+      "auteur": "cskkkk",
+      "url": "https://pixabay.com/photos/seoul-korea-republic-of-korea-7407927/"
+    },
+    "levee": {
+      "entreprise": "SK hynix (fonds externe IA et semi-conducteurs)",
+      "pays": "Corée du Sud",
+      "secteur": "Fonds d'investissement IA et semi-conducteurs",
+      "agents_ia": false,
+      "montant": 13400000000000,
+      "devise": "KRW",
+      "tour": "Engagement dans un fonds externe (souscripteur)",
+      "investisseurs": [
+        "SK hynix"
+      ],
+      "date_annonce": "2026-12-24",
+      "source": "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/"
+    }
   }
 ]
