@@ -36513,5 +36513,42 @@
       "url": "https://pixabay.com/photos/writing-pen-leaf-to-write-elegance-4942545/"
     },
     "mots": 2150
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "sensibiliser-salaries-phishing-agent-ia-formation-cybersecurite-pme",
+    "title": "Phishing : un agent IA peut-il organiser la sensibilisation des salariés d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : sensibiliser les salariés au phishing avec un agent IA",
+    "question": "Un agent IA peut-il organiser la sensibilisation des salariés d'une PME au phishing ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.lemondeinformatique.fr/actualites/lire-les-demandes-d-aide-face-aux-cybermenaces-explosent-en-france-99756.html",
+    "solutions_comparees": [
+      "KnowBe4",
+      "Proofpoint ZenGuide",
+      "Conscio Technologies SensiWave",
+      "Mailinblack",
+      "Hoxhunt",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.lemondeinformatique.fr/actualites/lire-les-demandes-d-aide-face-aux-cybermenaces-explosent-en-france-99756.html",
+      "https://www.knowbe4.com/pricing",
+      "https://www.proofpoint.com/us/products/security-awareness-training",
+      "https://www.conscio-technologies.com/",
+      "https://www.mailinblack.com/",
+      "https://www.hoxhunt.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sensibiliser-salaries-phishing-agent-ia-formation-cybersecurite-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3275307",
+      "auteur": "Verteller",
+      "url": "https://pixabay.com/photos/business-coaching-communicate-3275307/"
+    },
+    "mots": 2300
   }
 ]
