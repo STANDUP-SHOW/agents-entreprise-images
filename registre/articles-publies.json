@@ -35845,5 +35845,26 @@
       "auteur": "felix_w",
       "url": "https://pixabay.com/photos/a-book-paper-document-poetry-side-3101151/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "comptes-ia-voles-revendus-41-millions-startups-fraude-jetons",
+    "title": "Comptes IA revendus : 41 millions de dollars perdus par les start-up",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Eight Arms Intelligence / Bloomberg – comptes IA revendus – 41 M$ de pertes pour les start-up",
+    "sources": [
+      "https://dataconomy.com/2026/12/24/stolen-ai-accounts-cost-startups-at-least-41-million/",
+      "https://en.sedaily.com/world/2026/12/23/ai-startups-battle-token-thieves-as-200-accounts-sell-for-3",
+      "https://www.cryptopolitan.com/ai-startups-lose-41m-stolen-accounts/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/comptes-ia-voles-revendus-41-millions-startups-fraude-jetons.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5017973",
+      "auteur": "JoshuaWoroniecki",
+      "url": "https://pixabay.com/photos/keyboard-computer-technology-light-5017973/"
+    }
   }
 ]
