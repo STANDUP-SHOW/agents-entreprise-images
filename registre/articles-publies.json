@@ -35823,5 +35823,27 @@
       "auteur": "Schluesseldienst",
       "url": "https://pixabay.com/photos/locksmith-door-lock-close-shut-down-4521068/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sarvam-ai-16-pourcent-kaze-ai-lunettes-connectees-singapour",
+    "title": "Sarvam AI prend 16,6 % de Kaze.AI pour pousser ses lunettes à IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Sarvam AI – prise de participation de 16,6 % dans Kaze.AI – 1 M$",
+    "sources": [
+      "https://dealroom.co/news/184972-sarvam-plans-1m-bet-on-kaze-ai-to-push-into-smart-glasses/",
+      "https://lapaasvoice.com/indian-ai-startup-sarvam-eyes-16-6-stake-in-singapores-kaze-ai",
+      "https://newsforagent.com/news/2026-12-26/sarvam-ai-kaze-ai-stake",
+      "https://www.whalesbook.com/news/English/tech/Sarvam-Kaze-Indias-Sovereign-AI-Hardware-Bet-Faces-Fierce-Market/699ae5b2ee97f501b0ea2dee"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sarvam-ai-16-pourcent-kaze-ai-lunettes-connectees-singapour.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3101151",
+      "auteur": "felix_w",
+      "url": "https://pixabay.com/photos/a-book-paper-document-poetry-side-3101151/"
+    }
   }
 ]
