@@ -36478,5 +36478,40 @@
       "url": "https://pixabay.com/photos/home-office-business-computer-5190614/"
     },
     "mots": 2450
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "fin-regime-simplifie-tva-2027-agent-ia-preparer-declarations-pme",
+    "title": "Fin du régime simplifié de TVA en 2027 : un agent IA peut-il préparer vos déclarations ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : préparer les déclarations de TVA mensuelles avec un agent IA (fin du régime simplifié au 1er janvier 2027)",
+    "question": "Avec la fin du régime simplifié de TVA en 2027, un agent IA peut-il préparer les déclarations de TVA d'une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://entreprendre.service-public.gouv.fr/vosdroits/F23566",
+    "solutions_comparees": [
+      "Avalara",
+      "Stripe Tax",
+      "Pennylane",
+      "Tiime",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F23566",
+      "https://www.avalara.com/fr/fr/index.html",
+      "https://stripe.com/fr/tax/pricing",
+      "https://www.pennylane.com/fr/tarifs",
+      "https://www.tiime.fr/tarifs"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fin-regime-simplifie-tva-2027-agent-ia-preparer-declarations-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4942545",
+      "auteur": "fernandozhiminaicela",
+      "url": "https://pixabay.com/photos/writing-pen-leaf-to-write-elegance-4942545/"
+    },
+    "mots": 2150
   }
 ]
