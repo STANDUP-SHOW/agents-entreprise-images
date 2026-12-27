@@ -36550,5 +36550,41 @@
       "url": "https://pixabay.com/photos/business-coaching-communicate-3275307/"
     },
     "mots": 2300
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "administration-ventes-export-agent-ia-documents-douane-incoterms-pme",
+    "title": "Administration des ventes export : un agent IA peut-il préparer documents et douane ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier l'administration des ventes export (documents, douane, incoterms) à un agent IA",
+    "question": "Un agent IA peut-il préparer les documents d'expédition et la déclaration en douane de l'ADV export d'une PME ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://lekiosque.finances.gouv.fr/fichiers/etudes/thematiques/A2025_operateurs.pdf",
+    "solutions_comparees": [
+      "Flexport",
+      "e2open Global Trade",
+      "Conex LEO et ALBA",
+      "MIC Customs Solutions",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://lekiosque.finances.gouv.fr/fichiers/etudes/thematiques/A2025_operateurs.pdf",
+      "https://www.conex.net/fr/fr/agents-ia-douane/",
+      "https://www.conex.net/fr/fr/conex-lance-alba-agent-conversationnel-classification-tarifaire-logiciel-dedouanement/",
+      "https://www.flexport.com/",
+      "https://www.e2open.com/",
+      "https://www.mic-cust.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/administration-ventes-export-agent-ia-documents-douane-incoterms-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "675539",
+      "auteur": "cegoh",
+      "url": "https://pixabay.com/photos/port-ships-cranes-load-containers-675539/"
+    },
+    "mots": 2300
   }
 ]
