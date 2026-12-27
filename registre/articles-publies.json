@@ -36299,5 +36299,34 @@
       "auteur": "paulbr75",
       "url": "https://pixabay.com/photos/new-home-construction-industry-4083239/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "vendelux-startup-americaine-salons-professionnels",
+    "title": "Vendelux : la startup new-yorkaise qui choisit les salons B2B",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Vendelux",
+    "startups": [
+      {
+        "nom": "Vendelux",
+        "site": "vendelux.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://vendelux.com/?p=74777",
+      "https://alleywatch.com/2026/07/the-alleywatch-startup-daily-funding-report-7-13-2026/",
+      "https://www.startupsraised.com/news/vendelux-raises-series-b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vendelux-startup-americaine-salons-professionnels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "474319",
+      "auteur": "jmayer13",
+      "url": "https://pixabay.com/photos/congress-exhibition-event-business-474319/"
+    }
   }
 ]
