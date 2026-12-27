@@ -36151,5 +36151,35 @@
       "auteur": "652234",
       "url": "https://pixabay.com/photos/building-construction-site-to-build-3630200/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "ambrook-startup-americaine-comptabilite-agricole",
+    "title": "Ambrook : le logiciel comptable new-yorkais né dans les fermes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Ambrook",
+    "startups": [
+      {
+        "nom": "Ambrook",
+        "site": "ambrook.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fintech.global/2026/08/06/ambrook-lands-30m-to-power-independent-businesses/",
+      "https://www.upstartsmedia.com/p/ambrook-raises-30m-series-b-real-economy",
+      "https://ambrook.com/series-b",
+      "https://www.ambrook.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ambrook-startup-americaine-comptabilite-agricole.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "10335051",
+      "auteur": "Mindseyes",
+      "url": "https://pixabay.com/photos/tractor-ohio-farmland-rolling-hills-10335051/"
+    }
   }
 ]
