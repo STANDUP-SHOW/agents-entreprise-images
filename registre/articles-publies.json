@@ -36269,5 +36269,35 @@
       "auteur": "MemoryCatcher",
       "url": "https://pixabay.com/photos/diesel-engine-engine-metal-power-2099429/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "digs-startup-americaine-ia-construction-maisons",
+    "title": "Digs : la plateforme d'IA qui numérise la construction des maisons",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Digs",
+    "startups": [
+      {
+        "nom": "Digs",
+        "site": "digs.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.housingwire.com/articles/builders-firstsource-bets-25-3-million-on-ai-build-cycle-scale/",
+      "https://dallasinnovates.com/builders-firstsource-teams-up-with-ai-startup-digs-on-digital-twin-platform-for-homes/",
+      "https://siliconflorist.com/2026/08/25/digs-raises-25m/",
+      "https://www.placera.se/pressmeddelanden/builders-firstsource-builders-firstsource-and-digs-announce-strategic-partnership-to-deliver-the-next-generation-of-ai-powered-homebuilding-20260825"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/digs-startup-americaine-ia-construction-maisons.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4083239",
+      "auteur": "paulbr75",
+      "url": "https://pixabay.com/photos/new-home-construction-industry-4083239/"
+    }
   }
 ]
