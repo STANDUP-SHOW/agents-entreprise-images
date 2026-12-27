@@ -36093,5 +36093,34 @@
       "auteur": "ClickerHappy",
       "url": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "coast-startup-americaine-carte-carburant-artisans",
+    "title": "Coast : la carte carburant new-yorkaise des artisans et des flottes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Coast",
+    "startups": [
+      {
+        "nom": "Coast",
+        "site": "coastpay.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/coast-raises-35-million-to-build-the-financial-platform-for-the-physical-economy-302916432.html",
+      "https://uk.finance.yahoo.com/news/fintech-startup-coast-raises-35-130000749.html",
+      "https://www.coastpay.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coast-startup-americaine-carte-carburant-artisans.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "9726921",
+      "auteur": "Lenzatic",
+      "url": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/"
+    }
   }
 ]
