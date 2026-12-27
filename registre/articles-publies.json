@@ -36043,5 +36043,26 @@
       "auteur": "fotoblend",
       "url": "https://pixabay.com/photos/smartphone-money-finance-business-4877094/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "china-unicom-yuanjing-employe-numerique-agent-ia-bureau",
+    "title": "China Unicom lance Yuanjing, un employé numérique IA de bureau",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "China Unicom – version de bureau de l'employé numérique Yuanjing (test QbitAI 25/12/2026)",
+    "sources": [
+      "https://pandaily.com/china-unicom-yuanjing-digital-employee-desktop-enterprise-agent",
+      "https://news.aibase.com/flash/59308201651831451",
+      "https://freshweights.com/launch/china-unicom-yuanjing-digital-employee-governed-desktop-agent-platform/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/china-unicom-yuanjing-employe-numerique-agent-ia-bureau.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1867758",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/computer-desk-typing-laptop-1867758/"
+    }
   }
 ]
