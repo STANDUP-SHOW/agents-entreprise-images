@@ -36021,5 +36021,27 @@
       "auteur": "10007528",
       "url": "https://pixabay.com/photos/programming-code-code-editor-3652497/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inde-meity-consultation-agents-ia-paiements-responsabilite",
+    "title": "Agents IA : l'Inde consulte sur la responsabilité des paiements",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Inde (MeitY) – consultation sur la responsabilité des agents IA (paiements, données), 24/12/2026",
+    "sources": [
+      "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+      "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority.htm",
+      "https://ceadigilaw.org/en/blog/india-consults-on-ai-regulation-and-liability-for-ai-agents/",
+      "https://www.communicationstoday.co.in/meity-seeks-public-feedback-on-ai-safety-tests-accountability-regulation/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inde-meity-consultation-agents-ia-paiements-responsabilite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4877094",
+      "auteur": "fotoblend",
+      "url": "https://pixabay.com/photos/smartphone-money-finance-business-4877094/"
+    }
   }
 ]
