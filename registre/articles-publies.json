@@ -36438,5 +36438,45 @@
       "auteur": "cegoh",
       "url": "https://pixabay.com/photos/construction-building-construction-287867/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-locale-recherche-internet-veille-sans-envoyer-donnees-pme",
+    "title": "Une IA installée en local peut-elle chercher sur internet sans exposer vos données ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : IA locale et recherche sur internet (veille sans exposer ses données)",
+    "question": "Une IA installée en local peut-elle chercher sur internet sans exposer les données de l'entreprise ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2026/03/FCEQS008108_20260312.pdf",
+    "solutions_comparees": [
+      "Ollama (recherche web)",
+      "Perplexity API Search",
+      "Brave Search API",
+      "Linkup",
+      "LightOn Paradigm",
+      "Mistral AI Vibe",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://ollama.com/blog/web-search",
+      "https://ollama.com/pricing",
+      "https://docs.perplexity.ai/getting-started/pricing",
+      "https://brave.com/search/api/",
+      "https://www.linkup.so/pricing",
+      "https://www.maddyness.com/2026/02/03/des-anciens-de-spotify-lyft-et-carrefour-levent-10-millions-de-dollars-pour-batir-le-google-search-de-lia/",
+      "https://mistral.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-locale-recherche-internet-veille-sans-envoyer-donnees-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5190614",
+      "auteur": "VinzentWeinbeer",
+      "url": "https://pixabay.com/photos/home-office-business-computer-5190614/"
+    },
+    "mots": 2450
   }
 ]
