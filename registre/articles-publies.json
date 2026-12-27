@@ -35866,5 +35866,26 @@
       "auteur": "JoshuaWoroniecki",
       "url": "https://pixabay.com/photos/keyboard-computer-technology-light-5017973/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "shanghai-subventions-jetons-ia-entreprises-unipersonnelles-opc",
+    "title": "Shanghai paie les jetons d'IA des entreprises d'une personne",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Shanghai – subventions de jetons d'IA pour les entreprises d'une personne (OPC) – 5 000 yuans/mois",
+    "sources": [
+      "https://en.people.cn/n3/2026/1225/c90000-20532900.html",
+      "https://global.chinadaily.com.cn/a/202612/26/WS6b2f0cbee4b03ebf851a47f6.html",
+      "https://mlq.ai/news/shanghai-offers-one-person-ai-firms-up-to-5000-yuan-a-month-in-tokens/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/shanghai-subventions-jetons-ia-entreprises-unipersonnelles-opc.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1868530",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/city-man-person-solo-window-alone-1868530/"
+    }
   }
 ]
