@@ -36388,5 +36388,55 @@
       "auteur": "thelegendreturn",
       "url": "https://pixabay.com/photos/car-traffic-city-city-life-road-6810885/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-logiciels-verticaux-economie-reelle-2026-12-27",
+    "title": "5 startups américaines de logiciels pour les métiers de terrain",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : logiciels verticaux de l'économie réelle",
+    "startups": [
+      {
+        "nom": "Agave",
+        "site": "useagave.com"
+      },
+      {
+        "nom": "Ambrook",
+        "site": "ambrook.com"
+      },
+      {
+        "nom": "Coast",
+        "site": "coastpay.com"
+      },
+      {
+        "nom": "GovWell",
+        "site": "govwell.com"
+      },
+      {
+        "nom": "Digs",
+        "site": "digs.com"
+      }
+    ],
+    "theme": "Logiciels verticaux de l'économie réelle : startups américaines qui équipent un seul métier de terrain (BTP, agriculture, flottes d'artisans, urbanisme des mairies, maisons neuves)",
+    "sources": [
+      "https://pulse2.com/agave-raises-15-million-series-a-to-bring-ai-to-construction-financials/",
+      "https://fintech.global/2026/08/06/ambrook-lands-30m-to-power-independent-businesses/",
+      "https://www.upstartsmedia.com/p/ambrook-raises-30m-series-b-real-economy",
+      "https://uk.finance.yahoo.com/news/fintech-startup-coast-raises-35-130000749.html",
+      "https://www.coastpay.com/pricing",
+      "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/",
+      "https://www.housingwire.com/articles/builders-firstsource-bets-25-3-million-on-ai-build-cycle-scale/",
+      "https://siliconflorist.com/2026/08/25/digs-raises-25m/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-logiciels-verticaux-economie-reelle-2026-12-27.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "287867",
+      "auteur": "cegoh",
+      "url": "https://pixabay.com/photos/construction-building-construction-287867/"
+    }
   }
 ]
