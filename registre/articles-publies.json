@@ -36064,5 +36064,34 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/computer-desk-typing-laptop-1867758/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "collective-startup-americaine-comptabilite-independants",
+    "title": "Collective : la fintech qui gère le back-office des travailleurs solo",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Collective",
+    "startups": [
+      {
+        "nom": "Collective",
+        "site": "collective.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.collective.com/blog/collective-raises-100m",
+      "https://techfundingnews.com/collective-100m-series-b-general-catalyst-cvf-solo-entrepreneurs/",
+      "https://www.startupsraised.com/news/collective-raises-series-b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/collective-startup-americaine-comptabilite-independants.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2982270",
+      "auteur": "ClickerHappy",
+      "url": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/"
+    }
   }
 ]
