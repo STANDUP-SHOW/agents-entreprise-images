@@ -36328,5 +36328,35 @@
       "auteur": "jmayer13",
       "url": "https://pixabay.com/photos/congress-exhibition-event-business-474319/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "arpio-startup-americaine-reprise-cloud",
+    "title": "Arpio : la reprise automatique des systèmes cloud après un sinistre",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Arpio",
+    "startups": [
+      {
+        "nom": "Arpio",
+        "site": "arpio.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://vcnewsdaily.com/arpio/venture-capital-funding/nqqkppwsmw",
+      "https://fundraiseinsider.com/blog/arpio-raises-15m-series-a-for-ai-cloud-recovery-platform/",
+      "https://arpio.io/?p=2858",
+      "https://www.startupsraised.com/news/arpio-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/arpio-startup-americaine-reprise-cloud.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4922798",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-sports-engineering-office-4922798/"
+    }
   }
 ]
