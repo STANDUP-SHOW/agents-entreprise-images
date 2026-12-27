@@ -36211,5 +36211,34 @@
       "auteur": "cskkkk",
       "url": "https://pixabay.com/photos/building-palace-city-hall-7648743/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "basalt-health-startup-americaine-admissions-soins-de-suite",
+    "title": "Basalt Health : l'IA qui accélère les sorties d'hôpital aux États-Unis",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Basalt Health",
+    "startups": [
+      {
+        "nom": "Basalt Health",
+        "site": "basalt.health"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://basalt.health/basalt-series-a.html",
+      "https://hitconsultant.net/2026/09/24/basalt-health-raises-20m-series-a-nea-post-acute-admissions-lifepoint-scionhealth/",
+      "https://www.startupsraised.com/news/basalt-health-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/basalt-health-startup-americaine-admissions-soins-de-suite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1461424",
+      "auteur": "sarcifilippo",
+      "url": "https://pixabay.com/photos/senior-citizens-aisle-doctor-1461424/"
+    }
   }
 ]
