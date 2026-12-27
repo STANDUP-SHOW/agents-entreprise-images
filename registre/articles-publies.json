@@ -35923,5 +35923,41 @@
       "date_annonce": "2026-12-22",
       "source": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "coree-startups-284-milliards-wons-leves-semaine-agents-ia-robots",
+    "title": "Corée : 284 milliards de wons levés, agents d'IA et robots en tête",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Corée du Sud – bilan hebdomadaire StartupRecipe 21-25 déc. 2026 – 284,3 Md₩ (Pickle, Dalpha, Aniai/DI Dongil, The Hyoosik/Marriott)",
+    "sources": [
+      "https://startuprecipe.co.kr/archives/5846146",
+      "https://en.wowtale.net/2026/12/21/236605/",
+      "https://en.sedaily.com/business/2026/12/21/di-dongil-aniai-set-up-robot-manufacturing-venture-di",
+      "https://en.wowtale.net/2026/12/24/236656/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coree-startups-284-milliards-wons-leves-semaine-agents-ia-robots.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8002734",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/motorcycles-city-road-urban-8002734/"
+    },
+    "levee": {
+      "entreprise": "Aniai",
+      "pays": "Corée du Sud",
+      "secteur": "Robots de cuisine à IA",
+      "agents_ia": false,
+      "montant": 15000000,
+      "devise": "USD",
+      "tour": "Série A",
+      "investisseurs": [
+        "DI Dongil"
+      ],
+      "date_annonce": "2026-12-21",
+      "source": "https://en.wowtale.net/2026/12/21/236605/"
+    }
   }
 ]
