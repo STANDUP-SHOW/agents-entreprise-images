@@ -36240,5 +36240,34 @@
       "auteur": "sarcifilippo",
       "url": "https://pixabay.com/photos/senior-citizens-aisle-doctor-1461424/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "agent-energy-startup-americaine-groupes-electrogenes-reseau",
+    "title": "AGent Energy : des groupes électrogènes de secours pour le réseau",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup AGent Energy",
+    "startups": [
+      {
+        "nom": "AGent Energy",
+        "site": "agentenergy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://digital-release.wowktv.com/business/press-releases/cision/20260813CL26009/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+      "https://pulse2.com/agent-energy-raises-11-million-to-unlock-200-gw-of-idle-behind-the-meter-power/",
+      "https://www.startupsraised.com/news/agent-energy-raises-seed"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-energy-startup-americaine-groupes-electrogenes-reseau.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2099429",
+      "auteur": "MemoryCatcher",
+      "url": "https://pixabay.com/photos/diesel-engine-engine-metal-power-2099429/"
+    }
   }
 ]
