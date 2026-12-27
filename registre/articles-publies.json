@@ -35959,5 +35959,46 @@
       "date_annonce": "2026-12-21",
       "source": "https://en.wowtale.net/2026/12/21/236605/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "moke-robotics-leve-centaines-millions-yuans-modele-fondation-robots",
+    "title": "Moke Robotics lève des centaines de millions de yuans pour ses robots",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Moke Robotics – tour ange + – plusieurs centaines de millions de yuans",
+    "sources": [
+      "https://longbridge.com/en/news/309734008",
+      "https://www.sohu.com/a/1119836510_114984",
+      "https://baike.baidu.com/en/item/Muka%20Robotics/5296564"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/moke-robotics-leve-centaines-millions-yuans-modele-fondation-robots.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4922413",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-broadcast-4922413/"
+    },
+    "levee": {
+      "entreprise": "Moke Robotics",
+      "pays": "Chine",
+      "secteur": "Modèles de fondation pour robots (IA physique)",
+      "agents_ia": false,
+      "montant": null,
+      "devise": "CNY",
+      "tour": "Ange +",
+      "investisseurs": [
+        "Delian Capital",
+        "China Development Bank Financial",
+        "Zhongguancun Science City Fund",
+        "Qianhai FOFs",
+        "Binfu Capital",
+        "Alpha Commune",
+        "Monolith"
+      ],
+      "date_annonce": "2026-12-25",
+      "source": "https://longbridge.com/en/news/309734008"
+    }
   }
 ]
