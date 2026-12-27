@@ -36122,5 +36122,34 @@
       "auteur": "Lenzatic",
       "url": "https://pixabay.com/photos/truck-desert-drylake-lakebed-9726921/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "agave-startup-americaine-comptabilite-btp",
+    "title": "Agave : l'IA qui automatise la comptabilité des entreprises du BTP",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Agave",
+    "startups": [
+      {
+        "nom": "Agave",
+        "site": "useagave.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/agave-raises-15-million-series-a-to-bring-ai-to-construction-financials/",
+      "https://www.startupsraised.com/news/agave-raises-series-a",
+      "https://www.useagave.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agave-startup-americaine-comptabilite-btp.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3630200",
+      "auteur": "652234",
+      "url": "https://pixabay.com/photos/building-construction-site-to-build-3630200/"
+    }
   }
 ]
