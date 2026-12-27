@@ -36181,5 +36181,35 @@
       "auteur": "Mindseyes",
       "url": "https://pixabay.com/photos/tractor-ohio-farmland-rolling-hills-10335051/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "govwell-startup-americaine-permis-construire-collectivites",
+    "title": "GovWell : l'IA qui accélère les permis de construire des mairies",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup GovWell",
+    "startups": [
+      {
+        "nom": "GovWell",
+        "site": "govwell.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.insightpartners.com/ideas/govwell-raises-25m-series-a-led-by-insight-partners-to-build-the-ai-operating-system-for-modern-government/",
+      "https://govwell.com/resources/govwell-series-a",
+      "https://www.startupsraised.com/news/govwell-raises-series-a",
+      "https://www.amf.asso.fr/documents-dematerialisation-autorisations-durbanisme-au-1er-janvier-2022-quelles-obligations-pour-les-communes-/40927"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/govwell-startup-americaine-permis-construire-collectivites.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7648743",
+      "auteur": "cskkkk",
+      "url": "https://pixabay.com/photos/building-palace-city-hall-7648743/"
+    }
   }
 ]
