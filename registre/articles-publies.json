@@ -36000,5 +36000,26 @@
       "date_annonce": "2026-12-25",
       "source": "https://longbridge.com/en/news/309734008"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "ant-group-ling-3-3-flash-modele-ouvert-agents-ia-multimodal",
+    "title": "Ling-3.3-flash : Ant Group publie un modèle ouvert pour les agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Ant Group – lancement du modèle ouvert Ling-3.3-flash (MIT, 560B)",
+    "sources": [
+      "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+      "https://i10x.ai/news/ling-3-3-flash-open-weights-benchmarks-pricing-verbosity",
+      "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ant-group-ling-3-3-flash-modele-ouvert-agents-ia-multimodal.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3652497",
+      "auteur": "10007528",
+      "url": "https://pixabay.com/photos/programming-code-code-editor-3652497/"
+    }
   }
 ]
