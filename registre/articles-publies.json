@@ -35887,5 +35887,41 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/city-man-person-solo-window-alone-1868530/"
     }
+  },
+  {
+    "date": "2026-12-27",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inde-levees-fonds-semaine-197-millions-traya-bounce-hocco",
+    "title": "Inde : 197,6 millions de dollars levés à Noël, Traya en tête",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Inde – bilan hebdomadaire Entrackr 21-26 déc. 2026 – 197,6 M$ (Traya, Hocco, Bounce)",
+    "sources": [
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+      "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+      "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+      "https://india.entrepreneur.com/business-news/bounce-charges-up-with-usd-27-mn-funding-from-sofina-eicher-and-others"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inde-levees-fonds-semaine-197-millions-traya-bounce-hocco.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "995582",
+      "auteur": "anoop_b",
+      "url": "https://pixabay.com/photos/road-india-bike-motorcycle-driving-995582/"
+    },
+    "levee": {
+      "entreprise": "Traya",
+      "pays": "Inde",
+      "secteur": "Santé capillaire",
+      "agents_ia": false,
+      "montant": 54000000,
+      "devise": "USD",
+      "tour": "Série C",
+      "investisseurs": [
+        "Verlinvest"
+      ],
+      "date_annonce": "2026-12-22",
+      "source": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+    }
   }
 ]
