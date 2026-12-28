@@ -37404,5 +37404,46 @@
       "auteur": "viarami",
       "url": "https://pixabay.com/photos/code-javascript-data-computer-html-5289831/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "taxi-vtc-agent-ia-reservations-dispatch-geolocalisation-2027",
+    "title": "Taxi ou VTC : peut-on confier les réservations et le dispatch de la flotte à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : une compagnie de taxis ou de VTC peut-elle confier réservations, dispatch, devis et facturation à un agent IA (avec l'échéance géolocalisation des taxis conventionnés au 01/01/2027) ?",
+    "question": "Une compagnie de taxis ou une société de VTC peut-elle confier ses réservations et son dispatch à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17206.pdf (JO 21/07/2026, inquiétude des professionnels sur la géolocalisation 2027) ; https://caree.fr/ (« Obligatoire au 1er janvier 2027 »)",
+    "solutions_comparees": [
+      "Moovs",
+      "Limo Anywhere",
+      "Caree",
+      "Ringover",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.statistiques.developpement-durable.gouv.fr/les-taxis-et-vtc-acces-la-profession-offre-de-transport-equipement-rapport-2026-de-lobservatoire",
+      "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17206.pdf",
+      "https://www.inc-conso.fr/content/vtc-et-taxis-prise-en-charge-et-tarifs-quelles-differences-avec-la-fnaut",
+      "https://www.moovsapp.com/pricing",
+      "https://www.limoanywhere.com/pricing/",
+      "https://caree.fr/",
+      "https://www.ringover.fr/tarifs",
+      "https://www.icabbi.com/",
+      "https://zeydo.fr/agents/agent-de-planification-taxi",
+      "https://zeydo.fr/agents/agent-de-dispatch-vtc",
+      "https://zeydo.fr/agents/charge-devis-vtc-chauffeur",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/taxi-vtc-agent-ia-reservations-dispatch-geolocalisation-2027.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4121829",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/taxi-traffic-jam-strike-traffic-4121829/"
+    }
   }
 ]
