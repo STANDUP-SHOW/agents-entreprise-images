@@ -36820,5 +36820,26 @@
       "auteur": "cskkkk",
       "url": "https://pixabay.com/photos/city-buildings-night-view-seoul-7459162/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-gemini-garde-fous-cryptanalyse-cryptographie-post-quantique",
+    "title": "Google bride Gemini pour l'empêcher d'aider à casser la cryptographie",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Google déploie des garde-fous empêchant Gemini 4 Carbon et Neon d'aider à casser la cryptographie (27/12/2026)",
+    "sources": [
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+      "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-gemini-garde-fous-cryptanalyse-cryptographie-post-quantique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4398475",
+      "auteur": "rupixen",
+      "url": "https://pixabay.com/photos/cyber-security-crack-crime-access-4398475/"
+    }
   }
 ]
