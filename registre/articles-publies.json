@@ -36984,5 +36984,35 @@
       "auteur": "anti950819",
       "url": "https://pixabay.com/photos/steel-nobody-wall-contemporary-3187891/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "instalily-startup-americaine-agents-ia-distributeurs",
+    "title": "InstaLILY : les agents d'IA qui s'installent chez les distributeurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup InstaLILY",
+    "startups": [
+      {
+        "nom": "InstaLILY",
+        "site": "instalily.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.vcaonline.com/news/2026071407/instalily-raises-60-million-series-b-and-launches-lily-the-world-s-first-ai-forward-deployed-engineer/",
+      "https://startupfortune.com/instalily-raises-60-million-to-put-ai-agents-inside-construction-and-logistics-firms/",
+      "https://www.builtinnyc.com/articles/instalily-ai-raises-25m-series-a-20250828",
+      "https://www.startupsraised.com/news/instalily-raises-series-b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/instalily-startup-americaine-agents-ia-distributeurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3652852",
+      "auteur": "DokaRyan",
+      "url": "https://pixabay.com/photos/transmission-car-part-auto-body-3652852/"
+    }
   }
 ]
