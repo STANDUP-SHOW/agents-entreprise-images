@@ -37075,5 +37075,34 @@
       "auteur": "sfedor",
       "url": "https://pixabay.com/photos/power-line-power-lines-energetics-433419/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "aston-power-startup-americaine-electricite-data-centers",
+    "title": "Aston Power : des réseaux électriques privés pour les data centers",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Aston Power",
+    "startups": [
+      {
+        "nom": "Aston Power",
+        "site": "astonpower.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.semiconductorforu.com/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/amp/",
+      "https://www.01net.it/aston-power-secures-funding-from-tdk-ventures-and-jll-to-accelerate-the-growth-of-its-data-center-power-delivery-business/",
+      "https://www.startupsraised.com/news/aston-power-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aston-power-startup-americaine-electricite-data-centers.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4913237",
+      "auteur": "wzdigiphoto",
+      "url": "https://pixabay.com/photos/substation-electricity-power-line-4913237/"
+    }
   }
 ]
