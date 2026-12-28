@@ -36624,5 +36624,27 @@
       "url": "https://pixabay.com/photos/writing-drawing-sketch-design-2557261/"
     },
     "mots": 2350
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "sk-hynix-hbm4e-production-masse-memoire-ia-32-go-samsung",
+    "title": "SK hynix lance la production en masse de la HBM4E, mémoire de l'IA",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "SK hynix – début de la production en masse de la HBM4E 8 couches 32 Go – 27/12/2026",
+    "sources": [
+      "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "https://www.koreaherald.com/article/10980844",
+      "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+      "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/sk-hynix-hbm4e-production-masse-memoire-ia-32-go-samsung.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "20072",
+      "auteur": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/chips-card-chip-computer-data-20072/"
+    }
   }
 ]
