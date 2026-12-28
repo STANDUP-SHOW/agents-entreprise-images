@@ -36954,5 +36954,35 @@
       "auteur": "falco",
       "url": "https://pixabay.com/photos/logistics-warehouse-transport-852937/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "coram-ai-startup-americaine-videosurveillance-ia",
+    "title": "Coram AI : l'IA qui rend intelligentes les caméras de sécurité",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Coram AI",
+    "startups": [
+      {
+        "nom": "Coram AI",
+        "site": "coram.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.coram.ai/news/coram-ai-raises-35-million-series-b-to-accelerate-the-future-of-ai-native-physical-security",
+      "https://pulse2.com/coram-ai-raises-35-million-series-b-to-accelerate-ai-native-physical-security-platform/",
+      "https://dealroom.co/news/134464-coram-ai-raises-35m-series-b-to-bring-ai-to-security-cameras/",
+      "https://www.coram.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coram-ai-startup-americaine-videosurveillance-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3187891",
+      "auteur": "anti950819",
+      "url": "https://pixabay.com/photos/steel-nobody-wall-contemporary-3187891/"
+    }
   }
 ]
