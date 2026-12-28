@@ -37133,5 +37133,35 @@
       "auteur": "timmossholder",
       "url": "https://pixabay.com/photos/sign-open-sign-signage-business-8032702/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "slate-auto-startup-americaine-pick-up-electrique-abordable",
+    "title": "Slate Auto : le pick-up électrique à 25 000 dollars soutenu par Bezos",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Slate Auto",
+    "startups": [
+      {
+        "nom": "Slate Auto",
+        "site": "slate.auto"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/04/13/slate-auto-raises-650m-to-fund-its-affordable-ev-truck-plans",
+      "https://thenextweb.com/news/slate-auto-ev-pickup-24950-preorders-bezos-production",
+      "https://chargedevs.com/newswire/ev-manufacturer-slate-wins-5-million-grant-to-expand-its-michigan-hq/",
+      "https://www.electrive.net/2026/04/15/slate-bekommt-650-mio-dollar-fuer-entwicklung-seines-e-pickups/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/slate-auto-startup-americaine-pick-up-electrique-abordable.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2783574",
+      "auteur": "Joenomias",
+      "url": "https://pixabay.com/photos/plug-in-electricity-e-car-2783574/"
+    }
   }
 ]
