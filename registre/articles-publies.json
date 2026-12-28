@@ -37283,5 +37283,46 @@
       "auteur": "paulsbarlow7",
       "url": "https://pixabay.com/photos/broken-glass-school-damaged-window-1391025/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "campagnes-google-ads-agent-ia-pme-budget-controle",
+    "title": "Peut-on confier ses campagnes Google Ads à un agent IA quand on est une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : confier ses campagnes Google Ads (AI Max, enchères, exclusions) à un agent IA sans perdre le contrôle du budget",
+    "question": "Une PME peut-elle confier ses campagnes Google Ads à un agent IA sans perdre le contrôle de son budget ?",
+    "theme": "couts-et-roi",
+    "preuve_question": "https://www.formalive.fr/ia-google-ads-automatisation/ (25/03/2026, automatisation Google Ads et supervision humaine) ; https://www.cbnews.fr/digital/image-ai-max-for-search-campaigns-arrive-google-ads-92646 (06/05/2025)",
+    "solutions_comparees": [
+      "Google Ads AI Max",
+      "Optmyzr",
+      "Opteo",
+      "Adalysis",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/15910366?hl=fr",
+      "https://www.cbnews.fr/digital/image-ai-max-for-search-campaigns-arrive-google-ads-92646",
+      "https://www.seroundtable.com/google-ads-ai-max-more-40087.html",
+      "https://www.formalive.fr/ia-google-ads-automatisation/",
+      "https://www.optmyzr.com/pricing/",
+      "https://www.cbinsights.com/company/optmyzr",
+      "https://opteo.com/pricing",
+      "https://adalysis.com/pricing/",
+      "https://zeydo.fr/agents/paid-search-specialist",
+      "https://zeydo.fr/agents/ppc-analyst",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/campagnes-google-ads-agent-ia-pme-budget-controle.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3724796",
+      "auteur": "Campaign_Creators",
+      "url": "https://pixabay.com/photos/marketing-digital-marketing-office-3724796/"
+    }
   }
 ]
