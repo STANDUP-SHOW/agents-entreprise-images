@@ -36862,5 +36862,36 @@
       "auteur": "756crystal",
       "url": "https://pixabay.com/photos/city-river-illuminated-buildings-2446326/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "thatch-startup-americaine-budgets-sante-salaries",
+    "title": "Thatch : la startup qui transforme la mutuelle en budget santé",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Thatch",
+    "startups": [
+      {
+        "nom": "Thatch",
+        "site": "thatch.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.thatch.com/blog/thatch-series-c-announcement",
+      "https://techcrunch.com/?p=3164314",
+      "https://medcitynews.com/2026/09/thatch-secures-108m-reaches-1b-valuation/",
+      "https://techcrunch.com/2025/04/03/thatch-raises-40m-to-give-employees-more-control-of-their-health-insurance-choices",
+      "https://www.thatch.com/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/thatch-startup-americaine-budgets-sante-salaries.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1584223",
+      "auteur": "Bru-nO",
+      "url": "https://pixabay.com/photos/blood-pressure-stethoscope-medical-1584223/"
+    }
   }
 ]
