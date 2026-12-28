@@ -36646,5 +36646,27 @@
       "auteur": "PublicDomainPictures",
       "url": "https://pixabay.com/photos/chips-card-chip-computer-data-20072/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "megaspeed-inculpee-singapour-576-serveurs-nvidia-transfert-illegal",
+    "title": "Megaspeed inculpée à Singapour pour 576 serveurs Nvidia détournés",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Megaspeed International – inculpation à Singapour pour transfert illégal de 576 serveurs Nvidia – 28/12/2026",
+    "sources": [
+      "https://www.unite.ai/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transfer/",
+      "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+      "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "https://digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/megaspeed-inculpee-singapour-576-serveurs-nvidia-transfert-illegal.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "677945",
+      "auteur": "AJEL",
+      "url": "https://pixabay.com/photos/lady-justice-jurisdiction-straight-677945/"
+    }
   }
 ]
