@@ -36841,5 +36841,26 @@
       "auteur": "rupixen",
       "url": "https://pixabay.com/photos/cyber-security-crack-crime-access-4398475/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "chine-50-societes-paiement-piratees-outils-ia-erp-kingdee-yonyou",
+    "title": "Plus de 50 sociétés de paiement chinoises ciblées par des pirates IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Cyberattaques assistées par IA contre les comptes de règlement de plus de 50 sociétés de paiement chinoises via les ERP Kingdee et Yonyou (Caixin, 26/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+      "https://theedgemalaysia.com/node/831072",
+      "https://www.tech360.tv/ai-hacks-hit-chinese-corporate-payment-links-to-banks-caixin-reports"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/chine-50-societes-paiement-piratees-outils-ia-erp-kingdee-yonyou.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2446326",
+      "auteur": "756crystal",
+      "url": "https://pixabay.com/photos/city-river-illuminated-buildings-2446326/"
+    }
   }
 ]
