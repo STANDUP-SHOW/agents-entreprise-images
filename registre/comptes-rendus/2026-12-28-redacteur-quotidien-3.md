@@ -4,7 +4,7 @@
 
 | # | Titre | Thème | Solutions comparées | URL |
 |---|---|---|---|---|
-| 1 | Vitrier : quelles tâches confier à un agent IA, de l'appel de casse à la pose du vitrage ? | metiers-process (très opérationnel) | ServiceTitan AI Virtual Agent, Housecall Pro, Obat, Organilog, ZeyDo (Brooks AG-0735) | https://agents-entreprise.fr/article/vitrier-agent-ia-bris-de-glace-securisation-devis-commandes-vitrage |
+| 1 | Vitrier : quelles tâches confier à un agent IA, de l'appel de casse à la pose du vitrage ? | metiers-process (très opérationnel) | ServiceTitan AI Virtual Agent, Housecall Pro, Obat, Ringover agents IA, ZeyDo (Brooks AG-0735) | https://agents-entreprise.fr/article/vitrier-agent-ia-bris-de-glace-securisation-devis-commandes-vitrage |
 | 2 | Peut-on confier ses campagnes Google Ads à un agent IA quand on est une PME ? | couts-roi | Google Ads AI Max, Optmyzr, Opteo, Adalysis, ZeyDo (Odette AG-0227, Alida AG-0233) | https://agents-entreprise.fr/article/campagnes-google-ads-agent-ia-pme-budget-controle |
 | 3 | IA installée dans nos locaux : la PME devient-elle une cible pour les rançongiciels ? | cloud-hybride-local | Ollama, Claude Team, Mistral AI, OVHcloud AI Endpoints, ZeyDo (Christophe AG-0401, Bryan AG-1462) | https://agents-entreprise.fr/article/ia-locale-pme-rancongiciel-securiser-serveur-ia |
 | 4 | Petit éditeur de logiciel : peut-on confier ses tests et sa recette à un agent IA ? | choisir-une-solution | mabl, QA Wolf, Mr Suricate, Smartesting, ZeyDo (Dorothy AG-0367) | https://agents-entreprise.fr/article/agent-ia-testeur-logiciel-recette-pme-editeur-quel-outil |
