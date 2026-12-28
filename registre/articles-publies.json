@@ -36690,5 +36690,44 @@
       "auteur": "pogo_mm",
       "url": "https://pixabay.com/photos/capitol-washington-us-usa-america-281123/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "alan-salaries-cedent-89-millions-euros-titres-serie-g-liquidite",
+    "title": "Alan : 395 salariés cèdent 89 millions d'euros de titres",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Alan – 89 M€ de cessions secondaires de 395 salariés dans la série G de 480 M€ – révélé le 27/12/2026",
+    "sources": [
+      "https://www.frenchweb.fr/breaking-news/chez-alan-395-salaries-et-anciens-salaries-ont-cede-pour-89-millions-d-euros-de-titres/b7dbc0e7-3a19-4484-a253-5f6544d35b26",
+      "https://www.france-epargne.fr/news/alan-leve-480-millions-deuros-avec-prosus-et-atteint-55-milliards-de-valorisation",
+      "https://thenextweb.com/news/alan-480m-prosus-prevention-insurance",
+      "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-06-25-alan-leve-480-millions-deuros-avec-le-soutien-de-prosus.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/alan-salaries-cedent-89-millions-euros-titres-serie-g-liquidite.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3298451",
+      "auteur": "adamr",
+      "url": "https://pixabay.com/photos/medicine-cooperation-hand-3298451/"
+    },
+    "levee": {
+      "entreprise": "Alan",
+      "pays": "France",
+      "secteur": "Assurance santé (assurtech)",
+      "agents_ia": false,
+      "montant": 89000000,
+      "devise": "EUR",
+      "tour": "Cession secondaire (volet de la série G de 480 M€)",
+      "investisseurs": [
+        "Prosus",
+        "Teachers' Venture Growth",
+        "Index Ventures",
+        "Dara Holdings"
+      ],
+      "date_annonce": "2026-12-27",
+      "source": "https://www.frenchweb.fr/breaking-news/chez-alan-395-salaries-et-anciens-salaries-ont-cede-pour-89-millions-d-euros-de-titres/b7dbc0e7-3a19-4484-a253-5f6544d35b26"
+    }
   }
 ]
