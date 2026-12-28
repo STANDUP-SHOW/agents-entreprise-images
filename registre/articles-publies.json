@@ -37365,5 +37365,44 @@
       "auteur": "eak_kkk",
       "url": "https://pixabay.com/photos/network-computer-line-lan-plug-1172193/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agent-ia-testeur-logiciel-recette-pme-editeur-quel-outil",
+    "title": "Petit éditeur de logiciel : peut-on confier ses tests et sa recette à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : un petit éditeur de logiciel sans testeur peut-il confier ses cas d'essai, sa recette et ses rapports de défaut à un agent IA ?",
+    "question": "Un petit éditeur de logiciel peut-il confier ses tests et sa recette à un agent IA ?",
+    "theme": "choisir-une-solution",
+    "preuve_question": "https://www.opentext.com/fr/about/press-releases/world-quality-report-2025-ai-adoption-surges-in-quality-engineering-but-enterprise-level-scaling-remains-elusive (13/11/2025, 89 % testent ou déploient l'IA générative en qualité) ; FAQ https://www.mrsuricate.com/ (« Combien de temps pour mettre en place mes premiers tests ? »)",
+    "solutions_comparees": [
+      "mabl",
+      "QA Wolf",
+      "Mr Suricate",
+      "Smartesting",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.opentext.com/fr/about/press-releases/world-quality-report-2025-ai-adoption-surges-in-quality-engineering-but-enterprise-level-scaling-remains-elusive",
+      "https://www.mabl.com/pricing",
+      "https://www.cbinsights.com/company/mabl",
+      "https://www.qawolf.com/pricing",
+      "https://clutch.co/profile/qa-wolf",
+      "https://www.mrsuricate.com/",
+      "https://www.smartesting.com/",
+      "https://www.smartesting.com/a-propos/",
+      "https://zeydo.fr/agents/testeur-logiciel",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agent-ia-testeur-logiciel-recette-pme-editeur-quel-outil.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5289831",
+      "auteur": "viarami",
+      "url": "https://pixabay.com/photos/code-javascript-data-computer-html-5289831/"
+    }
   }
 ]
