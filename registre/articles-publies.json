@@ -36799,5 +36799,26 @@
       "date_annonce": null,
       "source": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "coree-pipc-guide-agents-ia-donnees-personnelles-responsabilite-entreprises",
+    "title": "Agents IA : la Corée du Sud encadre l'usage des données personnelles",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "PIPC (Corée du Sud) – projet de guide sur le traitement des données personnelles par l'IA agentique – 28/12/2026",
+    "sources": [
+      "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+      "https://www.digitaltoday.co.kr/en/view/144360/govt-issues-guide-on-personal-data-protection-for-ai-agents-operator-accountability",
+      "https://news.mtn.co.kr/news-detail/2026092316363993251"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coree-pipc-guide-agents-ia-donnees-personnelles-responsabilite-entreprises.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7459162",
+      "auteur": "cskkkk",
+      "url": "https://pixabay.com/photos/city-buildings-night-view-seoul-7459162/"
+    }
   }
 ]
