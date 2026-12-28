@@ -36729,5 +36729,41 @@
       "date_annonce": "2026-12-27",
       "source": "https://www.frenchweb.fr/breaking-news/chez-alan-395-salaries-et-anciens-salaries-ont-cede-pour-89-millions-d-euros-de-titres/b7dbc0e7-3a19-4484-a253-5f6544d35b26"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "mena-startups-4-milliards-dollars-2026-fintech-arabie-saoudite-bilan",
+    "title": "MENA : les startups lèvent 4,1 milliards de dollars en 2026",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Bilan 2026 des levées des startups MENA (Arab News, 26/12/2026) : 4,1 Md$ en 474 opérations",
+    "sources": [
+      "https://www.arabnews.com/startups/startup-2026-wrap-fintech-draws-22bn-as-mena-startup-funding-tops-4bn-3017655",
+      "https://www.wamda.com/en/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery",
+      "https://www.wamda.com/2026/10/mena-startup-funding-surges-1-1-billion-september-2026"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mena-startups-4-milliards-dollars-2026-fintech-arabie-saoudite-bilan.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3161105",
+      "auteur": "kamzyw",
+      "url": "https://pixabay.com/photos/city-the-skyscraper-architecture-3161105/"
+    },
+    "levee": {
+      "entreprise": "Tamara",
+      "pays": "Arabie saoudite",
+      "secteur": "Fintech (paiement fractionné)",
+      "agents_ia": false,
+      "montant": 400000000,
+      "devise": "USD",
+      "tour": "Financement adossé à des actifs (dette)",
+      "investisseurs": [
+        "MUFG Bank",
+        "Standard Chartered"
+      ],
+      "date_annonce": null,
+      "source": "https://www.wamda.com/en/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery"
+    }
   }
 ]
