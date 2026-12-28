@@ -36893,5 +36893,36 @@
       "auteur": "Bru-nO",
       "url": "https://pixabay.com/photos/blood-pressure-stethoscope-medical-1584223/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "boldvoice-startup-americaine-coaching-accent-anglais-ia",
+    "title": "BoldVoice : l'application new-yorkaise qui corrige l'accent anglais",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup BoldVoice",
+    "startups": [
+      {
+        "nom": "BoldVoice",
+        "site": "boldvoice.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.alleywatch.com/2026/01/boldvoice-ai-accent-non-native-english-coaching-pronunciation-training-platform-anada-lakra/",
+      "https://pulse2.com/boldvoice-21-million-series-a/",
+      "https://www.vcaonline.com/news/2026012804/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach/",
+      "https://techcrunch.com/?p=2182650",
+      "https://www.ycombinator.com/companies/boldvoice"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/boldvoice-startup-americaine-coaching-accent-anglais-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2941753",
+      "auteur": "freestocks-photos",
+      "url": "https://pixabay.com/photos/audio-concert-mic-microphone-music-2941753/"
+    }
   }
 ]
