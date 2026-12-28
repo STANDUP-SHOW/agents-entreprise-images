@@ -36668,5 +36668,27 @@
       "auteur": "AJEL",
       "url": "https://pixabay.com/photos/lady-justice-jurisdiction-straight-677945/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "trump-refuse-signer-loi-export-puces-ia-chine-sans-signature",
+    "title": "Puces d'IA : Trump laisse passer la loi d'export sans la signer",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Trump refuse de signer l'Export Controls Modernization Act mais le laisse devenir loi – 27/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+      "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "https://www.unite.ai/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-warning/",
+      "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/trump-refuse-signer-loi-export-puces-ia-chine-sans-signature.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "281123",
+      "auteur": "pogo_mm",
+      "url": "https://pixabay.com/photos/capitol-washington-us-usa-america-281123/"
+    }
   }
 ]
