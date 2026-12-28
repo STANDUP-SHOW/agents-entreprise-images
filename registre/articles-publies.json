@@ -37104,5 +37104,34 @@
       "auteur": "wzdigiphoto",
       "url": "https://pixabay.com/photos/substation-electricity-power-line-4913237/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "worth-startup-americaine-ia-souscription-credit-pme",
+    "title": "Worth : l'IA qui accélère l'ouverture de comptes des PME en banque",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Worth",
+    "startups": [
+      {
+        "nom": "Worth",
+        "site": "worthai.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://lite.aol.com/tech/story/0022/20260324/9677158.htm",
+      "https://www.fintechfutures.com/venture-capital-funding/us-fintech-worth-bags-30m-in-series-a-funding",
+      "https://www.startupsraised.com/news/worth-raises-series-a"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/worth-startup-americaine-ia-souscription-credit-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8032702",
+      "auteur": "timmossholder",
+      "url": "https://pixabay.com/photos/sign-open-sign-signage-business-8032702/"
+    }
   }
 ]
