@@ -36765,5 +36765,39 @@
       "date_annonce": null,
       "source": "https://www.wamda.com/en/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inde-introductions-bourse-startups-2027-phonepe-razorpay-acko",
+    "title": "Inde : 18 à 20 introductions en Bourse de startups attendues en 2027",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Inde – perspectives des introductions en Bourse de startups en 2027 (Inc42, 27/12/2026 ; Goldman Sachs)",
+    "sources": [
+      "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+      "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "https://www.kotakneo.com/news/market-news/india-inc-likely-to-raise-over-60-billion-in-2027-through-ipos-secondary-sales-and-qips-says-goldman-sachs/",
+      "https://www.businesstoday.in/bt-tv/whats-hot/short-video/goldman-sachs-sees-60-billion-fundraising-from-indias-equity-markets-in-2027-stock-market-news-574126-2026-12-17"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inde-introductions-bourse-startups-2027-phonepe-razorpay-acko.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1942060",
+      "auteur": "PIX1861",
+      "url": "https://pixabay.com/photos/chart-trading-courses-analysis-1942060/"
+    },
+    "levee": {
+      "entreprise": "Acko",
+      "pays": "Inde",
+      "secteur": "Assurance en ligne",
+      "agents_ia": false,
+      "montant": 12500000000,
+      "devise": "INR",
+      "tour": "Introduction en Bourse (DRHP déposé, augmentation de capital jusqu'à 1 250 crores de roupies)",
+      "investisseurs": [],
+      "date_annonce": null,
+      "source": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/"
+    }
   }
 ]
