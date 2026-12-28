@@ -37324,5 +37324,46 @@
       "auteur": "Campaign_Creators",
       "url": "https://pixabay.com/photos/marketing-digital-marketing-office-3724796/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "ia-locale-pme-rancongiciel-securiser-serveur-ia",
+    "title": "IA installée dans nos locaux : la PME devient-elle une cible pour les rançongiciels ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : une IA installée en local (serveur ou boîtier) expose-t-elle davantage l'entreprise aux rançongiciels ?",
+    "question": "Installer une IA dans ses locaux rend-il une PME plus vulnérable aux rançongiciels ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.it-connect.fr/securite-ia-plus-de-1-100-serveurs-ollama-exposes-sur-le-web-sans-authentification/ (03/09/2025, Cisco Talos) ; https://www.lemondeinformatique.fr/actualites/lire-un-niveau-de-menaces-toujours-tres-eleve-en-2025-selon-l-anssi-99602.html (11/03/2026, ANSSI)",
+    "solutions_comparees": [
+      "Ollama",
+      "Claude Team",
+      "Mistral AI",
+      "OVHcloud AI Endpoints",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.lemondeinformatique.fr/actualites/lire-un-niveau-de-menaces-toujours-tres-eleve-en-2025-selon-l-anssi-99602.html",
+      "https://www.cybermalveillance.gouv.fr/diagnostic/accueil",
+      "https://www.it-connect.fr/securite-ia-plus-de-1-100-serveurs-ollama-exposes-sur-le-web-sans-authentification/",
+      "https://docs.ollama.com/faq",
+      "https://ollama.com/pricing",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/",
+      "https://zeydo.fr/security",
+      "https://zeydo.fr/agents/soc-analyst-junior",
+      "https://zeydo.fr/agents/administrateur-systemes-et-reseaux",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/ia-locale-pme-rancongiciel-securiser-serveur-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1172193",
+      "auteur": "eak_kkk",
+      "url": "https://pixabay.com/photos/network-computer-line-lan-plug-1172193/"
+    }
   }
 ]
