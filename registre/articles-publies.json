@@ -36924,5 +36924,35 @@
       "auteur": "freestocks-photos",
       "url": "https://pixabay.com/photos/audio-concert-mic-microphone-music-2941753/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "mytra-startup-americaine-robots-stockage-palettes",
+    "title": "Mytra : les robots qui suppriment les allées des entrepôts",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Mytra",
+    "startups": [
+      {
+        "nom": "Mytra",
+        "site": "mytra.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/mytra-120-million-series-c/",
+      "https://www.dcvelocity.com/material-handling/robotics/warehouse-automation-startup-gains-120-million-new-tech",
+      "https://thebridge.jp/2026/02/mytra-120m-series-c-warehouse-robotics-ex-tesla-optimus",
+      "https://www.startupsraised.com/news/mytra-raises-series-c"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mytra-startup-americaine-robots-stockage-palettes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "852937",
+      "auteur": "falco",
+      "url": "https://pixabay.com/photos/logistics-warehouse-transport-852937/"
+    }
   }
 ]
