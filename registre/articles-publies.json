@@ -37045,5 +37045,35 @@
       "auteur": "bones64",
       "url": "https://pixabay.com/photos/congress-architecture-building-sky-3290053/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "halcyon-startup-americaine-ia-donnees-energie",
+    "title": "Halcyon : l'IA qui décrypte la réglementation de l'énergie américaine",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Halcyon",
+    "startups": [
+      {
+        "nom": "Halcyon",
+        "site": "halcyon.io"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://coverager.com/halcyon-raises-21-million/",
+      "https://pulse2.com/halcyon-21-million-raised-for-ai-powered-energy-intelligence-platform",
+      "https://technologies.org/halcyon-raises-21-million-to-turn-energy-intelligence-into-infrastructure-advantage/",
+      "https://halcyon.io"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/halcyon-startup-americaine-ia-donnees-energie.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "433419",
+      "auteur": "sfedor",
+      "url": "https://pixabay.com/photos/power-line-power-lines-energetics-433419/"
+    }
   }
 ]
