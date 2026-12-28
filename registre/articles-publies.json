@@ -37244,5 +37244,44 @@
       "auteur": "helpsg",
       "url": "https://pixabay.com/photos/business-professional-teamwork-1219868/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "vitrier-agent-ia-bris-de-glace-securisation-devis-commandes-vitrage",
+    "title": "Vitrier : quelles tâches confier à un agent IA, de l'appel de casse à la pose ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : vitrier, tâches d'un agent IA (bris de glace, sécurisation, devis obligatoire, commandes de vitrage)",
+    "question": "Quelles tâches un vitrier peut-il confier à un agent IA, de l'appel de casse à la pose du vitrage ?",
+    "theme": "metiers-et-process",
+    "preuve_question": "https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et (DGE, 07/10/2026 : 27 % des chefs d'entreprise artisanale utilisent l'IA, devis et planification cités) ; https://www.inc-conso.fr/sites/default/files/pdf/Tableau_devis.pdf (vitrerie soumise au devis obligatoire)",
+    "solutions_comparees": [
+      "ServiceTitan AI Virtual Agent",
+      "Housecall Pro",
+      "Obat",
+      "Ringover agents IA",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.inc-conso.fr/sites/default/files/pdf/Tableau_devis.pdf",
+      "https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix",
+      "https://www.entreprises.gouv.fr/decryptages-de-nos-experts/intelligence-artificielle-et-artisanat-usages-conditions-de-reussite-et",
+      "https://www.servicetitan.com/features/pro/virtual-agent",
+      "https://www.housecallpro.com/pricing/",
+      "https://www.obat.fr/tarifs/",
+      "https://www.ringover.fr/tarifs",
+      "https://zeydo.fr/agents/assistant-vitrier",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/vitrier-agent-ia-bris-de-glace-securisation-devis-commandes-vitrage.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1391025",
+      "auteur": "paulsbarlow7",
+      "url": "https://pixabay.com/photos/broken-glass-school-damaged-window-1391025/"
+    }
   }
 ]
