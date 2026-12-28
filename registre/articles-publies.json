@@ -37163,5 +37163,37 @@
       "auteur": "Joenomias",
       "url": "https://pixabay.com/photos/plug-in-electricity-e-car-2783574/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-thatch-budgets-sante-salaries",
+    "title": "Business model de Thatch : la santé des salariés à 45 $ par mois",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Thatch",
+    "startups": [
+      {
+        "nom": "Thatch",
+        "site": "thatch.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.thatch.com/pricing",
+      "https://www.thatch.com/blog/thatch-series-c-announcement",
+      "https://techcrunch.com/?p=3164314",
+      "https://medcitynews.com/2026/09/thatch-secures-108m-reaches-1b-valuation/",
+      "https://techcrunch.com/2025/04/03/thatch-raises-40m-to-give-employees-more-control-of-their-health-insurance-choices",
+      "https://www.service-public.fr/particuliers/vosdroits/F20739"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-thatch-budgets-sante-salaries.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5835366",
+      "auteur": "herbert11timtim",
+      "url": "https://pixabay.com/photos/doctor-patient-handshake-5835366/"
+    }
   }
 ]
