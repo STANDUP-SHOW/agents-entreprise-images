@@ -37195,5 +37195,54 @@
       "auteur": "herbert11timtim",
       "url": "https://pixabay.com/photos/doctor-patient-handshake-5835366/"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-intermediaires-finance-assurance-2026-12-28",
+    "title": "5 startups américaines qui équipent courtiers et conseillers d'IA",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : l'IA des intermédiaires de la finance et de l'assurance",
+    "startups": [
+      {
+        "nom": "Nevis",
+        "site": "neviswealth.com"
+      },
+      {
+        "nom": "Greenboard",
+        "site": "greenboard.com"
+      },
+      {
+        "nom": "Arva AI",
+        "site": "arva.ai"
+      },
+      {
+        "nom": "Worth",
+        "site": "worthai.com"
+      },
+      {
+        "nom": "Advocate Technologies",
+        "site": "advocate.app"
+      }
+    ],
+    "theme": "IA pour les intermédiaires de la finance et de l'assurance",
+    "sources": [
+      "https://www.neviswealth.com/blog/nevis-raises-70m-series-b/",
+      "https://techstartups.com/2026/10/26/nevis-raises-70m-in-series-b-funding-backed-by-charles-schwab-as-ai-wealth-management-platform-grows-to-700b-in-assets/",
+      "https://fortune.com/2026/05/12/greenboard-raises-15-5-million-series-a-to-keep-compliance-from-slowing-down-business/",
+      "https://financialit.net/news/fundraising-news/greenboard-raises-20m-make-everyone-compliance-champion",
+      "https://pulse2.com/arva-ai-raises-20-million-to-automate-critical-banking-operations/",
+      "https://lite.aol.com/tech/story/0022/20260324/9677158.htm",
+      "https://pulse2.com/advocate-technologies-raises-18-million-to-bring-transparency-to-a-trillion-dollar-commercial-insurance-market/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-intermediaires-finance-assurance-2026-12-28.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1219868",
+      "auteur": "helpsg",
+      "url": "https://pixabay.com/photos/business-professional-teamwork-1219868/"
+    }
   }
 ]
