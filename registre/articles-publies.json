@@ -37926,5 +37926,35 @@
       "date_annonce": "2026-12-28",
       "source": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "walden-robotics-startup-americaine-robots-usines-toyota",
+    "title": "Walden Robotics : les robots à roues issus de Toyota déjà en usine",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Walden Robotics",
+    "startups": [
+      {
+        "nom": "Walden Robotics",
+        "site": "waldenrobotics.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid",
+      "https://www.01net.it/walden-robotics-launches-with-300-million-to-put-general-purpose-robots-to-work-today/",
+      "https://www.startupsraised.com/news/walden-robotics-raises-seed",
+      "https://www.waldenrobotics.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/walden-robotics-startup-americaine-robots-usines-toyota.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2222067",
+      "auteur": "Eccofinishing",
+      "url": "https://pixabay.com/photos/the-truck-cab-paint-painting-hoses-2222067/"
+    }
   }
 ]
