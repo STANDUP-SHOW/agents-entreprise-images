@@ -37890,5 +37890,41 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/heart-human-anatomy-nerves-muscles-2607178/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "unmannd-leve-5-millions-dollars-accel-intercepteur-anti-drones-inde",
+    "title": "UNMANND lève 5 millions de dollars pour son intercepteur anti-drones",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "UNMANND – amorçage – 5 M$",
+    "sources": [
+      "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+      "https://indianstartupnews.com/funding/defence-tech-startup-unmannd-raises-5-million-to-put-its-fury-drone-interceptor-into-service-12956478",
+      "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/unmannd-leve-5-millions-dollars-accel-intercepteur-anti-drones-inde.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2574006",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/mountain-sky-clouds-nature-drone-2574006/"
+    },
+    "levee": {
+      "entreprise": "UNMANND",
+      "pays": "Inde",
+      "secteur": "Défense / drones et anti-drones",
+      "agents_ia": false,
+      "montant": 5000000,
+      "devise": "USD",
+      "tour": "Amorçage",
+      "investisseurs": [
+        "Accel",
+        "Speciale Invest"
+      ],
+      "date_annonce": "2026-12-28",
+      "source": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/"
+    }
   }
 ]
