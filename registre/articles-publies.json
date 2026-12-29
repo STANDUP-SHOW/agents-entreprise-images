@@ -37550,5 +37550,41 @@
       "auteur": "carlosalbertoteixeira",
       "url": "https://pixabay.com/photos/password-security-dump-memory-704252/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "loueur-vehicules-agent-ia-devis-contrats-etats-des-lieux-litiges",
+    "title": "Loueur de véhicules : un agent IA peut-il gérer devis, contrats et litiges de retour ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA pour un loueur de véhicules (devis entreprises, contrats, litiges de restitution)",
+    "question": "Un loueur de véhicules peut-il confier ses devis entreprises, ses contrats et le suivi des litiges de restitution à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.techspot.com/news/108471-hertz-turns-ai-rental-car-inspections-faces-backlash.html",
+    "solutions_comparees": [
+      "HubSpot Sales Hub",
+      "Microsoft 365 Copilot Business",
+      "Fleetee",
+      "Rentware",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.techspot.com/news/108471-hertz-turns-ai-rental-car-inspections-faces-backlash.html",
+      "https://zeydo.fr/agents/charge-devis-location-vehicules",
+      "https://zeydo.fr/pricing",
+      "https://www.hubspot.fr/pricing/sales",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing-new",
+      "https://www.fleetee.io/tarifs",
+      "https://rentware.com/en/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/loueur-vehicules-agent-ia-devis-contrats-etats-des-lieux-litiges.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "539659",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/insurance-damage-repair-checklist-539659/"
+    }
   }
 ]
