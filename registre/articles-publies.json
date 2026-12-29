@@ -37760,5 +37760,45 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/income-tax-calculation-calculate-491626/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "fareye-introduction-bourse-inde-logiciel-livraison-microsoft-cession-actions",
+    "title": "FarEye dépose son projet d'introduction en Bourse en Inde",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "FarEye – dépôt du DRHP pour une IPO par cession seule (OFS) – fin décembre 2026",
+    "sources": [
+      "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+      "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+      "https://india.entrepreneur.com/business-news/microsoft-elevation-capital-and-dhl-backed-fareye-files-ipo-papers"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fareye-introduction-bourse-inde-logiciel-livraison-microsoft-cession-actions.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7001054",
+      "auteur": "ibrahimpoonawala553",
+      "url": "https://pixabay.com/photos/boats-sea-skyline-cityscape-7001054/"
+    },
+    "levee": {
+      "entreprise": "FarEye Technologies",
+      "pays": "Inde",
+      "secteur": "Logiciel SaaS de gestion des livraisons",
+      "agents_ia": false,
+      "montant": null,
+      "devise": "INR",
+      "tour": "Introduction en Bourse (cession seule, 48 179 907 actions)",
+      "investisseurs": [
+        "TCV",
+        "Elevation Capital",
+        "23i (DHL Group)",
+        "Eight Roads Ventures",
+        "The Fundamentum Partnership",
+        "Microsoft"
+      ],
+      "date_annonce": "2026-12-28",
+      "source": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467"
+    }
   }
 ]
