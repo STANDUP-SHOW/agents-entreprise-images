@@ -37800,5 +37800,35 @@
       "date_annonce": "2026-12-28",
       "source": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "trovy-startup-americaine-carte-de-credit-adossee-au-logement",
+    "title": "Trovy : la fintech qui adosse une carte de crédit à la maison",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Trovy",
+    "startups": [
+      {
+        "nom": "Trovy",
+        "site": "trovy.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/trovy-raises-15-million-series-a-bringing-total-funding-to-25-million/",
+      "https://thefintechtimes.com/trovy-puts-home-equity-on-a-credit-card-at-mortgage-rates/",
+      "https://www.axios.com/pro/fintech-deals/2026/06/24/trovy-home-equity-credit-card",
+      "https://www.ieom.fr/IMG/rapport_annuel_ieom_wallis-et-futuna_2020/index-122.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/trovy-startup-americaine-carte-de-credit-adossee-au-logement.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4590531",
+      "auteur": "Ernest_Roy",
+      "url": "https://pixabay.com/photos/home-real-estate-architecture-4590531/"
+    }
   }
 ]
