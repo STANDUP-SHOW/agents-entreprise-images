@@ -37630,5 +37630,35 @@
       "date_annonce": "2026-12-29",
       "source": "https://news.pedaily.cn/202612/573802.shtml"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "corridor-startup-americaine-courtage-assurance-sante-pme",
+    "title": "Corridor : le courtier qui assure la santé des PME grâce à l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Corridor",
+    "startups": [
+      {
+        "nom": "Corridor",
+        "site": "corridoradvisors.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/09/21/corridor-raises-25m-seed-to-build-a-health-benefits-brokerage-for-smbs/",
+      "https://thenextweb.com/news/corridor-25m-seed-bain-capital-ventures-ai-benefits-brokerage",
+      "https://coverager.com/corridor-raises-25-million/",
+      "https://corridoradvisors.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/corridor-startup-americaine-courtage-assurance-sante-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "593296",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/laptops-meeting-businessmen-593296/"
+    }
   }
 ]
