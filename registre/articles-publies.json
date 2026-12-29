@@ -37467,5 +37467,43 @@
       "auteur": "manolofranco",
       "url": "https://pixabay.com/photos/torres-madrid-darling-clouds-1670886/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "microbrasserie-agent-ia-devis-evenements-futs-planning-brassins",
+    "title": "Microbrasserie : quelles tâches confier à un agent IA, des devis d'événements aux brassins ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : tâches d'un agent IA en microbrasserie (devis d'événements, fûts, brassins, volumes pour la DRM)",
+    "question": "Quelles tâches une microbrasserie peut-elle confier à un agent IA, des devis d'événements au planning des brassins ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.presse-citron.net/chatgpt-est-le-nouveau-meilleur-ami-des-brasseurs-de-biere/",
+    "solutions_comparees": [
+      "Ekos",
+      "VicinityBrew",
+      "Breww",
+      "Axonaut",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://brasseurs-de-france.com/wp-content/uploads/2026/02/CP-eco-marche-bilan-2025-03022026.pdf",
+      "https://www.douane.gouv.fr/professionnels/alcools-boissons-alcooliques/vous-produisez-ou-transformez-des-alcools",
+      "https://zeydo.fr/agents/charge-clientele-microbrasserie-devis-evenements",
+      "https://zeydo.fr/agents/responsable-production-microbrasserie",
+      "https://zeydo.fr/pricing",
+      "https://www.goekos.com/pricing/",
+      "https://www.vicinitybrew.com/",
+      "https://www.breww.com/pricing/",
+      "https://axonaut.com/tarifs"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/microbrasserie-agent-ia-devis-evenements-futs-planning-brassins.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2449887",
+      "auteur": "cerdadebbie",
+      "url": "https://pixabay.com/photos/beer-brewing-craft-beer-craft-2449887/"
+    }
   }
 ]
