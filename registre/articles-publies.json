@@ -37586,5 +37586,49 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/insurance-damage-repair-checklist-539659/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "robbyant-ant-group-leve-6-milliards-yuans-serie-a-robots-ia",
+    "title": "Robbyant, filiale d'Ant Group, lève 6 milliards de yuans en série A",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Robbyant (Ant Group) – série A – 6 Md CNY",
+    "sources": [
+      "https://news.pedaily.cn/202612/573802.shtml",
+      "https://www.nbd.com.cn/articles/2026-12-29/4690028.html",
+      "https://www.unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/",
+      "https://autonews.gasgoo.com/articles/icv/robbyant-plans-to-raise-15-billion-yuan-pursuing-second-round-by-year-end-2084895530361520129",
+      "https://www.robbyant.com/about-robby"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/robbyant-ant-group-leve-6-milliards-yuans-serie-a-robots-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5501210",
+      "auteur": "Ferdinand-Feng",
+      "url": "https://pixabay.com/photos/huangpu-river-pudong-shanghai-china-5501210/"
+    },
+    "levee": {
+      "entreprise": "Robbyant (Shanghai Ant Lingbo Technology)",
+      "pays": "Chine",
+      "secteur": "IA incarnée / robotique",
+      "agents_ia": false,
+      "montant": 6000000000,
+      "devise": "CNY",
+      "tour": "Série A",
+      "investisseurs": [
+        "Ant Group",
+        "China Telecom AI Fund",
+        "Inovance",
+        "Lens Technology",
+        "Shenzhen Capital Group",
+        "Legend Capital",
+        "Primavera Capital",
+        "CITIC Securities Investment"
+      ],
+      "date_annonce": "2026-12-29",
+      "source": "https://news.pedaily.cn/202612/573802.shtml"
+    }
   }
 ]
