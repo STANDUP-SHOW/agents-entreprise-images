@@ -37445,5 +37445,27 @@
       "auteur": "wal_172619",
       "url": "https://pixabay.com/photos/taxi-traffic-jam-strike-traffic-4121829/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "indramind-rachete-actifs-graphext-ia-agentique-analyse-donnees-madrid",
+    "title": "IndraMind rachète les actifs de Graphext pour muscler son IA agentique",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "IndraMind (Indra) – rachat des actifs de Graphext – 28/12/2026",
+    "sources": [
+      "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics",
+      "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities",
+      "https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics",
+      "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/indramind-rachete-actifs-graphext-ia-agentique-analyse-donnees-madrid.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1670886",
+      "auteur": "manolofranco",
+      "url": "https://pixabay.com/photos/torres-madrid-darling-clouds-1670886/"
+    }
   }
 ]
