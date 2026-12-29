@@ -37505,5 +37505,27 @@
       "auteur": "cerdadebbie",
       "url": "https://pixabay.com/photos/beer-brewing-craft-beer-craft-2449887/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "minus-zero-ferme-startup-indienne-voiture-autonome-lecons-deeptech",
+    "title": "Minus Zero ferme : les leçons d'une start-up de conduite autonome",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Minus Zero – fermeture – 29/12/2026",
+    "sources": [
+      "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
+      "https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down",
+      "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
+      "https://www.businesstoday.in/technology/startups/story/we-are-winding-down-minus-zero-how-a-bengaluru-startups-self-driving-ambitions-ran-out-of-runway-576219-2026-12-29"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/minus-zero-ferme-startup-indienne-voiture-autonome-lecons-deeptech.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7859033",
+      "auteur": "wal_172619",
+      "url": "https://pixabay.com/photos/traffic-city-traffic-jam-cars-7859033/"
+    }
   }
 ]
