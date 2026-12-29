@@ -38016,5 +38016,34 @@
       "auteur": "bassbrewery",
       "url": "https://pixabay.com/photos/port-hamburg-hdr-container-elbe-4188383/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "furientis-startup-americaine-missiles-intercepteurs-low-cost",
+    "title": "Furientis : la startup qui veut produire des missiles en série",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Furientis",
+    "startups": [
+      {
+        "nom": "Furientis",
+        "site": "furientis.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/10/06/furientis-lands-25m-from-benchmark-to-mass-produce-low-cost-missile-interceptors/",
+      "https://fortune.com/2026/05/14/furientis-missiles-defense-anduril-military-drone-interceptors/",
+      "https://dealroom.co/companies/furientis/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/furientis-startup-americaine-missiles-intercepteurs-low-cost.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "693270",
+      "auteur": "SpaceX-Imagery",
+      "url": "https://pixabay.com/photos/rocket-launch-steam-smoke-trail-693270/"
+    }
   }
 ]
