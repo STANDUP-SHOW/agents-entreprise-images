@@ -38252,5 +38252,27 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/group-people-reading-working-cafe-2606784/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "rein-security-prend-controle-assistant-ia-sante-amazon-injection-prompt",
+    "title": "Rein Security dit avoir piraté l'assistant santé d'Amazon en anglais",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Rein Security – prise de contrôle de l'assistant Health AI d'Amazon (FT 28/12)",
+    "sources": [
+      "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+      "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/",
+      "https://lp.reinsec.io/hubfs/Rein%20-%20How%20We%20Took%20Control%20of%20Amazons%20Health%20AI%20Agent.pdf",
+      "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rein-security-prend-controle-assistant-ia-sante-amazon-injection-prompt.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "840125",
+      "auteur": "Parentingupstream",
+      "url": "https://pixabay.com/photos/stethoscope-hospital-doctor-health-840125/"
+    }
   }
 ]
