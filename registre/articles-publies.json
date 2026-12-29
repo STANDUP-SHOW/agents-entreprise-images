@@ -38200,5 +38200,57 @@
       "auteur": "logi30",
       "url": "https://pixabay.com/photos/outdoor-pool-swim-swimming-pool-4663151/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-mega-tours-amorcage-2026-12-29",
+    "title": "Méga-tours d'amorçage : 5 startups américaines qui ont levé gros",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : méga-tours d amorçage",
+    "startups": [
+      {
+        "nom": "Walden Robotics",
+        "site": "waldenrobotics.com"
+      },
+      {
+        "nom": "Dream Labs",
+        "site": "dreamlabs.ai"
+      },
+      {
+        "nom": "Arkenstone Defense",
+        "site": "arkenstonedefense.com"
+      },
+      {
+        "nom": "Scuba",
+        "site": "scuba.app"
+      },
+      {
+        "nom": "Corridor",
+        "site": "corridoradvisors.com"
+      }
+    ],
+    "theme": "Méga-tours d amorçage",
+    "sources": [
+      "https://news.crunchbase.com/venture/seed-seriesa-startup-megadeals-ai-2026/",
+      "https://fortune.com/2026/01/30/100-million-plus-funding-rounds-rare-40-seed-series-a-rounds-are-clearing-that-bar",
+      "https://thenextweb.com/news/walden-robotics-300-million-toyota-humanoid",
+      "https://siliconangle.com/2026/10/19/dream-labs-raises-90m-to-help-build-more-intelligent-robots-with-simple-video-feeds/",
+      "https://www.unite.ai/dream-labs-raises-90m-seed-to-bring-robot-ai-across-different-machines/",
+      "https://siliconangle.com/2026/07/08/arkenstone-defense-launches-35m-help-startups-sell-pentagon/",
+      "https://salestechstar.com/?p=267716",
+      "https://upstartsmedia.com/p/exclusive-slack-alums-launch-scuba",
+      "https://techcrunch.com/2026/09/21/corridor-raises-25m-seed-to-build-a-health-benefits-brokerage-for-smbs/",
+      "https://thenextweb.com/news/corridor-25m-seed-bain-capital-ventures-ai-benefits-brokerage"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-mega-tours-amorcage-2026-12-29.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2606784",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/group-people-reading-working-cafe-2606784/"
+    }
   }
 ]
