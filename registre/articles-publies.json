@@ -38045,5 +38045,44 @@
       "auteur": "SpaceX-Imagery",
       "url": "https://pixabay.com/photos/rocket-launch-steam-smoke-trail-693270/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "reseau-magasins-franchise-ia-centralisee-cloud-ou-locale-point-de-vente",
+    "title": "Réseau de magasins ou franchise : IA centralisée dans le cloud ou IA par point de vente ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : réseau de points de vente ou franchise, IA centralisée cloud, locale par magasin ou hybride (enquête Banque Populaire / FFF 2026)",
+    "question": "Dans un réseau de magasins ou de franchisés, faut-il une IA centralisée dans le cloud ou une IA locale dans chaque point de vente ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.franchise-fff.com/wp-content/uploads/2026/05/Mini-synthese-4-BP-IA-au-coeur-de-la-transformation-digitale.pdf",
+    "solutions_comparees": [
+      "Google Workspace (Gemini)",
+      "Ollama",
+      "Mistral AI",
+      "OVHcloud AI Endpoints",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.franchise-fff.com/wp-content/uploads/2026/03/FFF-CP-indicateursFranchise2025-mars2026-V2.pdf",
+      "https://www.franchise-fff.com/wp-content/uploads/2026/05/Mini-synthese-4-BP-IA-au-coeur-de-la-transformation-digitale.pdf",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/enterprise",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security",
+      "https://workspace.google.com/intl/fr/pricing",
+      "https://ollama.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/reseau-magasins-franchise-ia-centralisee-cloud-ou-locale-point-de-vente.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4181395",
+      "auteur": "kasjanf",
+      "url": "https://pixabay.com/photos/girl-shop-souvenirs-woman-shelf-4181395/"
+    }
   }
 ]
