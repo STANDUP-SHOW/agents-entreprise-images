@@ -38274,5 +38274,20 @@
       "auteur": "Parentingupstream",
       "url": "https://pixabay.com/photos/stethoscope-hospital-doctor-health-840125/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "demande-max",
+    "slug": "zeydo-programmes-startups-aws-ovhcloud-google-cloud-nvidia-inception",
+    "title": "ZeyDo rejoint les programmes startups d’AWS, OVHcloud, Google Cloud et NVIDIA. Quel intérêt pour les entreprises ?",
+    "category_slug": "agents-ia",
+    "mode": "texte fourni par max",
+    "evenement": "ZeyDo sélectionné dans AWS Activate, OVHcloud Startup Program, Google for Startups Cloud Program, NVIDIA Inception",
+    "sources": [
+      "https://aws.amazon.com/fr/startups/credits/",
+      "https://docs.ovhcloud.com/fr/guides/account-and-service-management/startup-program/landing-page-startup-program",
+      "https://cloud.google.com/startup?hl=fr",
+      "https://www.nvidia.com/en-us/startups/"
+    ]
   }
 ]
