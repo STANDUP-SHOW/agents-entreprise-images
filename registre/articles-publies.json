@@ -37660,5 +37660,44 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/laptops-meeting-businessmen-593296/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "accessibilite-numerique-site-pme-obligation-2025-agent-ia",
+    "title": "Site d'une PME et accessibilité numérique : l'IA peut-elle aider à se mettre en règle ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : accessibilité numérique (directive 2019/882, depuis le 28/06/2025) et apport de l'IA",
+    "question": "Une PME doit-elle rendre son site accessible depuis juin 2025, et l'IA peut-elle l'aider à se mettre en règle ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://entreprendre.service-public.gouv.fr/actualites/A18669",
+    "solutions_comparees": [
+      "accessiBe",
+      "Deque axe",
+      "Tanaguru",
+      "Ara",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/actualites/A18669",
+      "https://design.numerique.gouv.fr/articles/2025-07-31-european-accessibility-act/",
+      "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-order-requires-online-marketer-pay-1-million-deceptive-claims-its-ai-product-could-make-websites",
+      "https://zeydo.fr/agents/graphiste-web",
+      "https://zeydo.fr/agents/developpeur-wordpress",
+      "https://zeydo.fr/pricing",
+      "https://accessibe.com/pricing",
+      "https://www.deque.com/axe/devtools/",
+      "https://tanaguru.com/",
+      "https://ara.numerique.gouv.fr/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/accessibilite-numerique-site-pme-obligation-2025-agent-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4009348",
+      "auteur": "Jemtee",
+      "url": "https://pixabay.com/photos/office-internet-web-design-computer-4009348/"
+    }
   }
 ]
