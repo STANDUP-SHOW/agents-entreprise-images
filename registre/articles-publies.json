@@ -37527,5 +37527,28 @@
       "auteur": "wal_172619",
       "url": "https://pixabay.com/photos/traffic-city-traffic-jam-cars-7859033/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "anthropic-retire-umber-finch-claude-desktop-collecte-donnees-appareil",
+    "title": "Claude Desktop : Anthropic retire Umber Finch, son module de contrôle",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Anthropic – retrait du module Umber Finch de Claude Desktop – 28/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
+      "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/",
+      "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
+      "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/anthropic-retire-umber-finch-claude-desktop-collecte-donnees-appareil.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "704252",
+      "auteur": "carlosalbertoteixeira",
+      "url": "https://pixabay.com/photos/password-security-dump-memory-704252/"
+    }
   }
 ]
