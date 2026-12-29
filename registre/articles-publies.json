@@ -37830,5 +37830,35 @@
       "auteur": "Ernest_Roy",
       "url": "https://pixabay.com/photos/home-real-estate-architecture-4590531/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "kind-designs-startup-americaine-digues-vivantes-imprimees-3d",
+    "title": "Kind Designs : la startup de Miami qui imprime des digues vivantes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Kind Designs",
+    "startups": [
+      {
+        "nom": "Kind Designs",
+        "site": "kinddesigns.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://3dprintingindustry.com/news/kind-designs-raises-10m-pre-series-a-at-70m-valuation-to-scale-3d-printed-seawalls-253300/",
+      "https://www.wlrn.org/environment/2025-01-17/south-florida-seawall-marine-life",
+      "https://www.fastcompany.com/91073339/kind-designs-world-changing-ideas-2024",
+      "https://www.kinddesigns.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/kind-designs-startup-americaine-digues-vivantes-imprimees-3d.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3735936",
+      "auteur": "Wickedgood",
+      "url": "https://pixabay.com/photos/storm-surge-breech-hurricane-3735936/"
+    }
   }
 ]
