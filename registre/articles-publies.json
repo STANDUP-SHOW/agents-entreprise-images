@@ -37860,5 +37860,35 @@
       "auteur": "Wickedgood",
       "url": "https://pixabay.com/photos/storm-surge-breech-hurricane-3735936/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "karoo-health-startup-americaine-cardiologie-ia",
+    "title": "Karoo Health : la startup qui coordonne la cardiologie par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Karoo Health",
+    "startups": [
+      {
+        "nom": "Karoo Health",
+        "site": "karoohealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/karoo-health-banks-162m-series-continue-ai-native-cardiovascular-care",
+      "https://www.biospace.com/press-releases/karoo-health-announces-oversubscribed-16-2-million-series-a-co-led-by-7wire-ventures-and-allumia-ventures",
+      "https://www.axios.com/pro/health-tech-deals/2023/06/07/karoo-health-seeds-3m-for-value-based-heart-care",
+      "https://www.abqjournal.com/business/article_937506ae-ef11-11ef-9fa7-77335c9aa7a8.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/karoo-health-startup-americaine-cardiologie-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2607178",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/heart-human-anatomy-nerves-muscles-2607178/"
+    }
   }
 ]
