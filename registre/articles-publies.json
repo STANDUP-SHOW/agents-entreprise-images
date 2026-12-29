@@ -37956,5 +37956,35 @@
       "auteur": "Eccofinishing",
       "url": "https://pixabay.com/photos/the-truck-cab-paint-painting-hoses-2222067/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "arkenstone-defense-startup-americaine-back-office-defense",
+    "title": "Arkenstone Defense : le back-office des startups de la défense",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Arkenstone Defense",
+    "startups": [
+      {
+        "nom": "Arkenstone Defense",
+        "site": "arkenstonedefense.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/2026/07/08/arkenstone-defense-launches-35m-help-startups-sell-pentagon/",
+      "https://tectonicdefense.com/exclusive-arkenstone-emerges-with-35m-to-build-defense-techs-back-office/",
+      "https://dealroom.co/news/137503-arkenstone-defense-raises-35m-seed-to-build-defense-techs-back-office/",
+      "https://arkenstonedefense.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/arkenstone-defense-startup-americaine-back-office-defense.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2690203",
+      "auteur": "Baldur93",
+      "url": "https://pixabay.com/photos/capitol-building-government-building-2690203/"
+    }
   }
 ]
