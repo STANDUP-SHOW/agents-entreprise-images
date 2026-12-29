@@ -37699,5 +37699,35 @@
       "auteur": "Jemtee",
       "url": "https://pixabay.com/photos/office-internet-web-design-computer-4009348/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "nevis-startup-americaine-ia-gestion-de-patrimoine",
+    "title": "Nevis : l'IA new-yorkaise au service des gestionnaires de patrimoine",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Nevis",
+    "startups": [
+      {
+        "nom": "Nevis",
+        "site": "neviswealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.neviswealth.com/blog/nevis-raises-70m-series-b/",
+      "https://techstartups.com/2026/10/26/nevis-raises-70m-in-series-b-funding-backed-by-charles-schwab-as-ai-wealth-management-platform-grows-to-700b-in-assets/",
+      "https://www.startupsraised.com/news/nevis-raises-series-b",
+      "https://vcnewsdaily.com/nevis/venture-capital-funding/ysdptctwwv"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/nevis-startup-americaine-ia-gestion-de-patrimoine.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2724241",
+      "auteur": "nattanan23",
+      "url": "https://pixabay.com/photos/money-coin-investment-business-2724241/"
+    }
   }
 ]
