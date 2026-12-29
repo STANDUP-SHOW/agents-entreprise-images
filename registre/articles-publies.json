@@ -38114,5 +38114,27 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/key-west-florida-hurricane-dennis-81664/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "aws-bedrock-managed-agents-openai-codex-agents-ia-entreprises-apercu",
+    "title": "AWS ouvre Bedrock Managed Agents for OpenAI, propulsé par Codex",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "AWS – aperçu Bedrock Managed Agents for OpenAI (Codex)",
+    "sources": [
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "https://www.unite.ai/aws-previews-codex-powered-managed-agents-on-amazon-bedrock/",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+      "https://aws.amazon.com/about-aws/whats-new/2026/04/bedrock-openai-models-codex-managed-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aws-bedrock-managed-agents-openai-codex-agents-ia-entreprises-apercu.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4862061",
+      "auteur": "JerzyGórecki",
+      "url": "https://pixabay.com/photos/papers-projects-documents-4862061/"
+    }
   }
 ]
