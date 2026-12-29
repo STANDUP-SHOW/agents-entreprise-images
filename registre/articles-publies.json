@@ -38084,5 +38084,35 @@
       "auteur": "kasjanf",
       "url": "https://pixabay.com/photos/girl-shop-souvenirs-woman-shelf-4181395/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-kind-designs-digues-vivantes-imprimees-3d",
+    "title": "Business model de Kind Designs : des digues vivantes au prix du béton",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Kind Designs",
+    "startups": [
+      {
+        "nom": "Kind Designs",
+        "site": "kinddesigns.com"
+      }
+    ],
+    "theme": "Business model",
+    "sources": [
+      "https://3dprintingindustry.com/news/kind-designs-raises-10m-pre-series-a-at-70m-valuation-to-scale-3d-printed-seawalls-253300/",
+      "https://www.wlrn.org/environment/2025-01-17/south-florida-seawall-marine-life",
+      "https://www.startupsraised.com/news/kind-designs-raises-seed",
+      "https://www.kinddesigns.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-kind-designs-digues-vivantes-imprimees-3d.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "81664",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/key-west-florida-hurricane-dennis-81664/"
+    }
   }
 ]
