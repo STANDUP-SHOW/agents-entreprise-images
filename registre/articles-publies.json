@@ -38158,5 +38158,47 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/penmanship-pen-signature-document-2561217/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "piscine-camping-hotel-surveillance-eau-2027-carnet-sanitaire-agent-ia",
+    "title": "Piscine de camping ou d'hôtel : un agent IA peut-il aider à surveiller l'eau dès 2027 ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : transfert de la surveillance des eaux de piscine à l'exploitant au 01/01/2027 (décret 2026-118, arrêté du 23/06/2026)",
+    "question": "Un camping ou un hôtel avec piscine peut-il s'appuyer sur un agent IA pour la surveillance de l'eau et le carnet sanitaire à partir de 2027 ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://questions.assemblee-nationale.fr/q17/17-16774QE.htm",
+    "solutions_comparees": [
+      "Jotform",
+      "Fulcrum",
+      "Kizeo Forms",
+      "Praxedo",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.hauts-de-france.ars.sante.fr/les-eaux-de-piscines",
+      "https://www.paca.ars.sante.fr/piscines",
+      "https://aida.ineris.fr/reglementation/arrete-230626-relatif-a-surveillance-eaux-piscine-pris-application-articles-1332-1",
+      "https://questions.assemblee-nationale.fr/q17/17-16774QE.htm",
+      "https://zeydo.fr/agents/responsable-traitement-eau-piscine",
+      "https://zeydo.fr/agents/assistant-maintenance-batiment",
+      "https://zeydo.fr/agents/agent-hotel",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security",
+      "https://www.jotform.com/pricing/",
+      "https://www.fulcrumapp.com/pricing/",
+      "https://www.kizeo-forms.com/fr/tarifs/",
+      "https://www.praxedo.fr/tarifs/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/piscine-camping-hotel-surveillance-eau-2027-carnet-sanitaire-agent-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4663151",
+      "auteur": "logi30",
+      "url": "https://pixabay.com/photos/outdoor-pool-swim-swimming-pool-4663151/"
+    }
   }
 ]
