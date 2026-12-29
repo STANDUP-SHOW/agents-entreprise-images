@@ -37729,5 +37729,36 @@
       "auteur": "nattanan23",
       "url": "https://pixabay.com/photos/money-coin-investment-business-2724241/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "taxwire-startup-americaine-taxe-sur-les-ventes-externalisee",
+    "title": "Taxwire : la startup qui prend en charge la taxe sur les ventes",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Taxwire",
+    "startups": [
+      {
+        "nom": "Taxwire",
+        "site": "taxwire.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.taxwire.com/taxwire-series-a",
+      "https://fintech.global/2026/07/02/taxwire-lands-25m-to-automate-global-sales-tax/",
+      "https://alleywatch.com/?p=163006",
+      "https://www.taxwire.com/pricing",
+      "https://app.dealroom.co/companies/taxwire"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/taxwire-startup-americaine-taxe-sur-les-ventes-externalisee.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "491626",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/income-tax-calculation-calculate-491626/"
+    }
   }
 ]
