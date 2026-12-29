@@ -38136,5 +38136,27 @@
       "auteur": "JerzyGórecki",
       "url": "https://pixabay.com/photos/papers-projects-documents-4862061/"
     }
+  },
+  {
+    "date": "2026-12-29",
+    "routine": "redacteur-quotidien-1",
+    "slug": "verbraucherzentrale-niedersachsen-met-en-demeure-meta-conditions-agent-ia-muse",
+    "title": "Agent IA Muse : une association allemande met Meta en demeure",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Verbraucherzentrale Niedersachsen – mise en demeure de Meta (Muse)",
+    "sources": [
+      "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
+      "https://www.unite.ai/german-consumer-group-warns-meta-over-muse-ai-agents-terms/",
+      "https://muse.ai/terms-eu-uk",
+      "https://about.fb.com/de/news/2026/12/muse-uebernimmt-die-arbeit-nutzerinnen-behalten-die-kontrolle/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/verbraucherzentrale-niedersachsen-met-en-demeure-meta-conditions-agent-ia-muse.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2561217",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/penmanship-pen-signature-document-2561217/"
+    }
   }
 ]
