@@ -38672,5 +38672,34 @@
       "auteur": "HeungSoon",
       "url": "https://pixabay.com/photos/don-money-call-finance-cash-3565700/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "patlytics-startup-americaine-ia-brevets",
+    "title": "Patlytics : l'IA new-yorkaise qui équipe les avocats en brevets",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Patlytics",
+    "startups": [
+      {
+        "nom": "Patlytics",
+        "site": "patlytics.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://alleywatch.com/?p=162356",
+      "https://www.businesswire.com/news/home/20260408770722/en",
+      "https://techcrunch.com/2025/02/24/patlytics-raises-14m-series-a-funding-for-its-patent-analytics-platform"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/patlytics-startup-americaine-ia-brevets.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "335849",
+      "auteur": "Joergelman",
+      "url": "https://pixabay.com/photos/bookcase-chancellery-attorney-335849/"
+    }
   }
 ]
