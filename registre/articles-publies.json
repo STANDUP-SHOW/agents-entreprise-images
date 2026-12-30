@@ -38894,5 +38894,42 @@
       "auteur": "StartupStockPhotos",
       "url": "https://pixabay.com/photos/meeting-table-startup-start-up-593301/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "blanchisserie-industrielle-rabc-agent-ia-qualite-tracabilite-audits",
+    "title": "Blanchisserie industrielle : quelles tâches qualité RABC confier à un agent IA ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA et qualité RABC en blanchisserie industrielle",
+    "question": "Quelles tâches qualité RABC une blanchisserie industrielle peut-elle confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.xerfi.com/presentationetude/La-blanchisserie-et-la-location-de-linge_22SAE10",
+    "solutions_comparees": [
+      "MasterControl",
+      "Octave Reliance",
+      "BlueKanGo",
+      "Qualios",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://zeydo.fr/agents/responsable-qualite-rabc-blanchisserie",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/local-ai",
+      "https://www.xerfi.com/presentationetude/La-blanchisserie-et-la-location-de-linge_22SAE10",
+      "https://www.mastercontrol.com/",
+      "https://www.octave.com/products/asset-performance-management/reliance",
+      "https://www.bluekango.com/",
+      "https://www.qualios.com/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/blanchisserie-industrielle-rabc-agent-ia-qualite-tracabilite-audits.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1746862",
+      "auteur": "Lina_cao",
+      "url": "https://pixabay.com/photos/shop-laundry-washing-machine-big-1746862/"
+    }
   }
 ]
