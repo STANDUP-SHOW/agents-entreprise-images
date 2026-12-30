@@ -38730,5 +38730,34 @@
       "auteur": "suyizailushang",
       "url": "https://pixabay.com/photos/nurse-care-the-inquiry-2536964/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "badge-startup-americaine-cartes-wallet-apple-google",
+    "title": "Badge : la startup qui transforme Apple Wallet en canal de fidélisation",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Badge",
+    "startups": [
+      {
+        "nom": "Badge",
+        "site": "badge (domaine non communiqué)"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/02/19/exclusive-badge-raises-17-million-chase-next-era-digital-wallets/",
+      "https://builtin.com/articles/badge-secures-17m-from-stripe-qed-investors-20260219",
+      "https://www.crowdfundinsider.com/2026/02/263128-wallet-operator-badge-raises-17-1m/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/badge-startup-americaine-cartes-wallet-apple-google.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "8883851",
+      "auteur": "Surprising_Media",
+      "url": "https://pixabay.com/photos/girls-friends-online-social-8883851/"
+    }
   }
 ]
