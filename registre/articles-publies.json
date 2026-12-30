@@ -38556,5 +38556,34 @@
       "auteur": "titosoft",
       "url": "https://pixabay.com/photos/rack-cabinet-computing-router-hdd-554475/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "rasa-legal-startup-americaine-effacement-casier-judiciaire",
+    "title": "Rasa Legal : la startup de l'Utah qui efface les casiers judiciaires",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Rasa Legal",
+    "startups": [
+      {
+        "nom": "Rasa Legal",
+        "site": "rasa-legal.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.utahbusiness.com/press-releases/2026/03/11/rasa-legal-raises-5-million-scale-criminal-record-clearance-nationwide/",
+      "https://aiweekly.co/alerts/rasa-legals-ai-cuts-expungement-work-to-five-hours-a-case",
+      "https://www.rasa-legal.com/utah/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rasa-legal-startup-americaine-effacement-casier-judiciaire.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "626461",
+      "auteur": "422050",
+      "url": "https://pixabay.com/photos/justice-statue-dublin-ireland-626461/"
+    }
   }
 ]
