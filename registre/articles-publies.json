@@ -39044,5 +39044,46 @@
       "auteur": "greenlightvision_ch",
       "url": "https://pixabay.com/photos/welding-work-hard-hat-5497617/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "e-reporting-2027-pme-ventes-particuliers-agent-ia-preparer",
+    "title": "E-reporting en 2027 : un agent IA peut-il préparer les données de ventes d'une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : e-reporting obligatoire au 1er septembre 2027 et préparation des données par un agent IA",
+    "question": "Un agent IA peut-il préparer les données d'e-reporting (ventes B2C, international, paiements) d'une PME pour 2027 ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+    "solutions_comparees": [
+      "Avalara",
+      "Sovos",
+      "Pennylane",
+      "Qonto",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.impots.gouv.fr/international-professionnel/le-reporting-pour-les-entreprises-etrangeres-sans-etablissement-stable",
+      "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://www.pennylane.com/fr/fiches-pratiques/facture-electronique/e-reporting",
+      "https://qonto.com/fr/blog/gestion-entreprise/facturation/e-reporting",
+      "https://zeydo.fr/agents/agent-de-facturation",
+      "https://zeydo.fr/agents/assistant-comptable",
+      "https://zeydo.fr/pricing",
+      "https://www.avalara.com/fr/fr/",
+      "https://sovos.com/fr/tva/regles-fiscales/facturation-electronique-en-france/",
+      "https://www.pennylane.com/fr/tarifs",
+      "https://qonto.com/fr/invoicing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/e-reporting-2027-pme-ventes-particuliers-agent-ia-preparer.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4415589",
+      "auteur": "4262159",
+      "url": "https://pixabay.com/photos/exhibition-visitors-of-the-exhibition-4415589/"
+    }
   }
 ]
