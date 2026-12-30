@@ -38931,5 +38931,42 @@
       "auteur": "Lina_cao",
       "url": "https://pixabay.com/photos/shop-laundry-washing-machine-big-1746862/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "negoce-vins-spiritueux-export-agent-ia-offres-allocations-documents",
+    "title": "Négoce de vins export : que confier à un agent IA, des offres aux documents d'envoi ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agent IA assistant export en négoce de vins et spiritueux",
+    "question": "Que peut confier une maison de négoce de vins export à un agent IA : offres, primeurs, allocations, documents d'envoi ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.businessday.co.za/world/international-companies/2026-02-10-french-wine-and-spirits-exports-slide-again-as-us-and-china-tariffs-bite/",
+    "solutions_comparees": [
+      "Provi",
+      "Salesforce Agentforce",
+      "Vitisoft",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://zeydo.fr/agents/assistant-commercial-export-negoce-vins-spiritueux",
+      "https://zeydo.fr/pricing",
+      "https://www.businessday.co.za/world/international-companies/2026-02-10-french-wine-and-spirits-exports-slide-again-as-us-and-china-tariffs-bite/",
+      "https://www.pleinchamp.com/actualite/droits-de-douane-americains-sur-le-vin-le-taux-de-15-confirme-la-filiere-decue-mais-pas-resignee",
+      "https://www.provi.com/",
+      "https://www.salesforce.com/fr/agentforce/pricing/",
+      "https://www.vitisoft.fr/",
+      "https://mistral.ai/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/negoce-vins-spiritueux-export-agent-ia-offres-allocations-documents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4577542",
+      "auteur": "susnpics",
+      "url": "https://pixabay.com/photos/wine-barrels-wine-barrel-4577542/"
+    }
   }
 ]
