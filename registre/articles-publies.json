@@ -38527,5 +38527,34 @@
       "auteur": "jensjunge",
       "url": "https://pixabay.com/photos/capitol-building-architecture-usa-516065/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "radicl-startup-americaine-cybersecurite-pme-defense",
+    "title": "RADICL : la cybersécurité clés en main des PME de la défense américaine",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup RADICL",
+    "startups": [
+      {
+        "nom": "RADICL",
+        "site": "radicl.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/?p=729613",
+      "https://regtechanalyst.com/?p=82695",
+      "https://www.endeavorcolorado.org/companies/radicl"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/radicl-startup-americaine-cybersecurite-pme-defense.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "554475",
+      "auteur": "titosoft",
+      "url": "https://pixabay.com/photos/rack-cabinet-computing-router-hdd-554475/"
+    }
   }
 ]
