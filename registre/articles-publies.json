@@ -38429,5 +38429,40 @@
       "date_annonce": "2026-12-29",
       "source": "https://www.moneycontrol.com/news/business/ipo/nexus-venture-partners-bessemer-backed-moveinsync-files-ipo-papers-for-rs-320-crore-fresh-issue-14113487.html"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "oracle-emprunte-15-7-milliards-dollars-broadcom-puces-openai-jalapeno",
+    "title": "Financement Oracle : 15,7 Md$ pour acheter les puces d'OpenAI",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "Prêt de Broadcom à Oracle jusqu'à 15,7 Md$ pour les puces Jalapeño d'OpenAI (The Information, 29/12/2026)",
+    "sources": [
+      "https://india.entrepreneur.com/business-news/oracle-gets-usd-15-7-bn-broadcom-loan-to-buy-openai-chips",
+      "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+      "https://shattered.io/oracle-borrow-16-billion-openai-jalapeno-chips-dec-30/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/oracle-emprunte-15-7-milliards-dollars-broadcom-puces-openai-jalapeno.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6563501",
+      "auteur": "lillolillolillo",
+      "url": "https://pixabay.com/photos/new-york-skyscrapers-sky-buildings-6563501/"
+    },
+    "levee": {
+      "entreprise": "Oracle",
+      "pays": "États-Unis",
+      "secteur": "Cloud et infrastructures d IA",
+      "agents_ia": false,
+      "montant": 15700000000,
+      "devise": "USD",
+      "tour": "Financement fournisseur (dette)",
+      "investisseurs": [
+        "Broadcom (selon The Information)"
+      ],
+      "date_annonce": "2026-12-29",
+      "source": "https://india.entrepreneur.com/business-news/oracle-gets-usd-15-7-bn-broadcom-loan-to-buy-openai-chips"
+    }
   }
 ]
