@@ -38289,5 +38289,27 @@
       "https://cloud.google.com/startup?hl=fr",
       "https://www.nvidia.com/en-us/startups/"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "google-vol-code-gemini-4-carbon-hydrogen-securite-modeles-ia",
+    "title": "Vol de code Gemini 4 chez Google : les leçons pour les entreprises",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Google – vol de code Gemini 4 Carbon et Hydrogen (24-25/12/2026)",
+    "sources": [
+      "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+      "https://www.unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/",
+      "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+      "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/google-vol-code-gemini-4-carbon-hydrogen-securite-modeles-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4575613",
+      "auteur": "Lee_Jie_Jie",
+      "url": "https://pixabay.com/photos/access-card-doorknob-electronic-door-4575613/"
+    }
   }
 ]
