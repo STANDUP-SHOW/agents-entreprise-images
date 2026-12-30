@@ -38332,5 +38332,26 @@
       "auteur": "cxh2018",
       "url": "https://pixabay.com/photos/guangzhou-pearl-river-cbd-sky-4706568/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "1x-livre-premiers-robots-humanoides-neo-domicile-autonomes",
+    "title": "Robot NEO de 1X : premières livraisons, foyers toujours sans date",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "1X – premières livraisons du robot NEO (décembre 2026)",
+    "sources": [
+      "https://1x.tech/discover/1x-delivery-update",
+      "https://1x.tech/discover/1x-2026-update",
+      "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/1x-livre-premiers-robots-humanoides-neo-domicile-autonomes.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2165756",
+      "auteur": "ClickerHappy",
+      "url": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/"
+    }
   }
 ]
