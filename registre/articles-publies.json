@@ -38353,5 +38353,42 @@
       "auteur": "ClickerHappy",
       "url": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "motork-augmentation-capital-4-6-millions-euros-bei-agents-ia-concessionnaires",
+    "title": "Levée de fonds MotorK : 4,6 M€ pour débloquer 10 M€ de la BEI",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "MotorK – augmentation de capital réservée 4,625 M€ + 1re tranche BEI 10 M€",
+    "sources": [
+      "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+      "https://www.ideal-investisseur.fr/actions-b/motork-marge-debitda-ajuste-a-135-sur-neuf-mois-malgre-un-chiffre-daffaires-en-recul-de-134/27941.html",
+      "https://dutchnews.nl/businesswire/motork-announces-e4-8m-reserved-capital-increase"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/motork-augmentation-capital-4-6-millions-euros-bei-agents-ia-concessionnaires.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "945619",
+      "auteur": "Picsues",
+      "url": "https://pixabay.com/photos/contract-business-document-sign-945619/"
+    },
+    "levee": {
+      "entreprise": "MotorK",
+      "pays": "Italie",
+      "secteur": "SaaS et agents IA pour la distribution automobile",
+      "agents_ia": true,
+      "montant": 4625000,
+      "devise": "EUR",
+      "tour": "Augmentation de capital réservée (cotée)",
+      "investisseurs": [
+        "Roy Toren",
+        "Personnes liées à Anfield Ltd",
+        "Groupes de concessionnaires"
+      ],
+      "date_annonce": "2026-12-29",
+      "source": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/"
+    }
   }
 ]
