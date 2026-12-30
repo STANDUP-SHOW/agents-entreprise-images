@@ -38701,5 +38701,34 @@
       "auteur": "Joergelman",
       "url": "https://pixabay.com/photos/bookcase-chancellery-attorney-335849/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "aligned-marketplace-startup-americaine-medecine-generale-employeurs",
+    "title": "Aligned Marketplace : la médecine générale indépendante pour les employeurs",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Aligned Marketplace",
+    "startups": [
+      {
+        "nom": "Aligned Marketplace",
+        "site": "alignedmarketplace.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://medcitynews.com/2026/08/aligned-marketplace-secures-20m-for-advanced-primary-care-marketplace/",
+      "https://hitconsultant.net/2026/08/13/aligned-marketplace-raises-20m-series-a-venrock-advanced-primary-care/",
+      "https://dealroom.co/companies/aligned-marketplace/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/aligned-marketplace-startup-americaine-medecine-generale-employeurs.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2536964",
+      "auteur": "suyizailushang",
+      "url": "https://pixabay.com/photos/nurse-care-the-inquiry-2536964/"
+    }
   }
 ]
