@@ -38390,5 +38390,44 @@
       "date_annonce": "2026-12-29",
       "source": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "moveinsync-introduction-bourse-inde-320-crores-transport-salaries",
+    "title": "Introduction en Bourse de MoveInSync : 320 crores de roupies visés",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "MoveInSync – dépôt du DRHP, émission nouvelle 320 crores INR (29/12/2026)",
+    "sources": [
+      "https://www.moneycontrol.com/news/business/ipo/nexus-venture-partners-bessemer-backed-moveinsync-files-ipo-papers-for-rs-320-crore-fresh-issue-14113487.html",
+      "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+      "https://entrackr.com/exclusive/exclusive-moveinsync-to-acquire-mtap-technologies-plans-public-company-conversion-12959276"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/moveinsync-introduction-bourse-inde-320-crores-transport-salaries.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4032928",
+      "auteur": "jonrossi",
+      "url": "https://pixabay.com/photos/cars-road-highway-lights-auto-4032928/"
+    },
+    "levee": {
+      "entreprise": "MoveInSync Technology Solutions",
+      "pays": "Inde",
+      "secteur": "Transport des salariés (SaaS et services)",
+      "agents_ia": false,
+      "montant": 3200000000,
+      "devise": "INR",
+      "tour": "Introduction en Bourse (DRHP)",
+      "investisseurs": [
+        "Nexus Venture Partners",
+        "Inventus Capital",
+        "Bessemer Venture Partners",
+        "Saama Capital",
+        "Qualcomm"
+      ],
+      "date_annonce": "2026-12-29",
+      "source": "https://www.moneycontrol.com/news/business/ipo/nexus-venture-partners-bessemer-backed-moveinsync-files-ipo-papers-for-rs-320-crore-fresh-issue-14113487.html"
+    }
   }
 ]
