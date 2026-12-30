@@ -38847,5 +38847,52 @@
       "auteur": "niekverlaan",
       "url": "https://pixabay.com/photos/keyboard-button-key-enter-input-417090/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-rachats-entreprises-services-ia-2026-12-30",
+    "title": "5 startups américaines qui rachètent des firmes de services pour l'IA",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration américaine : rachats d'entreprises de services par l'IA",
+    "startups": [
+      {
+        "nom": "Long Lake",
+        "site": "longlake.com"
+      },
+      {
+        "nom": "Current",
+        "site": "crete.ai"
+      },
+      {
+        "nom": "Modus",
+        "site": "modusalliance.com"
+      },
+      {
+        "nom": "Titan",
+        "site": "titan (domaine non communiqué)"
+      },
+      {
+        "nom": "Zero RFI",
+        "site": "zerorfi.com"
+      }
+    ],
+    "theme": "Startups américaines qui rachètent des entreprises de services (copropriétés, expertise comptable, audit, infogérance, construction) pour les transformer par l'IA",
+    "sources": [
+      "https://www.travelweekly.com/Travel-News/Corporate-Travel/Long-Lake-Management-acquire-American-Express-GBT",
+      "https://www.generalcatalyst.com/stories/manufacturing-outliers-long-lake",
+      "https://www.thestar.com.my/tech/tech-news/2025/06/04/thrive-backed-accounting-firm-crete-to-spend-500-million-in-ai-roll-up",
+      "https://siliconangle.com/?p=737655",
+      "https://hedgeweek.com/news/titan-backs-rfa-secures-74m-general-catalyst-led-funding-round"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-rachats-entreprises-services-ia-2026-12-30.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "593301",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/meeting-table-startup-start-up-593301/"
+    }
   }
 ]
