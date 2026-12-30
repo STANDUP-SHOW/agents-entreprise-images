@@ -38506,5 +38506,26 @@
       "auteur": "steinarhovland",
       "url": "https://pixabay.com/photos/newspaper-stocks-stock-price-pen-1081412/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "congres-americain-audition-patrons-ia-9-fevrier-regulation-agents",
+    "title": "Congrès américain : cinq patrons de l'IA auditionnés le 9 février",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Audition de cinq patrons de l'IA devant la Chambre des représentants le 9/02/2027, annoncée le 29/12/2026",
+    "sources": [
+      "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+      "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/",
+      "https://www.bfmtv.com/tech/intelligence-artificielle/sam-altman-dario-amodei-elon-musk-les-grands-patrons-de-l-ia-convoques-par-le-congres-americain-le-9-fevrier-pour-mieux-reguler-cette-technologie_AD-202612290373.html"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/congres-americain-audition-patrons-ia-9-fevrier-regulation-agents.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "516065",
+      "auteur": "jensjunge",
+      "url": "https://pixabay.com/photos/capitol-building-architecture-usa-516065/"
+    }
   }
 ]
