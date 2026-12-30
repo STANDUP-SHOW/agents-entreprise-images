@@ -39007,5 +39007,42 @@
       "auteur": "PublicDomainPictures",
       "url": "https://pixabay.com/photos/surveyor-surveying-land-job-man-20092/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "collaborateur-ia-ou-embauche-tpe-2027-comparer-couts",
+    "title": "Collaborateur IA ou embauche : comment une TPE compare-t-elle les coûts en 2027 ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : coût d'un collaborateur IA comparé à une embauche au SMIC (2027)",
+    "question": "Collaborateur IA ou embauche : comment une TPE compare-t-elle les coûts en 2027 ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+    "solutions_comparees": [
+      "Claude Team",
+      "Salesforce Agentforce",
+      "Mistral AI",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/actualites/A17008",
+      "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/",
+      "https://claude.com/pricing",
+      "https://www.salesforce.com/fr/agentforce/pricing/",
+      "https://mistral.ai/pricing",
+      "https://www.dust.tt/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/collaborateur-ia-ou-embauche-tpe-2027-comparer-couts.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5497617",
+      "auteur": "greenlightvision_ch",
+      "url": "https://pixabay.com/photos/welding-work-hard-hat-5497617/"
+    }
   }
 ]
