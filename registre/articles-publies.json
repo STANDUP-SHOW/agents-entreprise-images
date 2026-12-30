@@ -38643,5 +38643,34 @@
       "auteur": "Military_Material",
       "url": "https://pixabay.com/photos/soldiers-firearm-military-training-2679103/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "modus-startup-americaine-cabinets-audit-ia",
+    "title": "Modus : la startup qui investit dans les cabinets d'audit pour y mettre l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Modus",
+    "startups": [
+      {
+        "nom": "Modus",
+        "site": "modusalliance.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://siliconangle.com/?p=737655",
+      "https://lsvp.com/stories/building-the-worlds-first-ai-native-audit-technology-our-investment-in-modus/",
+      "https://www.accountingtoday.com/news/modus-raises-85m-to-invest-in-audit-firms-tech"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/modus-startup-americaine-cabinets-audit-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3565700",
+      "auteur": "HeungSoon",
+      "url": "https://pixabay.com/photos/don-money-call-finance-cash-3565700/"
+    }
   }
 ]
