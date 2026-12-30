@@ -38759,5 +38759,34 @@
       "auteur": "Surprising_Media",
       "url": "https://pixabay.com/photos/girls-friends-online-social-8883851/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "valinor-startup-americaine-holding-defense",
+    "title": "Valinor : la holding de Washington qui fabrique des startups de défense",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Valinor Enterprises",
+    "startups": [
+      {
+        "nom": "Valinor Enterprises",
+        "site": "valinor.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.webull.com/news/14167418367738880",
+      "https://vcnewsdaily.com/valinor-enterprises/venture-capital-funding/hdltzyjqvd",
+      "https://www.axios.com/pro/all-deals/2026/01/08/valinor-enterprises-54-million-defense-tech"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/valinor-startup-americaine-holding-defense.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "85531",
+      "auteur": "12019",
+      "url": "https://pixabay.com/photos/washington-dc-capitol-building-85531/"
+    }
   }
 ]
