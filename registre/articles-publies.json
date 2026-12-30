@@ -38585,5 +38585,34 @@
       "auteur": "422050",
       "url": "https://pixabay.com/photos/justice-statue-dublin-ireland-626461/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "zero-rfi-startup-americaine-ia-construction-rachats",
+    "title": "Zero RFI : la startup d'Atlanta qui rachète des firmes du BTP pour l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Zero RFI",
+    "startups": [
+      {
+        "nom": "Zero RFI",
+        "site": "zerorfi.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.thetechoutlook.com/press-release/tech-veteran-kp-reddy-launches-ai-platform-company-to-transform-construction-industry-secures-backing-of-general-catalyst-with-13-8m-seed-round/",
+      "https://www.crowdfundinsider.com/2026/03/267354-ai-for-construction-platform-zero-rfi-launches-backed-by-general-catalyst/",
+      "https://www.axios.com/pro/supply-chain-deals/2026/03/16/zero-rfi-ai-construction-seed-general-catalyst"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/zero-rfi-startup-americaine-ia-construction-rachats.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2762242",
+      "auteur": "jarmoluk",
+      "url": "https://pixabay.com/photos/building-professional-employee-2762242/"
+    }
   }
 ]
