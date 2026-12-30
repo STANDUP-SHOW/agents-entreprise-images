@@ -38311,5 +38311,26 @@
       "auteur": "Lee_Jie_Jie",
       "url": "https://pixabay.com/photos/access-card-doorknob-electronic-door-4575613/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "xpeng-robots-humanoides-iron-plus-rentables-que-voitures",
+    "title": "Robots humanoïdes Xpeng : plus rentables que ses voitures d'ici 4 ans",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Xpeng – prévision robots humanoïdes Iron plus rentables que l'automobile en 3-4 ans (29/12/2026)",
+    "sources": [
+      "https://thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast",
+      "https://www.unite.ai/xpeng-ceo-sees-humanoid-robot-profits-passing-autos-within-four-years/",
+      "https://techcrunch.com/?p=3157765"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/xpeng-robots-humanoides-iron-plus-rentables-que-voitures.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4706568",
+      "auteur": "cxh2018",
+      "url": "https://pixabay.com/photos/guangzhou-pearl-river-cbd-sky-4706568/"
+    }
   }
 ]
