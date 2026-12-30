@@ -38968,5 +38968,44 @@
       "auteur": "susnpics",
       "url": "https://pixabay.com/photos/wine-barrels-wine-barrel-4577542/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cabinet-geometre-expert-ia-locale-ou-cloud-plans-donnees-foncieres",
+    "title": "Cabinet de géomètre-expert : IA locale ou cloud pour les plans et données foncières ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : géomètre-expert, IA locale ou cloud (charte IA de l'OGE)",
+    "question": "Un cabinet de géomètre-expert doit-il utiliser une IA locale ou cloud pour ses plans et dossiers fonciers ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.batiweb.com/actualites/numerique-bim/ia-geometres-experts-charte-usages-48998",
+    "solutions_comparees": [
+      "Esri ArcGIS",
+      "Claude Team",
+      "Mistral AI",
+      "LightOn",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.batiweb.com/actualites/numerique-bim/ia-geometres-experts-charte-usages-48998",
+      "https://zeydo.fr/agents/technicien-geometre-topographe",
+      "https://zeydo.fr/agents/charge-affaires-topographie-hydrographie-sig-chiffrage",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/pricing",
+      "https://zeydo.fr/security",
+      "https://www.esri.com/en-us/arcgis/products/arcgis-online/buy",
+      "https://claude.com/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.lighton.ai/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cabinet-geometre-expert-ia-locale-ou-cloud-plans-donnees-foncieres.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "20092",
+      "auteur": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/surveyor-surveying-land-job-man-20092/"
+    }
   }
 ]
