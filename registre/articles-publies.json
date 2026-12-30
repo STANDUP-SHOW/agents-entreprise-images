@@ -38464,5 +38464,26 @@
       "date_annonce": "2026-12-29",
       "source": "https://india.entrepreneur.com/business-news/oracle-gets-usd-15-7-bn-broadcom-loan-to-buy-openai-chips"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "entrust-rachete-plainid-autorisation-temps-reel-agents-ia",
+    "title": "Entrust rachète PlainID pour contrôler les agents IA en temps réel",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Rachat de PlainID (autorisation à l'exécution) par Entrust, annoncé le 29/12/2026",
+    "sources": [
+      "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/",
+      "https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/",
+      "https://securitybrief.news/story/entrust-buys-plainid-to-boost-ai-authorisation-controls"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/entrust-rachete-plainid-autorisation-temps-reel-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2852883",
+      "auteur": "cocoparisienne",
+      "url": "https://pixabay.com/photos/castle-chain-lock-u-lock-door-gate-2852883/"
+    }
   }
 ]
