@@ -38817,5 +38817,35 @@
       "auteur": "2427999",
       "url": "https://pixabay.com/photos/portugal-lisbon-money-museum-safe-4715104/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-rasa-legal-effacement-casier-prix-fixe",
+    "title": "Business model de Rasa Legal : l'effacement de casier au forfait",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Rasa Legal",
+    "startups": [
+      {
+        "nom": "Rasa Legal",
+        "site": "rasa-legal.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.rasa-legal.com/utah/",
+      "https://www.utahbusiness.com/press-releases/2026/03/11/rasa-legal-raises-5-million-scale-criminal-record-clearance-nationwide/",
+      "https://utahbusiness.com/rasa-legal-pre-seed-funding",
+      "https://aiweekly.co/alerts/rasa-legals-ai-cuts-expungement-work-to-five-hours-a-case"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-rasa-legal-effacement-casier-prix-fixe.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "417090",
+      "auteur": "niekverlaan",
+      "url": "https://pixabay.com/photos/keyboard-button-key-enter-input-417090/"
+    }
   }
 ]
