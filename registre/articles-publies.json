@@ -38788,5 +38788,34 @@
       "auteur": "12019",
       "url": "https://pixabay.com/photos/washington-dc-capitol-building-85531/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "catena-labs-startup-americaine-banque-agents-ia",
+    "title": "Catena Labs : le cofondateur de Circle construit la banque des agents d'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Catena Labs",
+    "startups": [
+      {
+        "nom": "Catena Labs",
+        "site": "catenalabs.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/05/20/catena-labs-series-a-sean-neville-ai-native-bank/",
+      "https://fortune.com/crypto/2025/05/20/sean-neville-catena-labs-18-million-a16z-breyer-circle-coinbase-tom-brady",
+      "https://www.businesswire.com/news/home/20250520361792/en"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/catena-labs-startup-americaine-banque-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4715104",
+      "auteur": "2427999",
+      "url": "https://pixabay.com/photos/portugal-lisbon-money-museum-safe-4715104/"
+    }
   }
 ]
