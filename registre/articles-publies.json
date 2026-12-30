@@ -38485,5 +38485,26 @@
       "auteur": "cocoparisienne",
       "url": "https://pixabay.com/photos/castle-chain-lock-u-lock-door-gate-2852883/"
     }
+  },
+  {
+    "date": "2026-12-30",
+    "routine": "redacteur-quotidien-1",
+    "slug": "wand-ai-rachete-quantillium-donnees-financieres-agents-ia",
+    "title": "Wand AI rachète Quantillium pour nourrir ses agents IA financiers",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Rachat de Quantillium (données financières) par Wand AI, annoncé le 29/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents",
+      "https://www.unite.ai/wand-ai-buys-quantillium-to-bring-financial-data-to-ai-workers/",
+      "https://dailyaibrief.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents-T3h2F0Q1"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/wand-ai-rachete-quantillium-donnees-financieres-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1081412",
+      "auteur": "steinarhovland",
+      "url": "https://pixabay.com/photos/newspaper-stocks-stock-price-pen-1081412/"
+    }
   }
 ]
