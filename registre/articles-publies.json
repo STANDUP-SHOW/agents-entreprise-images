@@ -39525,5 +39525,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/castelion-startup-americaine-missiles-hypersoniques.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "warhound-startup-americaine-chiens-de-travail",
+    "title": "Warhound : la startup qui clone des chiens de travail militaires",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Warhound",
+    "startups": [
+      {
+        "nom": "Warhound",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/10/22/ben-lamm-raises-200m-for-warhound-to-engineer-war-dogs-and-arm-them-with-anduril-gear/",
+      "https://dallasinnovates.com/dallas-startup-warhound-raises-200m-to-genetically-engineer-and-clone-elite-military-dogs/",
+      "https://www.dmagazine.com/business-economy/2026/10/ben-lamm-raises-200-million-to-genetically-enhance-military-dogs/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2543354",
+      "auteur": "pohjakroon",
+      "url": "https://pixabay.com/photos/belgian-shepherd-malinois-dog-2543354/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/warhound-startup-americaine-chiens-de-travail.webp"
   }
 ]
