@@ -39108,5 +39108,27 @@
       "auteur": "JJChoi",
       "url": "https://pixabay.com/photos/seoul-city-night-view-night-lights-7107479/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "fca-identifiants-bancaires-agents-ia-mise-en-garde-hsbc",
+    "title": "Agents IA et banque : la FCA déconseille de confier ses identifiants",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "FCA – mise en garde consommateurs identifiants bancaires et agents IA – 29/12/2026",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "https://www.ibtimes.co.uk/fca-warns-against-sharing-bank-details-ai-agents-1841734",
+      "https://startupfortune.com/fca-tells-uk-consumers-to-keep-bank-passwords-away-from-ai-agents/",
+      "https://theintelligent.co.uk/technology/2026/fca-cautions-against-sharing-bank-logins-autonomous-ai-agents"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fca-identifiants-bancaires-agents-ia-mise-en-garde-hsbc.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3559760",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/online-banking-online-bank-banking-3559760/"
+    }
   }
 ]
