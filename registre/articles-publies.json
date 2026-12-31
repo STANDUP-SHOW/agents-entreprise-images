@@ -39407,5 +39407,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/current-startup-americaine-cabinets-comptables-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "dream-labs-startup-americaine-cerveau-robots",
+    "title": "Dream Labs : la startup qui veut donner un cerveau à tous les robots",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Dream Labs",
+    "startups": [
+      {
+        "nom": "Dream Labs",
+        "site": "https://dreamlabs.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://unite.ai/dream-labs-raises-90m-seed-to-bring-robot-ai-across-different-machines",
+      "https://theaiinsider.tech/2026/10/19/dream-labs-raises-90m-in-seed-funding-to-build-foundation-models-for-any-robot/",
+      "https://roboticsandautomationnews.com/2026/10/26/dream-labs-raises-90-million-seed-funding-to-build-the-brain-for-everyday-robots/106290/",
+      "https://techfundingnews.com/ex-nvidia-researchers-dream-labs-raises-90m-to-give-low-cost-robots-a-shared-ai-brain/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5328693",
+      "auteur": "652234",
+      "url": "https://pixabay.com/photos/lost-places-factory-industry-hall-5328693/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/dream-labs-startup-americaine-cerveau-robots.webp"
   }
 ]
