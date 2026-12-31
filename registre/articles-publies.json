@@ -39238,5 +39238,26 @@
       "auteur": "crea-fotode",
       "url": "https://pixabay.com/photos/business-a-businessman-trend-people-4600550/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "agents-de-code-roi-cout-par-pull-request-langchain",
+    "title": "Agents de code : LangChain mesure le ROI au coût par pull request",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "LangChain – méthode de mesure du ROI des agents de code (coût par PR fusionnée) – 29/12/2026",
+    "sources": [
+      "https://www.langchain.com/blog/engineering-leaders-roi",
+      "https://fortune.com/2026/11/16/ai-ferrari-profit-loss-wharton-accenture/",
+      "https://thenextweb.com/news/ascerta-18m-series-a-dell-enterprise-ai-roi"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agents-de-code-roi-cout-par-pull-request-langchain.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5132832",
+      "auteur": "Engin_Akyurt",
+      "url": "https://pixabay.com/photos/coffee-laptop-work-computer-5132832/"
+    }
   }
 ]
