@@ -39639,5 +39639,43 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-startups-qui-ont-marque-2026-2026-12-31.webp"
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "agence-traduction-ia-locale-ou-cloud-documents-confidentiels",
+    "title": "Agence de traduction : IA locale ou cloud pour traduire des documents confidentiels ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : agence de traduction, IA locale ou cloud pour les documents clients confidentiels",
+    "question": "Une agence de traduction peut-elle envoyer les documents confidentiels de ses clients à une IA cloud, ou doit-elle utiliser une IA locale ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://sft.fr/docs/2024165719_2024-prise-de-position-ia-sft.pdf (13/06/2024, consulté le 31/12/2026)",
+    "solutions_comparees": [
+      "Google Cloud Translation",
+      "Lilt",
+      "DeepL",
+      "SYSTRAN",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://knowledge-centre-translation-interpretation.ec.europa.eu/sites/default/files/ckeditor5-files/ELIS-2025_Report.pdf",
+      "https://sft.fr/docs/2024165719_2024-prise-de-position-ia-sft.pdf",
+      "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679",
+      "https://www.deepl.com/fr/pro",
+      "https://cloud.google.com/translate/pricing",
+      "https://lilt.com/pricing",
+      "https://www.systransoft.com/fr/tarifs/",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/agents/post-editor-traduction"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agence-traduction-ia-locale-ou-cloud-documents-confidentiels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1619740",
+      "auteur": "stevepb",
+      "url": "https://pixabay.com/photos/dictionary-reference-book-learning-1619740/"
+    }
   }
 ]
