@@ -39377,5 +39377,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/titan-startup-americaine-infogerance-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "current-startup-americaine-cabinets-comptables-ia",
+    "title": "Current : le réseau qui rachète des cabinets comptables pour l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Current (ex-Crete Professionals Alliance)",
+    "startups": [
+      {
+        "nom": "Current",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.cpapracticeadvisor.com/2026/06/03/crete-professionals-alliance-rebrands-as-current/184461/",
+      "https://www.businesswire.com/news/home/20260602293257/en/Crete-Professionals-Alliance-Rebrands-as-Current-to-Equip-Independent-Accounting-Firms-to-Compete-at-Enterprise-Scale",
+      "https://insidepublicaccounting.com/2026/06/02/current-rebrands-crete-professionals-alliance/",
+      "https://www.thestar.com.my/tech/tech-news/2025/06/04/thrive-backed-accounting-firm-crete-to-spend-500-million-in-ai-roll-up"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1050731",
+      "auteur": "falovelykids",
+      "url": "https://pixabay.com/photos/economic-coin-business-money-graph-1050731/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/current-startup-americaine-cabinets-comptables-ia.webp"
   }
 ]
