@@ -39496,5 +39496,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mariana-minerals-startup-americaine-mines-autonomes.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "castelion-startup-americaine-missiles-hypersoniques",
+    "title": "Castelion : la startup qui produit des missiles hypersoniques en série",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Castelion",
+    "startups": [
+      {
+        "nom": "Castelion",
+        "site": "https://www.castelion.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://thenextweb.com/news/castelion-1bn-series-c-13bn-hypersonic-blackbeard",
+      "https://www.orrick.com/en/News/2026/08/Castelion-Raises-1B-Series-C-to-Scale-Production-of-Low-Cost-Hypersonic-Weapons",
+      "https://www.castelion.com/about"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "67646",
+      "auteur": "WikiImages",
+      "url": "https://pixabay.com/photos/rocket-launch-rocket-take-off-67646/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/castelion-startup-americaine-missiles-hypersoniques.webp"
   }
 ]
