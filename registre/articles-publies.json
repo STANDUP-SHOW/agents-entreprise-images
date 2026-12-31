@@ -39677,5 +39677,42 @@
       "auteur": "stevepb",
       "url": "https://pixabay.com/photos/dictionary-reference-book-learning-1619740/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "negoce-materiaux-agent-ia-devis-chantier-technico-commercial-sedentaire",
+    "title": "Négoce de matériaux : quelles tâches confier à un agent IA pour les devis chantier ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : négoce de matériaux, tâches du technico-commercial sédentaire confiables à un agent IA",
+    "question": "Dans un négoce de matériaux, quelles tâches du technico-commercial sédentaire (devis chantier, rendu, relances) confier à un agent IA ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.journaldunet.com/business/1544769-negoce-de-materiaux-l-ia-levier-strategique-de-resilience (29/09/2025, consulté le 31/12/2026)",
+    "solutions_comparees": [
+      "Epicor BisTrack + Prism",
+      "Salesforce Agentforce",
+      "Orisha Onaya Négoce",
+      "Divalto one AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.ffbatiment.fr/revues-guides/bam/83-juin-2026/distribution-premiere-ligne-face-incertitude",
+      "https://www.journaldunet.com/business/1544769-negoce-de-materiaux-l-ia-levier-strategique-de-resilience",
+      "https://www.epicor.com/en-us/products/enterprise-resource-planning-erp/bistrack/",
+      "https://www.epicor.com/en-us/newsroom/news-releases/prism-launches-across-european-markets/",
+      "https://www.salesforce.com/fr/agentforce/pricing/",
+      "https://www.orisha.com/fr/construction/logiciel/onaya-negoce-reporting",
+      "https://www.divalto.com/",
+      "https://zeydo.fr/agents/technico-commercial-sedentaire-negoce-materiaux"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/negoce-materiaux-agent-ia-devis-chantier-technico-commercial-sedentaire.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3869186",
+      "auteur": "cooltig",
+      "url": "https://pixabay.com/photos/building-construction-company-3869186/"
+    }
   }
 ]
