@@ -39752,5 +39752,45 @@
       "auteur": "This_is_Engineering",
       "url": "https://pixabay.com/photos/engineer-engineering-solder-4904913/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "credit-impot-innovation-cii-projet-agent-ia-pme-eligible",
+    "title": "Crédit d'impôt innovation : un projet d'agent IA peut-il en bénéficier dans une PME ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : éligibilité d'un projet d'agent IA au crédit d'impôt innovation (taux 20 %, dépenses jusqu'au 31/12/2027)",
+    "question": "Un projet d'agent IA peut-il bénéficier du crédit d'impôt innovation dans une PME, et quelles dépenses comptent ?",
+    "theme": "couts-roi",
+    "preuve_question": "https://leyton.com/fr/insights/articles/cir-intelligence-artificielle-projets-eligibles/ (03/09/2026, consulté le 31/12/2026)",
+    "solutions_comparees": [
+      "API Claude",
+      "API Gemini",
+      "Mistral AI",
+      "OVHcloud AI Endpoints",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://entreprendre.service-public.gouv.fr/vosdroits/F35494?lang=fr",
+      "https://www.entreprises.gouv.fr/fr/aides-et-financement/credits-d-impots/credit-d-impot-innovation",
+      "https://bpifrance-creation.fr/encyclopedie/aides-a-creation-a-reprise-dentreprise/aides-a-linnovation/cii-credit-dimpot",
+      "https://leyton.com/fr/insights/articles/cir-intelligence-artificielle-projets-eligibles/",
+      "https://www.anthropic.com/pricing",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://mistral.ai/pricing",
+      "https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/",
+      "https://www.ovhcloud.com/fr/public-cloud/prices/",
+      "https://zeydo.fr/agents/analyste-financement",
+      "https://zeydo.fr/agents/agent-subventions"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/credit-impot-innovation-cii-projet-agent-ia-pme-eligible.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4747053",
+      "auteur": "FelixDesignStudio",
+      "url": "https://pixabay.com/photos/industry-technology-machine-metal-4747053/"
+    }
   }
 ]
