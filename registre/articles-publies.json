@@ -39347,5 +39347,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/long-lake-startup-americaine-rachats-services-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "titan-startup-americaine-infogerance-ia",
+    "title": "Titan : la startup qui rachète des infogérants pour y installer l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Titan",
+    "startups": [
+      {
+        "nom": "Titan",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.privateequitywire.co.uk/general-catalyst-backs-ai-driven-it-services-platform-titan-with-74m-investment/",
+      "https://hedgeweek.com/news/titan-backs-rfa-secures-74m-general-catalyst-led-funding-round",
+      "https://channele2e.com/brief/titan-raises-74m-acquires-rfa-to-build-ai-enabled-msp-platform",
+      "https://pulse2.com/titan-74-million-raised-to-transform-it-services-with-augmented-ai-platform/amp/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2209528",
+      "auteur": "securefix",
+      "url": "https://pixabay.com/photos/phone-cables-technology-telephone-2209528/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/titan-startup-americaine-infogerance-ia.webp"
   }
 ]
