@@ -39792,5 +39792,45 @@
       "auteur": "FelixDesignStudio",
       "url": "https://pixabay.com/photos/industry-technology-machine-metal-4747053/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "groupe-societes-filiales-holding-partager-agents-ia-pme",
+    "title": "Groupe de sociétés : peut-on partager les mêmes agents IA entre ses filiales ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : mutualiser des agents IA entre holding et filiales (cas Batibig, livre blanc Bpifrance x Siparex avril 2026)",
+    "question": "Un groupe de PME (holding et filiales) peut-il partager les mêmes agents IA entre ses sociétés, et comment cloisonner les données et répartir le coût ?",
+    "theme": "deploiement-integration",
+    "preuve_question": "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf (avril 2026, cas Batibig, consulté le 31/12/2026)",
+    "solutions_comparees": [
+      "Microsoft 365 Copilot Business",
+      "Claude Team / Enterprise",
+      "Dust",
+      "Mistral Vibe Team",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.siparex.com/wp-content/uploads/2026/04/Les-audacieux-de-lIA_Livre-Blanc-Siparex-x-BPIFrance_defAvril2026.pdf",
+      "https://www.cnil.fr/fr/reglement-europeen-protection-donnees",
+      "https://www.microsoft.com/fr-fr/microsoft-365-copilot/pricing",
+      "https://www.anthropic.com/pricing",
+      "https://dust.tt/home/pricing",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/enterprise",
+      "https://zeydo.fr/agents/agent-consolidation-donnees-budget",
+      "https://zeydo.fr/agents/agent-de-controle-des-factures",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/groupe-societes-filiales-holding-partager-agents-ia-pme.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2577998",
+      "auteur": "StockSnap",
+      "url": "https://pixabay.com/photos/table-chairs-room-windows-glass-2577998/"
+    }
   }
 ]
