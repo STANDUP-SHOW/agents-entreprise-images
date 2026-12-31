@@ -39467,5 +39467,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/trajectory-startup-americaine-apprentissage-continu-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "mariana-minerals-startup-americaine-mines-autonomes",
+    "title": "Mariana Minerals : la startup qui pilote des mines par l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Mariana Minerals",
+    "startups": [
+      {
+        "nom": "Mariana Minerals",
+        "site": "https://marianaminerals.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/08/03/power-ai-khosla-a16z-bet-startup-reinvent-mining-mariana-minerals/",
+      "https://www.e-mj.com/breaking-news/mariana-minerals-raises-310m-to-accelerate-critical-minerals-production/",
+      "https://www.cooley.com/news/coverage/2026/2026-08-03-mariana-minerals-raises-%24310-million-series-b"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1689163",
+      "auteur": "Neta623",
+      "url": "https://pixabay.com/photos/sweden-copper-mine-debtors-boliden-1689163/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/mariana-minerals-startup-americaine-mines-autonomes.webp"
   }
 ]
