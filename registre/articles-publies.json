@@ -39130,5 +39130,39 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/online-banking-online-bank-banking-3559760/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "cva-innovation-xtx-technology-introduction-bourse-hong-kong-puces",
+    "title": "CVA Innovation et XTX doublent pour leur entrée en Bourse à Hong Kong",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "CVA Innovation et XTX Technology – introductions en Bourse HKEX – 30/12/2026",
+    "sources": [
+      "https://www.securities.io/xtx-and-cva-innovation-more-than-double-in-hong-kong-ipo-debuts/",
+      "https://mx.ibtimes.com/cva-xtx-technology-hong-kong-debut-1813045-9879",
+      "https://emergent.sh/news/ai-supply-chain-firms-hong-kong-ipo-rush",
+      "https://thebambooworks.com/cva-innovation-doubles-in-hong-kong-trading-debut/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cva-innovation-xtx-technology-introduction-bourse-hong-kong-puces.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1417229",
+      "auteur": "ImageDragon",
+      "url": "https://pixabay.com/photos/skyline-victoria-harbour-hong-kong-1417229/"
+    },
+    "levee": {
+      "entreprise": "Shenzhen CVA Innovation et XTX Technology",
+      "pays": "Chine",
+      "secteur": "Semi-conducteurs (puces d'affichage IA, mémoire flash)",
+      "agents_ia": false,
+      "montant": 973100000,
+      "devise": "HKD",
+      "tour": "Introduction en Bourse",
+      "investisseurs": null,
+      "date_annonce": "2026-12-30",
+      "source": "https://www.securities.io/xtx-and-cva-innovation-more-than-double-in-hong-kong-ipo-debuts/"
+    }
   }
 ]
