@@ -39317,5 +39317,35 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/scuba-startup-americaine-memoire-equipes-agents-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "long-lake-startup-americaine-rachats-services-ia",
+    "title": "Long Lake : racheter des sociétés de services pour les passer à l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Long Lake",
+    "startups": [
+      {
+        "nom": "Long Lake",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.generalcatalyst.com/stories/manufacturing-outliers-long-lake",
+      "https://skift.com/2026/05/04/amex-gbt-acquired-general-catalyst-long-lake-6-3-billion/",
+      "https://finance.yahoo.com/markets/stocks/articles/amex-gbt-agrees-6-3-163512714.html",
+      "https://itbrief.com.au/story/amex-gbt-to-go-private-in-usd-6-3b-long-lake-deal"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6619530",
+      "auteur": "TheOtherKev",
+      "url": "https://pixabay.com/photos/town-buildings-urban-city-houses-6619530/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/long-lake-startup-americaine-rachats-services-ia.webp"
   }
 ]
