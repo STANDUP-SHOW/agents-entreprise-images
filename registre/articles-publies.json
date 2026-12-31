@@ -39587,5 +39587,57 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-dream-labs-robotique-facturee-heure.webp"
+  },
+  {
+    "type": "inspiration",
+    "slug": "inspiration-americaine-startups-qui-ont-marque-2026-2026-12-31",
+    "title": "5 startups américaines qui ont marqué 2026 : nos modèles à suivre",
+    "category_slug": "inspiration-americaine",
+    "evenement": "Inspiration américaine : 5 startups qui ont marqué 2026",
+    "startups": [
+      {
+        "nom": "Castelion",
+        "site": "castelion.com"
+      },
+      {
+        "nom": "Mariana Minerals",
+        "site": "marianaminerals.com"
+      },
+      {
+        "nom": "Warhound",
+        "site": "Non communiqué"
+      },
+      {
+        "nom": "Mirendil",
+        "site": "Non communiqué"
+      },
+      {
+        "nom": "Exa",
+        "site": "exa.ai"
+      }
+    ],
+    "theme": "Bilan 2026 : 5 startups américaines qui ont marqué l'année (IA agentique et réindustrialisation : défense, mines, biotech, labo d'IA, recherche pour agents)",
+    "sources": [
+      "https://news.crunchbase.com/venture/us-ai-startup-funding-boom-data/",
+      "https://thenextweb.com/news/castelion-1bn-series-c-13bn-hypersonic-blackbeard",
+      "https://fortune.com/2026/08/03/power-ai-khosla-a16z-bet-startup-reinvent-mining-mariana-minerals/",
+      "https://www.e-mj.com/breaking-news/mariana-minerals-raises-310m-to-accelerate-critical-minerals-production/",
+      "https://techcrunch.com/2026/10/22/ben-lamm-raises-200m-for-warhound-to-engineer-war-dogs-and-arm-them-with-anduril-gear/",
+      "https://dallasinnovates.com/dallas-startup-warhound-raises-200m-to-genetically-engineer-and-clone-elite-military-dogs/",
+      "https://gcn.com/mirendil-raises-billion-series-five-months/23436/",
+      "https://gcn.com/exa-raises-500-million-valuation/24122/",
+      "https://exa.ai/blog/announcing-series-d",
+      "https://exa.ai/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3875817",
+      "auteur": "C1ri",
+      "url": "https://pixabay.com/photos/sunset-manhattan-city-skyline-3875817/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-startups-qui-ont-marque-2026-2026-12-31.webp"
   }
 ]
