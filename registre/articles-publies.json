@@ -39554,5 +39554,38 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/warhound-startup-americaine-chiens-de-travail.webp"
+  },
+  {
+    "type": "analyse",
+    "slug": "business-model-dream-labs-robotique-facturee-heure",
+    "title": "Business model de Dream Labs : l'IA pour robots facturée à l'heure",
+    "category_slug": "startups",
+    "evenement": "Analyse business model Dream Labs",
+    "startups": [
+      {
+        "nom": "Dream Labs",
+        "site": "https://dreamlabs.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://unite.ai/dream-labs-raises-90m-seed-to-bring-robot-ai-across-different-machines",
+      "https://docs.dreamlabs.ai",
+      "https://dreamlabs.ai",
+      "https://theaiinsider.tech/2026/10/19/dream-labs-raises-90m-in-seed-funding-to-build-foundation-models-for-any-robot/",
+      "https://roboticsandautomationnews.com/2026/10/26/dream-labs-raises-90-million-seed-funding-to-build-the-brain-for-everyday-robots/106290/",
+      "https://techfundingnews.com/ex-nvidia-researchers-dream-labs-raises-90m-to-give-low-cost-robots-a-shared-ai-brain/",
+      "https://www.eesel.ai/blog/dream-labs-dream-1"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4904909",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-prosthetics-4904909/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-dream-labs-robotique-facturee-heure.webp"
   }
 ]
