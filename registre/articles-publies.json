@@ -39259,5 +39259,34 @@
       "auteur": "Engin_Akyurt",
       "url": "https://pixabay.com/photos/coffee-laptop-work-computer-5132832/"
     }
+  },
+  {
+    "type": "fiche",
+    "slug": "greenboard-startup-americaine-conformite-financiere-ia",
+    "title": "Greenboard : la conformité financière des courtiers réunie par l'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Greenboard",
+    "startups": [
+      {
+        "nom": "Greenboard",
+        "site": "greenboard.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fortune.com/2026/05/12/greenboard-raises-15-5-million-series-a-to-keep-compliance-from-slowing-down-business/",
+      "https://financialit.net/news/fundraising-news/greenboard-raises-20m-make-everyone-compliance-champion",
+      "https://www.ycombinator.com/companies/greenboard"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3833039",
+      "auteur": "jplenio",
+      "url": "https://pixabay.com/photos/london-skyscrapers-the-scalpel-sky-3833039/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/greenboard-startup-americaine-conformite-financiere-ia.webp"
   }
 ]
