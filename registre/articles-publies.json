@@ -39714,5 +39714,43 @@
       "auteur": "cooltig",
       "url": "https://pixabay.com/photos/building-construction-company-3869186/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "slug": "cyber-resilience-act-pme-logiciel-objet-connecte-signalement-failles-agent-ia",
+    "title": "Cyber Resilience Act : que doit faire une PME qui vend un logiciel ou un objet connecté ?",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "evenement": "Question PME : Cyber Resilience Act, obligations de signalement depuis le 11/09/2026 pour les PME fabricantes",
+    "question": "Que doit faire une PME qui vend un logiciel ou un objet connecté pour respecter le Cyber Resilience Act, et un agent IA peut-il aider à signaler les failles ?",
+    "theme": "donnees-securite-conformite",
+    "preuve_question": "https://next.ink/255197/cyber-resilience-act-les-obligations-de-signalement-entrent-en-vigueur-le-11-septembre/ (08/09/2026, consulté le 31/12/2026)",
+    "solutions_comparees": [
+      "Tenable Nessus Professional",
+      "Snyk",
+      "Cyberwatch",
+      "YesWeHack",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+      "https://www.springlex.eu/fr/packages/cra/cra-regulation/article-64/",
+      "https://www.hlc.com/en/publications/eu-cyber-resilience-act-vulnerability-and-incident-reporting-obligations-now-apply",
+      "https://next.ink/255197/cyber-resilience-act-les-obligations-de-signalement-entrent-en-vigueur-le-11-septembre/",
+      "https://www.tenable.com/products/nessus/nessus-professional",
+      "https://snyk.io/plans/",
+      "https://cyberwatch.fr/",
+      "https://www.yeswehack.com/fr/",
+      "https://zeydo.fr/agents/vulnerability-analyst-junior"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/cyber-resilience-act-pme-logiciel-objet-connecte-signalement-failles-agent-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4904913",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-engineering-solder-4904913/"
+    }
   }
 ]
