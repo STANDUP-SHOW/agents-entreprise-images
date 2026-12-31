@@ -39185,5 +39185,37 @@
       "auteur": "cskkkk",
       "url": "https://pixabay.com/photos/building-city-night-view-seoul-7523473/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "inde-startups-12-9-milliards-dollars-2026-ia-depasse-fintech",
+    "title": "Inde : 12,9 milliards levés en 2026, l'IA passe devant la fintech",
+    "category_slug": "levees-de-fonds",
+    "mode": "original",
+    "evenement": "Inde – bilan annuel des levées de fonds 2026 (Entrackr, AIM/Tracxn)",
+    "sources": [
+      "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+      "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inde-startups-12-9-milliards-dollars-2026-ia-depasse-fintech.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5017360",
+      "auteur": "amitthakkar46",
+      "url": "https://pixabay.com/photos/sunset-urban-city-travel-5017360/"
+    },
+    "levee": {
+      "entreprise": "Bilan annuel des startups indiennes 2026 (agrégat, pas une levée individuelle)",
+      "pays": "Inde",
+      "secteur": "Tous secteurs",
+      "agents_ia": false,
+      "montant": 12900000000,
+      "devise": "USD",
+      "tour": "Bilan annuel",
+      "investisseurs": null,
+      "date_annonce": "2026-12-30",
+      "source": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+    }
   }
 ]
