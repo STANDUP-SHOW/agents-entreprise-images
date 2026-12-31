@@ -39288,5 +39288,34 @@
     "routine": "redacteur-quotidien-2",
     "mode": "original",
     "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/greenboard-startup-americaine-conformite-financiere-ia.webp"
+  },
+  {
+    "type": "fiche",
+    "slug": "scuba-startup-americaine-memoire-equipes-agents-ia",
+    "title": "Scuba : la mémoire partagée des équipes et de leurs agents d'IA",
+    "category_slug": "startups",
+    "evenement": "Fiche startup Scuba",
+    "startups": [
+      {
+        "nom": "Scuba",
+        "site": "Non communiqué"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://upstartsmedia.com/p/exclusive-slack-alums-launch-scuba",
+      "https://siliconangle.com/2026/10/13/scuba-launches-with-34m-to-help-teams-and-ai-agents-manage-business-data/",
+      "https://pulse2.com/scuba-emerges-from-stealth-with-34-million-to-build-shared-context-engine-for-teams-and-ai-agents/"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "849803",
+      "auteur": "StartupStockPhotos",
+      "url": "https://pixabay.com/photos/whiteboard-strategy-diagram-849803/"
+    },
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-2",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/scuba-startup-americaine-memoire-equipes-agents-ia.webp"
   }
 ]
