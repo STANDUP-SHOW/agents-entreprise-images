@@ -39217,5 +39217,26 @@
       "date_annonce": "2026-12-30",
       "source": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "coree-du-sud-fonctionnaires-raccrocher-agents-ia-regles-appels",
+    "title": "Corée du Sud : les fonctionnaires peuvent raccrocher aux agents IA",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Corée du Sud – lignes directrices appels d'agents IA (centres publics) + bac à sable FSC – 30/12/2026",
+    "sources": [
+      "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies/",
+      "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "https://www.unite.ai/south-koreas-fsc-plans-phased-sandbox-trials-for-financial-ai-agents/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coree-du-sud-fonctionnaires-raccrocher-agents-ia-regles-appels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4600550",
+      "auteur": "crea-fotode",
+      "url": "https://pixabay.com/photos/business-a-businessman-trend-people-4600550/"
+    }
   }
 ]
