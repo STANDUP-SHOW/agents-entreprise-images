@@ -39164,5 +39164,26 @@
       "date_annonce": "2026-12-30",
       "source": "https://www.securities.io/xtx-and-cva-innovation-more-than-double-in-hong-kong-ipo-debuts/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "coree-du-sud-3-5-milliards-dollars-entreprise-ia-frontiere",
+    "title": "La Corée du Sud met 3,5 milliards de dollars dans une IA de pointe",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Corée du Sud – entreprise publique-privée d'IA de pointe, 4 645 Md de wons – 30/12/2026",
+    "sources": [
+      "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+      "https://mlq.ai/news/south-korea-to-fund-frontier-ai-company-with-46-trillion-won-33000-gpus/",
+      "https://en.sedaily.com/society/2026/12/31/government-to-invest-46-trillion-won-in-frontier-ai-firm"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/coree-du-sud-3-5-milliards-dollars-entreprise-ia-frontiere.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7523473",
+      "auteur": "cskkkk",
+      "url": "https://pixabay.com/photos/building-city-night-view-seoul-7523473/"
+    }
   }
 ]
