@@ -39085,5 +39085,28 @@
       "auteur": "4262159",
       "url": "https://pixabay.com/photos/exhibition-visitors-of-the-exhibition-4415589/"
     }
+  },
+  {
+    "date": "2026-12-31",
+    "routine": "redacteur-quotidien-1",
+    "slug": "naver-dunamu-fusion-bloquee-coree-upbit-stablecoin-won",
+    "title": "Naver et Dunamu : la Corée du Sud bloque la fusion avec Upbit",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Naver Financial / Dunamu – fusion interdite par la KFTC – 30/12/2026",
+    "sources": [
+      "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger",
+      "https://www.khan.co.kr/en/article/202612302040057/",
+      "https://www.digitaltoday.co.kr/en/view/145066/naver-dunamu-merger-scrapped-as-ftc-blocks-deal-over-monopoly-concerns",
+      "https://news.jkn.co.kr/editions/english/post/1215043",
+      "https://tr.tradingview.com/news/cointelegraph:74b5ff216094b:0-naver-to-acquire-upbit-operator-dunamu-in-10-3b-all-stock-deal"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/naver-dunamu-fusion-bloquee-coree-upbit-stablecoin-won.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "7107479",
+      "auteur": "JJChoi",
+      "url": "https://pixabay.com/photos/seoul-city-night-view-night-lights-7107479/"
+    }
   }
 ]
