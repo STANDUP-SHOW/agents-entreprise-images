@@ -40140,5 +40140,35 @@
       "auteur": "marionbrun",
       "url": "https://pixabay.com/photos/doctor-surgeon-operation-650534/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "jedify-startup-americaine-contexte-agents-ia",
+    "title": "Jedify : la startup new-yorkaise qui donne du contexte aux agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Jedify",
+    "startups": [
+      {
+        "nom": "Jedify",
+        "site": "jedify.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/",
+      "https://siliconangle.com/2026/06/10/jedify-raises-24m-give-enterprise-ai-agents-business-context-lack/",
+      "https://www.calcalistech.com/ctechnews/article/bkcksmp11gx",
+      "https://www.jedify.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/jedify-startup-americaine-contexte-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2779113",
+      "auteur": "Goumbik",
+      "url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2779113/"
+    }
   }
 ]
