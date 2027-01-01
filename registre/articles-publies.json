@@ -39988,5 +39988,36 @@
       "auteur": "Tumisu",
       "url": "https://pixabay.com/photos/man-looking-window-business-suit-5902730/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "exa-startup-americaine-moteur-recherche-agents-ia",
+    "title": "Exa : le moteur de recherche de San Francisco conçu pour les agents IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Exa",
+    "startups": [
+      {
+        "nom": "Exa",
+        "site": "exa.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+      "https://cryptobriefing.com/exa-raises-500m-series-d-7b-valuation/",
+      "https://www.pymnts.com/artificial-intelligence-2/2026/exa-raises-250-million-for-ai-powered-search-infrastructure/",
+      "https://www.ycombinator.com/companies/exa",
+      "https://www.maddyness.com/2026/02/03/des-anciens-de-spotify-lyft-et-carrefour-levent-10-millions-de-dollars-pour-batir-le-google-search-de-lia/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/exa-startup-americaine-moteur-recherche-agents-ia.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3079201",
+      "auteur": "cromaconceptovisual",
+      "url": "https://pixabay.com/photos/vivid-abstract-bright-illuminated-3079201/"
+    }
   }
 ]
