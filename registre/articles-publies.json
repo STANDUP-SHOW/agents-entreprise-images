@@ -40519,5 +40519,44 @@
       "auteur": "FilipFilipovic",
       "url": "https://pixabay.com/photos/business-office-work-desk-glasses-4898361/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/fraude-au-president-deepfake-voix-visio-agent-ia-proteger-pme.webp",
+    "slug": "fraude-au-president-deepfake-voix-visio-agent-ia-proteger-pme",
+    "title": "Fraude au président par deepfake : comment une PME peut-elle se protéger avec un agent IA ?",
+    "evenement": "Question PME : fraude au président par voix ou vidéo clonée (deepfake), second canal, contrôle des paiements par agent IA",
+    "question": "Comment une PME peut-elle se protéger d'une fraude au président menée avec la voix ou le visage clonés de son dirigeant ?",
+    "theme": "donnees-securite",
+    "preuve_question": "https://www.sas.com/fr_fr/news/press-releases/france/2026/avril/etude-les-fraudes-par-deepfakes-explosent-et-seules-7-pour-cent-des-organisations-sont-reellement-pretes.html (07/04/2026)",
+    "solutions_comparees": [
+      "Pindrop",
+      "Reality Defender",
+      "ANOZR WAY",
+      "Trustpair",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.sas.com/fr_fr/news/press-releases/france/2026/avril/etude-les-fraudes-par-deepfakes-explosent-et-seules-7-pour-cent-des-organisations-sont-reellement-pretes.html",
+      "https://www.journaldeleconomie.fr/fraudes-entreprise-5-mesures-concretes/",
+      "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/fraude-au-president",
+      "https://www.pindrop.com/",
+      "https://www.realitydefender.com/",
+      "https://anozrway.com/fr/",
+      "https://trustpair.com/fr/",
+      "https://zeydo.fr/agents/agent-de-paiement",
+      "https://zeydo.fr/agents/security-awareness-coordinator"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6009311",
+      "auteur": "michael_schueller",
+      "url": "https://pixabay.com/photos/manager-mens-suit-necktie-angry-6009311/"
+    }
   }
 ]
