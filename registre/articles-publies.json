@@ -40078,5 +40078,37 @@
       "auteur": "mrganso",
       "url": "https://pixabay.com/photos/photovoltaic-system-solar-2742302/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "laza-medical-startup-americaine-imagerie-robotique-cardiaque",
+    "title": "Laza Medical : l'imagerie robotique qui veut simplifier la cardiologie",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Laza Medical",
+    "startups": [
+      {
+        "nom": "Laza Medical",
+        "site": "lazamedical.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://technode.global/prnasia/laza-medical-raises-up-to-160-million-in-series-b-financing-led-by-ge-healthcare-to-advance-intelligent-imaging-for-transforming-the-cath-lab/",
+      "https://www.wilmerhale.com/en/insights/news/20261105-wilmerhale-advises-ge-healthcare-as-lead-investor-in-laza-medicals-160-million-series-b-financing",
+      "https://www.cbinsights.com/company/laza-medical",
+      "https://dealroom.co/companies/laza-medical/",
+      "https://www.lazamedical.com",
+      "https://www.lejournaldesentreprises.com/breve/robocath-leve-5-meu-pour-son-developpement-commercial-302643"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/laza-medical-startup-americaine-imagerie-robotique-cardiaque.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5051148",
+      "auteur": "AhmadArdity",
+      "url": "https://pixabay.com/photos/medical-operation-surgery-doctor-5051148/"
+    }
   }
 ]
