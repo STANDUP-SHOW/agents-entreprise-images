@@ -39877,5 +39877,27 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/chairs-desks-windows-empty-1838776/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "californie-decisions-automatisees-agents-ia-regles-1er-janvier-2027",
+    "title": "Californie : les décisions des agents IA encadrées dès le 1er janvier",
+    "category_slug": "agents-ia",
+    "mode": "original",
+    "evenement": "Californie (CPPA/CalPrivacy) – entrée en application des règles CCPA sur les technologies de décision automatisée (ADMT) et nouveaux seuils CCPA – 1er janvier 2027",
+    "sources": [
+      "https://www.manatt.com/insights/newsletters/client-alert/california-finalizes-rules-on-automated-decisionmaking-risk-assessments-cybersecurity-audits",
+      "https://www.hunton.com/privacy-and-information-security-law/cppa-finalizes-ccpa-regulations-on-automated-decision-making-technology-risk-assessments-and-cybersecurity-audits",
+      "https://news.bloomberglaw.com/ip-law/californias-admt-regulations-reshape-the-ai-business-landscape",
+      "https://www.hunton.com/privacy-and-information-security-law/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/californie-decisions-automatisees-agents-ia-regles-1er-janvier-2027.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3495775",
+      "auteur": "derwiki",
+      "url": "https://pixabay.com/photos/sunrise-city-water-san-francisco-3495775/"
+    }
   }
 ]
