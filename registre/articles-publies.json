@@ -40019,5 +40019,35 @@
       "auteur": "cromaconceptovisual",
       "url": "https://pixabay.com/photos/vivid-abstract-bright-illuminated-3079201/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "lotus-health-startup-americaine-medecin-ia-gratuit",
+    "title": "Lotus Health : un médecin traitant gratuit piloté par l'IA",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Lotus Health",
+    "startups": [
+      {
+        "nom": "Lotus Health",
+        "site": "lotushealth.ai"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/02/03/lotus-health-nabs-35m-for-ai-doctor-that-sees-patients-for-free/",
+      "https://hitconsultant.net/2026/02/05/lotus-health-ai-raises-35m-free-primary-care/",
+      "https://www.healthcareittoday.com/2026/02/23/lotus-just-raised-41m/",
+      "https://www.maddyness.com/2025/06/17/ia-nabla-leve-70-millions-de-dollars-pour-passer-la-vitesse-superieure-en-europe/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/lotus-health-startup-americaine-medecin-ia-gratuit.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1698840",
+      "auteur": "hamiltonpaviana",
+      "url": "https://pixabay.com/photos/heart-control-treatment-assessment-1698840/"
+    }
   }
 ]
