@@ -40231,5 +40231,36 @@
       "auteur": "Jorgetapia76",
       "url": "https://pixabay.com/photos/miami-bayside-city-buildings-port-5932835/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "concourse-startup-americaine-agents-ia-finance",
+    "title": "Concourse : la startup new-yorkaise des agents IA pour la finance",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Concourse",
+    "startups": [
+      {
+        "nom": "Concourse",
+        "site": "concourse.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.unite.ai/concourse-secures-12m-series-a-as-its-ai-agents-open-to-a-wider-finance-audience",
+      "https://alleywatch.com/2026/02/concourse-finance-automation-platform-enterprise-ai-erp-software-integration-analysis-agentic-matthieu-hafemeister/",
+      "https://techcrunch.com/2024/10/15/concourse-is-building-ai-to-automate-financial-tasks/",
+      "https://www.ycombinator.com/companies/concourse",
+      "https://concourse.co/pricing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/concourse-startup-americaine-agents-ia-finance.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2816806",
+      "auteur": "tomfield",
+      "url": "https://pixabay.com/photos/spreadsheet-number-numbers-excel-2816806/"
+    }
   }
 ]
