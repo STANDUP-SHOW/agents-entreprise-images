@@ -40110,5 +40110,35 @@
       "auteur": "AhmadArdity",
       "url": "https://pixabay.com/photos/medical-operation-surgery-doctor-5051148/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "tybr-health-startup-americaine-gel-chirurgie-orthopedique",
+    "title": "TYBR Health : le gel de Houston qui protège les tendons opérés",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup TYBR Health",
+    "startups": [
+      {
+        "nom": "TYBR Health",
+        "site": "tybrhealth.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://www.medicaldevice-network.com/news/tybr-health-lands-30m-to-advance-orthopaedic-hydrogel-platform/",
+      "https://houston.innovationmap.com/tybr-health-30m-series-a-2677279203.html",
+      "https://www.cbinsights.com/company/tybr-health",
+      "https://www.tybrhealth.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/tybr-health-startup-americaine-gel-chirurgie-orthopedique.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "650534",
+      "auteur": "marionbrun",
+      "url": "https://pixabay.com/photos/doctor-surgeon-operation-650534/"
+    }
   }
 ]
