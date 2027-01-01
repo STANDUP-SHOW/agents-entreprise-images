@@ -40323,5 +40323,51 @@
       "auteur": "ds_30",
       "url": "https://pixabay.com/photos/business-pen-glasses-diagram-5598150/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "inspiration",
+    "slug": "inspiration-americaine-startups-a-suivre-en-2027-2027-01-01",
+    "title": "5 startups américaines à suivre en 2027, de la santé à l'énergie",
+    "category_slug": "inspiration-americaine",
+    "mode": "original",
+    "evenement": "Inspiration : 5 startups américaines à suivre en 2027",
+    "startups": [
+      {
+        "nom": "Lotus Health"
+      },
+      {
+        "nom": "Critical Loop"
+      },
+      {
+        "nom": "Laza Medical"
+      },
+      {
+        "nom": "Jedify"
+      },
+      {
+        "nom": "Malachyte"
+      }
+    ],
+    "theme": "5 startups américaines à suivre en 2027",
+    "sources": [
+      "https://techcrunch.com/2026/02/03/lotus-health-nabs-35m-for-ai-doctor-that-sees-patients-for-free/",
+      "https://hitconsultant.net/2026/02/05/lotus-health-ai-raises-35m-free-primary-care/",
+      "https://www.healthcareittoday.com/2026/02/23/lotus-just-raised-41m/",
+      "https://pv-magazine-usa.com/2026/04/13/modular-microgrid-company-critical-loop-announces-26-million-series-a-round/",
+      "https://latitudemedia.com/news/how-critical-loop-uses-microgrids-to-unlock-industrial-load/",
+      "https://technode.global/prnasia/laza-medical-raises-up-to-160-million-in-series-b-financing-led-by-ge-healthcare-to-advance-intelligent-imaging-for-transforming-the-cath-lab/",
+      "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/",
+      "https://techcrunch.com/2026/08/06/ex-spotify-employees-raise-10m-to-bring-the-ai-behind-its-recommendations-to-e-commerce/",
+      "https://dealroom.co/news/143508-ex-spotify-team-raises-10m-seed-for-e-commerce-behaviour-engine-malachyt/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/inspiration-americaine-startups-a-suivre-en-2027-2027-01-01.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2030794",
+      "auteur": "derwiki",
+      "url": "https://pixabay.com/photos/san-francisco-skyline-urban-2030794/"
+    }
   }
 ]
