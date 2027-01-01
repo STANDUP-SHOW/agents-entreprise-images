@@ -40170,5 +40170,35 @@
       "auteur": "Goumbik",
       "url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2779113/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "malachyte-startup-americaine-personnalisation-ecommerce",
+    "title": "Malachyte : des anciens de Spotify personnalisent l'e-commerce",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Malachyte",
+    "startups": [
+      {
+        "nom": "Malachyte",
+        "site": "malachyte.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://techcrunch.com/2026/08/06/ex-spotify-employees-raise-10m-to-bring-the-ai-behind-its-recommendations-to-e-commerce/",
+      "https://dealroom.co/news/143508-ex-spotify-team-raises-10m-seed-for-e-commerce-behaviour-engine-malachyt/",
+      "https://gradient.com/blog/posts/investing-in-malachyte/",
+      "https://www.malachyte.com"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/malachyte-startup-americaine-personnalisation-ecommerce.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3040027",
+      "auteur": "gonghuimin468",
+      "url": "https://pixabay.com/photos/beautiful-woman-young-girl-3040027/"
+    }
   }
 ]
