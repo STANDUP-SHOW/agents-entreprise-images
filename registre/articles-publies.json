@@ -40262,5 +40262,35 @@
       "auteur": "tomfield",
       "url": "https://pixabay.com/photos/spreadsheet-number-numbers-excel-2816806/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "advocate-technologies-startup-americaine-assurance-commerciale",
+    "title": "Advocate Technologies : l'IA qui compare l'assurance des entreprises",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Advocate Technologies",
+    "startups": [
+      {
+        "nom": "Advocate Technologies",
+        "site": "advocate.app"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pulse2.com/advocate-technologies-raises-18-million-to-bring-transparency-to-a-trillion-dollar-commercial-insurance-market/",
+      "https://www.axios.com/pro/fintech-deals/2026/08/04/advocate-18-million-commercial-insurance",
+      "https://vcnewsdaily.com/advocate-technologies/venture-capital-funding/rttfxptgjt",
+      "https://advocate.app"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/advocate-technologies-startup-americaine-assurance-commerciale.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1283300",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/city-buildings-new-york-skyscrapers-1283300/"
+    }
   }
 ]
