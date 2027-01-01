@@ -39855,5 +39855,27 @@
       "auteur": "RitaE",
       "url": "https://pixabay.com/photos/airport-munich-tower-2384847/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "rocket-anything-mem-fermetures-startups-ia-vibe-coding-fin-2026",
+    "title": "Rocket, Anything, Mem : ces start-up d'IA qui ferment fin 2026",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "Fermetures de start-up d'IA au passage à 2027 : Rocket (31/12/2026), Anything (4/01/2027), Mem (15/01/2027) – liste TechCrunch AI graveyard du 31/12/2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
+      "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
+      "https://unite.ai/mem-announces-ai-note-taking-shutdown-and-pauses-customer-billing"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/rocket-anything-mem-fermetures-startups-ia-vibe-coding-fin-2026.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "1838776",
+      "auteur": "Pexels",
+      "url": "https://pixabay.com/photos/chairs-desks-windows-empty-1838776/"
+    }
   }
 ]
