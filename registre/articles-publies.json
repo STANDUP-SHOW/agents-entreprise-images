@@ -40292,5 +40292,36 @@
       "auteur": "Pexels",
       "url": "https://pixabay.com/photos/city-buildings-new-york-skyscrapers-1283300/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "analyse",
+    "slug": "business-model-concourse-agents-finance-au-siege",
+    "title": "Business model : Concourse facture ses agents IA par utilisateur",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Analyse business model Concourse",
+    "startups": [
+      {
+        "nom": "Concourse",
+        "site": "concourse.co"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://concourse.co/pricing",
+      "https://www.unite.ai/concourse-secures-12m-series-a-as-its-ai-agents-open-to-a-wider-finance-audience",
+      "https://alleywatch.com/2026/02/concourse-finance-automation-platform-enterprise-ai-erp-software-integration-analysis-agentic-matthieu-hafemeister/",
+      "https://techcrunch.com/2024/10/15/concourse-is-building-ai-to-automate-financial-tasks/",
+      "https://www.ycombinator.com/companies/concourse"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/business-model-concourse-agents-finance-au-siege.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5598150",
+      "auteur": "ds_30",
+      "url": "https://pixabay.com/photos/business-pen-glasses-diagram-5598150/"
+    }
   }
 ]
