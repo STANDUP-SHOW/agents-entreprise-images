@@ -39933,5 +39933,39 @@
       "date_annonce": "2026-12-31",
       "source": "https://funding.tech.eu/reports/2026"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "etats-unis-183-nouvelles-licornes-2026-ia-agents-techcrunch",
+    "title": "Licornes américaines : 183 start-up ont passé le milliard en 2026",
+    "category_slug": "levees-de-fonds",
+    "mode": "recomposition",
+    "evenement": "États-Unis – bilan annuel des nouvelles licornes 2026 (liste TechCrunch du 31/12/2026, 183 entreprises), croisé avec Crunchbase",
+    "sources": [
+      "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "https://news.crunchbase.com/venture/global-unicorn-counts-rise-ai-robotics-chips-h1-2026/",
+      "https://theterminal.space/startups/crunchbase-23-new-unicorns-november-13-deep-tech",
+      "https://www.trendingtopics.eu/state-of-european-tech-2026-us-ai-europe/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/etats-unis-183-nouvelles-licornes-2026-ia-agents-techcrunch.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "10467914",
+      "auteur": "r-q",
+      "url": "https://pixabay.com/photos/bridge-golden-gate-san-francisco-10467914/"
+    },
+    "levee": {
+      "entreprise": "Nouvelles licornes américaines 2026 (bilan TechCrunch, 183 entreprises)",
+      "pays": "États-Unis",
+      "secteur": "Tous secteurs, majorité IA",
+      "agents_ia": false,
+      "montant": null,
+      "devise": "USD",
+      "tour": "Bilan annuel",
+      "investisseurs": null,
+      "date_annonce": "2026-12-31",
+      "source": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    }
   }
 ]
