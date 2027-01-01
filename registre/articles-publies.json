@@ -40444,5 +40444,43 @@
       "auteur": "JudePoole05",
       "url": "https://pixabay.com/photos/bestmoversandpackersindubai-6101906/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/bureau-etudes-techniques-ia-locale-ou-cloud-plans-notes-de-calcul.webp",
+    "slug": "bureau-etudes-techniques-ia-locale-ou-cloud-plans-notes-de-calcul",
+    "title": "Bureau d'études : IA locale ou cloud pour les plans, notes de calcul et dossiers clients ?",
+    "evenement": "Question PME : bureau d'études techniques, IA locale, hybride ou cloud pour plans, notes de calcul et documents confidentiels",
+    "question": "Un bureau d'études techniques doit-il faire tourner ses agents IA en local ou dans le cloud pour ses plans et notes de calcul ?",
+    "theme": "cloud-hybride-local",
+    "preuve_question": "https://www.solutions-numeriques.com/ia-dans-les-bureaux-detudes-90-des-entreprises-ont-franchi-le-cap-la-gouvernance-reste-a-construire/ (16/09/2026)",
+    "solutions_comparees": [
+      "Claude Team",
+      "NVIDIA DGX Spark",
+      "LightOn",
+      "Mistral AI",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.solutions-numeriques.com/ia-dans-les-bureaux-detudes-90-des-entreprises-ont-franchi-le-cap-la-gouvernance-reste-a-construire/",
+      "https://www.syntec-ingenierie.fr/app/uploads/2025/10/SYNTEC-INGENIERIE_MANIFESTE-IA.pdf",
+      "https://www.techniques-ingenieur.fr/actualite/articles/intelligence-artificielle-les-transformations-les-plus-visibles-pourraient-concerner-lamont-des-projets-161512/",
+      "https://claude.com/pricing",
+      "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "https://www.lighton.ai/",
+      "https://mistral.ai/pricing",
+      "https://zeydo.fr/local-ai",
+      "https://zeydo.fr/box"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "4927716",
+      "auteur": "This_is_Engineering",
+      "url": "https://pixabay.com/photos/engineer-noise-and-vibration-engineer-4927716/"
+    }
   }
 ]
