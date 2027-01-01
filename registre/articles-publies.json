@@ -39899,5 +39899,39 @@
       "auteur": "derwiki",
       "url": "https://pixabay.com/photos/sunrise-city-water-san-francisco-3495775/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "europe-77-milliards-euros-leves-2026-tech-eu-bilan-annuel",
+    "title": "Levées de fonds en Europe : 77 milliards d'euros en 2026, +41 %",
+    "category_slug": "levees-de-fonds",
+    "mode": "original",
+    "evenement": "Europe – bilan annuel 2026 des levées de fonds des start-up (Tech.eu Funding, 77 Md€ en fonds propres, +41,3 %), croisé avec Atomico et FrenchWeb",
+    "sources": [
+      "https://funding.tech.eu/reports/2026",
+      "https://www.trendingtopics.eu/state-of-european-tech-2026-us-ai-europe/",
+      "https://www.junto.space/en/post/european-tech-state-investment-reaches",
+      "https://journaldesstartups.fr/articles/french-tech-2026-12-1-milliards-leves-mistral-ai-ami-labs-un-tiers/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/europe-77-milliards-euros-leves-2026-tech-eu-bilan-annuel.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "3370970",
+      "auteur": "Ralphs_Fotos",
+      "url": "https://pixabay.com/photos/banner-flag-europe-european-flag-3370970/"
+    },
+    "levee": {
+      "entreprise": "Start-up européennes (bilan annuel 2026, Tech.eu Funding)",
+      "pays": "Europe",
+      "secteur": "Tous secteurs (IA 14 Md€)",
+      "agents_ia": false,
+      "montant": 77000000000,
+      "devise": "EUR",
+      "tour": "Bilan annuel",
+      "investisseurs": null,
+      "date_annonce": "2026-12-31",
+      "source": "https://funding.tech.eu/reports/2026"
+    }
   }
 ]
