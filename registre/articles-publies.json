@@ -40407,5 +40407,42 @@
       "auteur": "sallina13",
       "url": "https://pixabay.com/photos/workwear-shirt-skirt-blouse-white-141277/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-3",
+    "type": "question-pme",
+    "category_slug": "questions-pme-ia",
+    "mode": "original",
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/demenageur-agent-ia-taches-visite-technique-devis-lettre-de-voiture.webp",
+    "slug": "demenageur-agent-ia-taches-visite-technique-devis-lettre-de-voiture",
+    "title": "Déménageur : quelles tâches confier à un agent IA, de la visite technique au litige ?",
+    "evenement": "Question PME : tâches d'un agent IA dans une entreprise de déménagement (visite technique, devis, déclaration de valeur, lettre de voiture, réclamations)",
+    "question": "Quelles tâches d'une entreprise de déménagement confier à un agent IA, de la visite technique au litige ?",
+    "theme": "metiers-process",
+    "preuve_question": "https://www.mysweetimmo.com/2025/04/04/immobilier-nextories-mise-sur-lia-pour-poursuivre-sa-strategie-de-croissance-et-simplifier-encore-le-demenagement/ (04/04/2025)",
+    "solutions_comparees": [
+      "SmartMoving",
+      "Yembo",
+      "DemCRM",
+      "Dust",
+      "ZeyDo"
+    ],
+    "sources": [
+      "https://www.justice.fr/fiche/demenagement-faire-appel-demenageur-professionnel",
+      "https://www.mysweetimmo.com/2025/04/04/immobilier-nextories-mise-sur-lia-pour-poursuivre-sa-strategie-de-croissance-et-simplifier-encore-le-demenagement/",
+      "https://www.insee.fr/fr/statistiques/9025878",
+      "https://www.smartmoving.com/pricing",
+      "https://yembo.ai/about",
+      "https://demcrm.com/tarifs",
+      "https://dust.tt/home/pricing",
+      "https://zeydo.fr/pricing"
+    ],
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "6101906",
+      "auteur": "JudePoole05",
+      "url": "https://pixabay.com/photos/bestmoversandpackersindubai-6101906/"
+    }
   }
 ]
