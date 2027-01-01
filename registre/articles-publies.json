@@ -40200,5 +40200,36 @@
       "auteur": "gonghuimin468",
       "url": "https://pixabay.com/photos/beautiful-woman-young-girl-3040027/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "flex-startup-americaine-banque-privee-chefs-entreprise",
+    "title": "Flex : la startup de Miami qui veut être la banque privée des patrons",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Flex",
+    "startups": [
+      {
+        "nom": "Flex",
+        "site": "flex.one"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://fintech.global/2026/07/15/flex-lands-70m-as-private-banking-goes-borderless/",
+      "https://techcrunch.com/2025/03/05/flex-a-brex-for-business-owners-has-raised-25m-at-a-250m-valuation/",
+      "https://refreshmiami.com/news/flex-lands-another-70m-as-it-bets-the-future-of-banking-belongs-to-business-owners-not-businesses/",
+      "https://portageinvest.com/blog/flex-raises-60m-series-b-equity-round-to-scale-its-ai-native-private-bank-for-high-net-worth-business-owners/",
+      "https://www.flex.one"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/flex-startup-americaine-banque-privee-chefs-entreprise.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5932835",
+      "auteur": "Jorgetapia76",
+      "url": "https://pixabay.com/photos/miami-bayside-city-buildings-port-5932835/"
+    }
   }
 ]
