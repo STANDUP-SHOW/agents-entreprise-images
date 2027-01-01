@@ -40049,5 +40049,34 @@
       "auteur": "hamiltonpaviana",
       "url": "https://pixabay.com/photos/heart-control-treatment-assessment-1698840/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-2",
+    "type": "fiche",
+    "slug": "critical-loop-startup-americaine-microreseaux-industriels",
+    "title": "Critical Loop : des microréseaux pour les industriels privés de réseau",
+    "category_slug": "startups",
+    "mode": "original",
+    "evenement": "Fiche startup Critical Loop",
+    "startups": [
+      {
+        "nom": "Critical Loop",
+        "site": "criticalloop.com"
+      }
+    ],
+    "theme": null,
+    "sources": [
+      "https://pv-magazine-usa.com/2026/04/13/modular-microgrid-company-critical-loop-announces-26-million-series-a-round/",
+      "https://latitudemedia.com/news/how-critical-loop-uses-microgrids-to-unlock-industrial-load/",
+      "https://labusinessjournal.com/special-reports/whos-who-in-tech-critical-loop-is-powering-solutions/"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/critical-loop-startup-americaine-microreseaux-industriels.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2742302",
+      "auteur": "mrganso",
+      "url": "https://pixabay.com/photos/photovoltaic-system-solar-2742302/"
+    }
   }
 ]
