@@ -39967,5 +39967,26 @@
       "date_annonce": "2026-12-31",
       "source": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "agents-ia-entreprise-bilan-2026-adoption-incidents-couts",
+    "title": "Agents IA en entreprise : le bilan 2026, entre adoption et incidents",
+    "category_slug": "agents-ia",
+    "mode": "recomposition",
+    "evenement": "Bilan annuel 2026 des agents IA en entreprise (IT for Business 31/12/2026, Realized.dev 30/12/2026, récapitulatif Google décembre 2026)",
+    "sources": [
+      "https://www.itforbusiness.fr/agents-ia-bilan-2026-111666",
+      "https://realized.dev/blog/this-year-in-agentic-ai-2026",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/agents-ia-entreprise-bilan-2026-adoption-incidents-couts.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "5902730",
+      "auteur": "Tumisu",
+      "url": "https://pixabay.com/photos/man-looking-window-business-suit-5902730/"
+    }
   }
 ]
