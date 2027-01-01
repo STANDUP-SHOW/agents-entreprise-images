@@ -39832,5 +39832,28 @@
       "auteur": "StockSnap",
       "url": "https://pixabay.com/photos/table-chairs-room-windows-glass-2577998/"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "routine": "redacteur-quotidien-1",
+    "slug": "faa-part-capital-air-space-intelligence-ia-controle-aerien",
+    "title": "La FAA obtient une option sur 10 % d'ASI, l'IA du contrôle aérien",
+    "category_slug": "startups",
+    "mode": "recomposition",
+    "evenement": "FAA – bon de souscription gratuit sur jusqu'à 10 % d'Air Space Intelligence (ASI) – 31/12/2026",
+    "sources": [
+      "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "https://www.destination.com/news/faa-air-space-intelligence-smart-deal-flight-delays",
+      "https://aerotime.aero/articles/faa-stake-air-space-intelligence-ai-air-traffic",
+      "https://www.flyingmag.com/faa-seeks-ownership-stake-atc-contractor-asi/",
+      "https://thenextweb.com/news/asi-325m-series-c-3bn-valuation-air-space-intelligence"
+    ],
+    "cover_url": "https://raw.githubusercontent.com/STANDUP-SHOW/agents-entreprise-images/couvertures/articles/faa-part-capital-air-space-intelligence-ia-controle-aerien.webp",
+    "photo": {
+      "plateforme": "Pixabay",
+      "id": "2384847",
+      "auteur": "RitaE",
+      "url": "https://pixabay.com/photos/airport-munich-tower-2384847/"
+    }
   }
 ]
