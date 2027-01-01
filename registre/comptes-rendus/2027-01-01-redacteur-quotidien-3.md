@@ -1,6 +1,6 @@
 # Compte rendu du 1er janvier 2027 : redacteur-quotidien-3 (rédacteur ZeyDo)
 
-Exécution complète : 5 articles publiés sur 5 dans `questions-pme-ia`. Connecteur BLOG OK, Pixabay OK, zeydo.fr en 200. Registre : 1 338 → 1 343 entrées (les routines 1 et 2 ont aussi écrit dans la journée).
+Exécution complète : 5 articles publiés sur 5 dans `questions-pme-ia`. Connecteur BLOG OK, Pixabay OK, zeydo.fr en 200. Registre : 1 343 entrées en fin d’exécution.
 
 ## Publiés
 
